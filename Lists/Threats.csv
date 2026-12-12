@@ -5213,6 +5213,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 112.119.242.61,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-11-01,2026-11-01
 112.120.3.100,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-19,2026-10-19
 112.122.43.92,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-12-03,2026-12-03
+112.123.199.130,botnet node,mirai,Mirai-family telnet fingerprint + anti-forensic dir wipe,[busybox|fingerprint|mirai|telnet|worm],2026-12-12,2026-12-12
 112.123.228.180,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-07-26,2026-10-25
 112.135.100.21,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-28,2026-10-28
 112.135.110.234,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-10-18,2026-10-18
@@ -11643,6 +11644,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 5.198.66.241,recon,docker,Docker daemon recon sweep,[docker],2026-11-15,2026-11-15
 5.199.165.89,recon,voip,"SIP-only, high connect volume",[sip|voip],2026-09-14,2026-09-14
 5.250.182.200,recon,voip,"SIP-only, high connect volume",[sip|voip|friendly-scanner|sipvicious],2026-10-17,2026-10-22
+5.252.26.228,recon,voip,"SIP-only, high connect volume",[sip|voip],2026-12-12,2026-12-12
 5.255.109.35,recon,docker,Docker daemon recon sweep,[docker],2026-12-12,2026-12-12
 8.39.235.99,recon,rdp,RDP scanner tool fingerprint (nmap/zgrab/placeholder credential),[nmap|rdp|scanner|zgrab],2026-10-27,2026-11-16
 8.129.229.164,recon,docker,Docker daemon recon sweep,[docker],2026-11-01,2026-11-01
@@ -11766,6 +11768,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 20.80.86.244,recon,ics,Modbus device identification,[ics|modbus|fuzz],2026-10-24,2026-10-24
 20.80.92.87,recon,ics,Modbus device identification,[ics|modbus|nmap|rdp|scanner|zgrab],2026-11-03,2026-11-03
 20.80.99.22,recon,rdp,RDP scanner tool fingerprint (nmap/zgrab/placeholder credential),[nmap|rdp|scanner|zgrab],2026-11-02,2026-11-02
+20.80.109.28,recon,ics,Modbus device identification,[ics|modbus|fuzz],2026-12-12,2026-12-12
 20.80.109.129,recon,rdp,RDP scanner tool fingerprint (nmap/zgrab/placeholder credential),[nmap|rdp|scanner|zgrab],2026-12-08,2026-12-08
 20.80.110.229,recon,dns,DNS server version fingerprint (CHAOS TXT query),[dns|fingerprint],2026-09-12,2026-09-12
 20.80.111.73,recon,software,CVE-2021-21985,[http|rce|vmware|vsphere|info|redis],2026-09-21,2026-10-06
@@ -17195,6 +17198,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 138.199.15.158,recon,voip,pplsip SIP bruteforce tool,[bruteforce|pplsip|sip|voip],2026-10-19,2026-10-19
 138.199.53.239,recon,docker,Docker image enumeration sweep,[docker|image-enum],2026-11-08,2026-11-08
 138.199.57.52,recon,docker,Docker daemon recon sweep,[docker],2026-11-24,2026-11-24
+138.199.60.11,recon,docker,Docker daemon recon sweep,[docker],2026-12-12,2026-12-12
 138.201.58.51,recon,voip,"SIP-only, high connect volume",[sip|voip],2026-11-14,2026-11-16
 138.226.239.46,recon,ics,Modbus function code fuzzing,[fuzz|ics|modbus],2026-10-27,2026-10-27
 138.226.239.79,recon,vpn,Cisco AnyConnect WebVPN login page recon,[cisco|vpn|fortinet],2026-09-26,2026-09-26
@@ -17542,7 +17546,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 152.32.162.142,recon,credential-theft,Config file credential sweep,[config|credential-theft|http],2026-04-27,2026-12-07
 152.32.172.191,recon,pptp,Nmap PPTP scan,[nmap|pptp|scanner],2026-08-17,2026-11-26
 152.32.176.68,recon,credential-theft,Config file credential sweep,[config|credential-theft|http|dns|fingerprint],2026-04-26,2026-11-02
-152.32.183.163,recon,rdp,RDP scanner tool fingerprint (nmap/zgrab/placeholder credential),[nmap|rdp|scanner|zgrab],2026-06-05,2026-12-11
+152.32.183.163,recon,rdp,RDP scanner tool fingerprint (nmap/zgrab/placeholder credential),[nmap|rdp|scanner|zgrab],2026-06-05,2026-12-12
 152.32.183.236,recon,dns,DNS server version fingerprint (CHAOS TXT query),[dns|fingerprint],2026-09-08,2026-09-08
 152.32.188.12,recon,dns,DNS server version fingerprint (CHAOS TXT query),[dns|fingerprint|ai|api],2026-08-21,2026-10-24
 152.32.202.244,recon,credential-theft,Config file credential sweep,[config|credential-theft|http|dns|fingerprint],2026-04-28,2026-11-13
@@ -17831,7 +17835,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 162.216.241.183,recon,rdp,RDP scanner tool fingerprint (nmap/zgrab/placeholder credential),[nmap|rdp|scanner|zgrab],2026-10-19,2026-12-04
 162.217.103.68,recon,voip,"SIP-only, high connect volume",[sip|voip|friendly-scanner|recon|sipvicious],2026-06-19,2026-11-03
 162.217.103.70,recon,voip,"SIP-only, high connect volume",[sip|voip|friendly-scanner|recon|sipvicious|bruteforce|pplsip],2026-07-21,2026-10-15
-162.217.103.71,recon,sip,SIP VoIP toll-fraud scanner,[friendly-scanner|sip|sipvicious|voip],2026-11-03,2026-12-09
+162.217.103.71,recon,sip,SIP VoIP toll-fraud scanner,[friendly-scanner|sip|sipvicious|voip],2026-11-03,2026-12-12
 162.243.117.223,recon,ics,Modbus device identification,[ics|modbus|dnp3],2026-12-10,2026-12-10
 162.243.169.177,recon,software,Redis INFO probe,[info|redis],2026-11-27,2026-11-27
 162.243.170.169,recon,docker,Docker image enumeration sweep,[docker|image-enum],2026-11-11,2026-11-11
@@ -18430,6 +18434,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 184.145.62.35,recon,docker,Docker daemon recon sweep,[docker],2026-11-26,2026-11-27
 184.145.65.242,recon,docker,Docker daemon recon sweep,[docker],2026-12-02,2026-12-02
 184.145.86.157,recon,docker,Docker image enumeration sweep,[docker|image-enum],2026-11-22,2026-11-22
+184.145.88.22,recon,rdp,RDP scanner tool fingerprint (nmap/zgrab/placeholder credential),[nmap|rdp|scanner|zgrab],2026-12-12,2026-12-12
 184.145.88.31,recon,rdp,RDP scanner tool fingerprint (nmap/zgrab/placeholder credential),[nmap|rdp|scanner|zgrab],2026-12-09,2026-12-12
 184.145.88.43,recon,rdp,RDP scanner tool fingerprint (nmap/zgrab/placeholder credential),[nmap|rdp|scanner|zgrab],2026-12-06,2026-12-09
 184.145.88.44,recon,rdp,RDP scanner tool fingerprint (nmap/zgrab/placeholder credential),[nmap|rdp|scanner|zgrab],2026-12-04,2026-12-06
