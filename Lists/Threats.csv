@@ -59,7 +59,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 14.202.87.215,abuse,proxy-abuse,SSH port-forward abuse (HTTPS proxy tunnel to external host),[abuse|proxy|ssh|ssh-tunnel],2026-09-25,2026-09-25
 14.240.187.61,abuse,proxy-abuse,SSH port-forward abuse (HTTPS proxy tunnel to external host),[abuse|proxy|ssh|ssh-tunnel],2026-10-12,2026-10-12
 14.244.48.30,abuse,proxy-abuse,SSH port-forward abuse (HTTPS proxy tunnel to external host),[abuse|proxy|ssh|ssh-tunnel],2026-11-07,2026-11-07
-16.5.0.234,abuse,ddos-reflector,DNS amplification query (confirmed non-spoofed via prior fingerprint/query),[amplification|ddos|dns|reflector|masscan|scanner],2026-10-04,2026-11-09
+16.5.0.234,abuse,ddos-reflector,DNS amplification query (confirmed non-spoofed via prior fingerprint/query),[amplification|ddos|dns|reflector|masscan|scanner],2026-10-04,2026-10-04
 23.178.88.57,abuse,proxy-abuse,SSH port-forward abuse (relay pivot to external host),[abuse|pivot|proxy|ssh|ssh-tunnel],2026-11-23,2026-11-23
 23.245.207.118,abuse,proxy-abuse,SSH port-forward abuse (HTTPS proxy tunnel to external host),[abuse|proxy|ssh|ssh-tunnel],2026-10-10,2026-10-10
 24.37.7.22,abuse,proxy-abuse,SSH port-forward abuse (relay pivot to external host),[abuse|pivot|proxy|ssh|ssh-tunnel],2026-11-23,2026-11-23
@@ -1322,7 +1322,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 151.237.115.206,abuse,proxy-abuse,SSH port-forward abuse (relay pivot to external host),[abuse|pivot|proxy|ssh|ssh-tunnel],2026-11-23,2026-12-06
 151.243.11.29,abuse,ddos-reflector,DNS amplification query (confirmed non-spoofed via prior fingerprint/query),[amplification|ddos|dns|reflector],2026-12-01,2026-12-17
 151.243.11.31,abuse,ddos-reflector,DNS amplification query (confirmed non-spoofed via prior fingerprint/query),[amplification|ddos|dns|reflector],2026-11-24,2026-11-24
-151.243.11.34,abuse,ddos-reflector,DNS amplification query (confirmed non-spoofed via prior fingerprint/query),[amplification|ddos|dns|reflector|masscan|scanner],2026-12-02,2026-12-23
+151.243.11.34,abuse,ddos-reflector,DNS amplification query (confirmed non-spoofed via prior fingerprint/query),[amplification|ddos|dns|reflector|masscan|scanner],2026-12-02,2026-12-02
 151.243.11.41,abuse,ddos-reflector,DNS amplification query (confirmed non-spoofed via prior fingerprint/query),[amplification|ddos|dns|reflector],2026-11-18,2026-12-15
 151.243.11.104,abuse,ddos-reflector,DNS amplification query (confirmed non-spoofed via prior fingerprint/query),[amplification|ddos|dns|reflector],2026-12-25,2026-12-25
 151.243.11.108,abuse,ddos-reflector,DNS amplification query (confirmed non-spoofed via prior fingerprint/query),[amplification|ddos|dns|reflector],2026-11-21,2026-11-21
@@ -1455,7 +1455,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 176.37.15.210,abuse,proxy-abuse,SSH port-forward abuse (HTTPS proxy tunnel to external host),[abuse|proxy|ssh|ssh-tunnel],2026-11-03,2026-11-03
 176.53.159.196,abuse,proxy-abuse,SSH port-forward abuse (external IP-check tunnel),[abuse|proxy|ssh-tunnel],2026-07-01,2026-11-27
 176.58.109.202,abuse,proxy-abuse,SSH port-forward abuse (relay pivot to external host),[abuse|pivot|proxy|ssh|ssh-tunnel],2026-11-23,2026-11-23
-176.65.149.233,abuse,ddos-reflector,DNS amplification query (confirmed non-spoofed via prior fingerprint/query),[info|redis|masscan|scanner|amplification|ddos|dns|reflector],2026-08-30,2026-12-01
+176.65.149.233,abuse,ddos-reflector,DNS amplification query (confirmed non-spoofed via prior fingerprint/query),[info|redis|masscan|scanner|amplification|ddos|dns|reflector],2026-08-30,2026-11-01
 176.99.110.229,abuse,proxy-abuse,SSH port-forward abuse (relay pivot to external host),[abuse|pivot|proxy|ssh|ssh-tunnel],2026-12-06,2026-12-07
 176.103.15.155,abuse,proxy-abuse,SSH port-forward abuse (relay pivot to external host),[abuse|pivot|proxy|ssh|ssh-tunnel],2026-11-23,2026-11-23
 176.103.15.188,abuse,proxy-abuse,SSH port-forward abuse (relay pivot to external host),[abuse|pivot|proxy|ssh|ssh-tunnel],2026-11-23,2026-11-23
@@ -8027,7 +8027,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 2.57.122.21,exploit,router,CVE-2018-14847,[ics|modbus|credential-disclosure|mikrotik|router|winbox],2026-12-18,2026-12-18
 3.64.4.229,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox],2026-10-24,2026-10-24
 5.135.117.195,exploit,rce,CVE-2015-8103,[java|jenkins|rce|software|dlink|hnap|iot|router],2026-10-07,2026-10-07
-5.135.229.85,exploit,router,CVE-2018-14847,[sipvicious|bruteforce|pplsip|sip|voip|credential-disclosure|mikrotik|router|winbox|ics|modbus|fuzz|vnc|remote|masscan|scanner],2026-05-15,2026-12-24
+5.135.229.85,exploit,router,CVE-2018-14847,[sipvicious|bruteforce|pplsip|sip|voip|credential-disclosure|mikrotik|router|winbox|ics|modbus|fuzz|vnc|remote|masscan|scanner],2026-05-15,2026-10-03
 5.252.26.208,exploit,rce,CVE-2012-1823 (PHP-CGI argument injection),[php|rce|software],2026-12-26,2026-12-26
 5.255.118.36,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox|ics|modbus|write|nmap|scanner],2026-11-19,2026-11-19
 8.145.34.103,exploit,rce,Redis replication hijack RCE (MODULE LOAD + system.exec),[module-load|rce|redis|reverse-shell|cron|persistence|ssh-key],2026-10-21,2026-10-21
@@ -8054,7 +8054,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 16.5.0.238,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox|masscan|scanner],2026-09-21,2026-09-24
 16.5.0.239,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox|masscan|scanner],2026-09-21,2026-11-06
 16.5.0.240,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox|masscan|scanner|amplification|ddos|dns|reflector],2026-09-21,2026-10-22
-16.5.0.241,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox|masscan|scanner|tomcat],2026-10-14,2026-11-04
+16.5.0.241,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox|masscan|scanner|tomcat],2026-10-14,2026-10-22
 16.5.0.242,exploit,router,CVE-2018-14847,[masscan|scanner|credential-disclosure|mikrotik|router|winbox],2026-09-05,2026-10-18
 20.106.18.245,exploit,rce,CVE-2021-26855,[exchange|http|rce|windows],2026-09-24,2026-09-24
 23.94.145.35,exploit,rce,CVE-2017-9841 (redtail),[crypto|php|rce|redtail|nextjs|nodejs],2026-11-30,2026-11-30
@@ -8063,7 +8063,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 23.129.64.130,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox|nmap|scanner],2026-11-19,2026-11-19
 23.129.64.151,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox|ics|modbus],2026-10-06,2026-10-06
 23.129.64.224,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox|nmap|scanner],2026-10-06,2026-10-06
-23.239.11.64,exploit,router,CVE-2018-14847,[cve|mikrotik|router|rce|fuzz|ics|modbus|nmap|scanner|masscan],2026-06-06,2026-12-22
+23.239.11.64,exploit,router,CVE-2018-14847,[cve|mikrotik|router|rce|fuzz|ics|modbus|nmap|scanner|masscan],2026-06-06,2026-10-21
 23.254.149.27,exploit,xss,CVE-2005-3955,[cve|http|magpierss|xss],2026-09-23,2026-09-23
 24.144.111.80,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox],2026-11-25,2026-11-25
 27.37.68.89,exploit,rce,Redis replication hijack RCE (MODULE LOAD + system.exec),[module-load|rce|redis|reverse-shell|cron|persistence],2026-11-18,2026-11-18
@@ -8267,7 +8267,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 35.210.47.104,exploit,rce,CVE-2017-0144,[eternalblue|rce|smb|windows],2026-11-27,2026-11-27
 35.210.48.46,exploit,rce,CVE-2017-0144,[eternalblue|rce|smb|windows],2026-11-30,2026-11-30
 35.210.49.18,exploit,rce,CVE-2017-0144,[eternalblue|rce|smb|windows],2026-12-16,2026-12-16
-35.210.52.72,exploit,rce,CVE-2017-0144,[eternalblue|rce|smb|windows|nmap|scanner],2026-12-19,2026-12-25
+35.210.52.72,exploit,rce,CVE-2017-0144,[eternalblue|rce|smb|windows|nmap|scanner],2026-12-19,2026-12-19
 35.210.54.75,exploit,rce,CVE-2017-0144,[eternalblue|rce|smb|windows],2026-12-05,2026-12-05
 35.210.54.245,exploit,rce,CVE-2017-0144,[eternalblue|rce|smb|windows],2026-11-01,2026-11-01
 35.210.60.214,exploit,rce,CVE-2017-0144,[eternalblue|rce|smb|windows],2026-11-07,2026-11-24
@@ -8431,51 +8431,37 @@ ip,category,detail,note,tags,first_seen,last_seen
 43.133.80.51,exploit,rce,Redis replication hijack RCE (MODULE LOAD + system.exec),[info|redis|module-load|rce|reverse-shell|cron|persistence],2026-09-25,2026-09-25
 43.230.94.178,exploit,rce,HTTP path command injection (Mirai-family router RCE),[iot|mirai|rce|router|download|infected|worm|handshake],2026-09-20,2026-09-20
 43.230.94.187,exploit,router,CVE-2016-6277,[iot|mozi|netgear|router|rce],2026-12-15,2026-12-15
-45.33.12.122,exploit,router,CVE-2018-14847,[multi-port|cve|mikrotik|router|rce|masscan|scanner|fuzz|ics|modbus],2026-05-21,2026-10-05
-45.33.12.214,exploit,router,CVE-2018-14847,[multi-port|cve|mikrotik|router|rce|nmap|recon|scanner|masscan|fuzz|ics|modbus|credential-disclosure|winbox],2026-05-21,2026-10-11
-45.33.14.5,exploit,router,CVE-2018-14847,[multi-port|cve|mikrotik|router|rce|nmap|recon|scanner|masscan|fuzz|ics|modbus|credential-disclosure|winbox],2026-05-21,2026-10-13
-45.33.14.197,exploit,router,CVE-2018-14847,[multi-port|cve|mikrotik|router|rce|nmap|recon|scanner|masscan|fuzz|ics|modbus|credential-disclosure|winbox],2026-05-21,2026-10-13
-45.33.90.118,exploit,router,CVE-2018-14847,[cve|mikrotik|router|rce|vnc|remote|masscan|scanner|fuzz|ics|modbus],2026-06-22,2026-12-11
-45.33.109.8,exploit,router,CVE-2018-14847,[multi-port|cve|mikrotik|router|rce|nmap|recon|scanner|masscan|fuzz|ics|modbus],2026-05-21,2026-10-10
-45.33.109.18,exploit,router,CVE-2018-14847,[multi-port|cve|mikrotik|router|rce|masscan|scanner|fuzz|ics|modbus|credential-disclosure|winbox|nmap],2026-05-21,2026-10-10
+45.33.12.122,exploit,router,CVE-2018-14847,[multi-port|cve|mikrotik|router|rce|masscan|scanner|fuzz|ics|modbus],2026-05-21,2026-10-04
+45.33.12.214,exploit,router,CVE-2018-14847,[multi-port|cve|mikrotik|router|rce|nmap|recon|scanner|masscan|fuzz|ics|modbus|credential-disclosure|winbox],2026-05-21,2026-10-10
+45.33.14.5,exploit,router,CVE-2018-14847,[multi-port|cve|mikrotik|router|rce|nmap|recon|scanner|masscan|fuzz|ics|modbus|credential-disclosure|winbox],2026-05-21,2026-09-17
+45.33.14.197,exploit,router,CVE-2018-14847,[multi-port|cve|mikrotik|router|rce|nmap|recon|scanner|masscan|fuzz|ics|modbus|credential-disclosure|winbox],2026-05-21,2026-09-19
+45.33.109.8,exploit,router,CVE-2018-14847,[multi-port|cve|mikrotik|router|rce|nmap|recon|scanner|masscan|fuzz|ics|modbus],2026-05-21,2026-09-17
 45.43.37.254,exploit,rce,CVE-2017-9841 (redtail),[crypto|php|rce|redtail|infected|handshake|mirai|worm],2026-03-31,2026-10-19
-45.56.79.53,exploit,router,CVE-2018-14847,[multi-port|cve|mikrotik|router|rce|nmap|recon|scanner|masscan|fuzz|ics|modbus|credential-disclosure|winbox],2026-05-21,2026-09-28
 45.61.185.19,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox|vnc|remote],2026-10-28,2026-10-28
 45.61.187.99,exploit,path-traversal,Generic path traversal probe (/etc/passwd),[http|path-traversal|aws|azure|cloud|credential-theft|traversal|recon|spring],2026-11-28,2026-12-23
 45.61.188.193,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox|vnc|remote|bruteforce|pplsip|sip|voip],2026-10-28,2026-12-02
 45.61.188.204,exploit,router,CVE-2018-14847,[sip|voip|cve|mikrotik|router|rce|nmap|recon|scanner|bruteforce|pplsip|vnc|remote|masscan|fuzz|ics|modbus],2026-07-08,2026-10-23
-45.79.5.11,exploit,router,CVE-2018-14847,[multi-port|cve|mikrotik|router|rce|nmap|recon|scanner|masscan|fuzz|ics|modbus|credential-disclosure|winbox],2026-05-21,2026-10-13
-45.79.8.221,exploit,router,CVE-2018-14847,[multi-port|cve|mikrotik|router|rce|nmap|recon|scanner|masscan|fuzz|ics|modbus|credential-disclosure|winbox],2026-05-21,2026-10-05
-45.79.115.59,exploit,router,CVE-2018-14847,[multi-port|cve|mikrotik|router|rce|nmap|recon|scanner|masscan|fuzz|ics|modbus],2026-05-21,2026-10-11
-45.79.115.134,exploit,router,CVE-2018-14847,[multi-port|cve|mikrotik|router|rce|nmap|recon|scanner|masscan|fuzz|ics|modbus|credential-disclosure|winbox],2026-05-21,2026-12-24
-45.79.149.50,exploit,router,CVE-2018-14847,[fuzz|ics|modbus|credential-disclosure|mikrotik|router|winbox|masscan|scanner|nmap],2026-06-07,2026-11-28
-45.79.149.61,exploit,router,CVE-2018-14847,[remote|vnc|cve|mikrotik|router|rce|fuzz|ics|modbus|masscan|scanner|nmap],2026-05-27,2026-12-19
-45.79.207.71,exploit,router,CVE-2018-14847,[multi-port|cve|mikrotik|router|rce|nmap|recon|scanner|vnc|remote|masscan|fuzz|ics|modbus],2026-05-21,2026-10-12
-45.79.207.110,exploit,router,CVE-2018-14847,[multi-port|cve|mikrotik|router|rce|masscan|scanner|fuzz|ics|modbus|credential-disclosure|winbox],2026-05-21,2026-12-22
-45.79.207.111,exploit,router,CVE-2018-14847,[multi-port|cve|mikrotik|router|rce|nmap|recon|scanner|masscan|fuzz|ics|modbus],2026-05-21,2026-10-10
-45.79.207.129,exploit,router,CVE-2018-14847,[multi-port|cve|mikrotik|router|rce|nmap|recon|scanner|masscan|fuzz|ics|modbus|credential-disclosure|winbox],2026-05-21,2026-10-13
-45.79.207.181,exploit,router,CVE-2018-14847,[nmap|scanner|fuzz|ics|modbus|credential-disclosure|mikrotik|router|winbox|masscan],2026-05-21,2026-11-15
-45.79.207.252,exploit,router,CVE-2018-14847,[multi-port|cve|mikrotik|router|rce|nmap|recon|scanner|masscan|fuzz|ics|modbus|credential-disclosure|winbox],2026-05-21,2026-10-08
-45.79.211.97,exploit,router,CVE-2018-14847,[multi-port|cve|mikrotik|router|rce|nmap|recon|scanner|vnc|remote|masscan|fuzz|ics|modbus|credential-disclosure|winbox],2026-05-21,2026-10-09
+45.79.5.11,exploit,router,CVE-2018-14847,[multi-port|cve|mikrotik|router|rce|nmap|recon|scanner|masscan|fuzz|ics|modbus|credential-disclosure|winbox],2026-05-21,2026-10-11
+45.79.8.221,exploit,router,CVE-2018-14847,[multi-port|cve|mikrotik|router|rce|nmap|recon|scanner|masscan|fuzz|ics|modbus|credential-disclosure|winbox],2026-05-21,2026-10-04
+45.79.115.59,exploit,router,CVE-2018-14847,[multi-port|cve|mikrotik|router|rce|nmap|recon|scanner|masscan|fuzz|ics|modbus],2026-05-21,2026-10-04
+45.79.149.50,exploit,router,CVE-2018-14847,[fuzz|ics|modbus|credential-disclosure|mikrotik|router|winbox|masscan|scanner|nmap],2026-06-07,2026-10-29
+45.79.207.110,exploit,router,CVE-2018-14847,[multi-port|cve|mikrotik|router|rce|masscan|scanner|fuzz|ics|modbus|credential-disclosure|winbox],2026-05-21,2026-12-08
+45.79.207.181,exploit,router,CVE-2018-14847,[nmap|scanner|fuzz|ics|modbus|credential-disclosure|mikrotik|router|winbox|masscan],2026-05-21,2026-09-27
 45.82.78.100,exploit,router,CVE-2018-14847,[cve|mikrotik|router|rce|masscan|scanner|credential-disclosure|winbox],2026-05-21,2026-10-30
 45.82.78.102,exploit,rce,CVE-2017-0144,[multi-port|eternalblue|rce|smb|windows|masscan|scanner|credential-disclosure|mikrotik|router|winbox],2026-05-21,2026-10-23
-45.82.78.103,exploit,router,CVE-2018-14847,[multi-port|cve|mikrotik|router|rce|eternalblue|smb|windows|masscan|scanner|credential-disclosure|winbox],2026-05-21,2026-10-28
 45.82.78.105,exploit,router,CVE-2018-14847,[multi-port|cve|mikrotik|router|rce|ics|modbus|write|masscan|scanner|eternalblue|smb|windows|fuzz],2026-05-21,2026-10-30
 45.82.78.106,exploit,router,CVE-2018-14847,[multi-port|cve|mikrotik|router|rce|eternalblue|smb|windows|ics|modbus|write|masscan|scanner|fuzz],2026-05-21,2026-10-19
-45.82.78.107,exploit,rce,CVE-2017-0144,[eternalblue|rce|smb|windows|cve|mikrotik|router|ics|modbus|write|masscan|scanner|fuzz],2026-05-09,2026-10-30
 45.85.218.117,exploit,rce,CVE-2017-9841 (redtail),[crypto|php|rce|redtail|software|apache|traversal|http],2026-09-28,2026-09-28
-45.95.147.229,exploit,router,CVE-2018-14847,[multi-port|nmap|recon|scanner|vnc|remote|masscan|fuzz|ics|modbus|credential-disclosure|mikrotik|router|winbox],2026-05-21,2026-11-28
 45.135.194.127,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox|ics|modbus|vnc|remote],2026-11-27,2026-12-14
 45.138.12.89,exploit,ssrf,CVE-2024-34351 (Next.js SSRF),[nextjs|rce|software|ssrf|nodejs|credential-theft|git],2026-10-19,2026-10-20
 45.142.193.149,exploit,router,CVE-2018-14847,[cve|mikrotik|router|rce|fortinet|vpn],2026-06-11,2026-10-16
-45.148.9.14,exploit,router,CVE-2018-14847,[sip|voip|cve|mikrotik|router|rce|friendly-scanner|recon|sipvicious|nmap|scanner|vnc|remote|masscan|fuzz|ics|modbus],2026-08-22,2026-09-18
 45.163.68.69,exploit,router,CVE-2016-6277,[iot|mozi|netgear|router|rce],2026-09-20,2026-09-20
 45.198.224.85,exploit,ssrf,CVE-2024-34351 (Next.js SSRF),[nextjs|rce|software|ssrf|nodejs],2026-11-09,2026-11-09
 45.207.192.210,exploit,rce,Redis unauthenticated persistence write (cron),[cron|persistence|rce|redis|info|module-load|reverse-shell],2026-11-18,2026-11-18
 45.249.245.55,exploit,router,CVE-2018-14847,[cve|mikrotik|router|rce|credential-disclosure|winbox],2026-09-17,2026-09-17
 46.105.162.95,exploit,router,CVE-2018-14847,[fuzz|ics|modbus|vnc|remote|masscan|scanner|credential-disclosure|mikrotik|router|winbox|bruteforce|pplsip|sip|voip],2026-10-09,2026-12-11
 46.183.25.136,exploit,wordpress,CVE-2026-63030,[rce|sql|wordpress|api|http],2026-12-03,2026-12-16
-47.83.117.142,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox|masscan|scanner],2026-11-19,2026-11-20
+47.83.117.142,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox|masscan|scanner],2026-11-19,2026-11-19
 47.84.104.188,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox],2026-10-28,2026-10-28
 47.84.107.200,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox],2026-12-22,2026-12-22
 47.84.117.91,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox],2026-09-20,2026-09-20
@@ -8527,12 +8513,13 @@ ip,category,detail,note,tags,first_seen,last_seen
 64.44.141.220,exploit,router,CVE-2018-10561,[gpon|iot|mozi|router|rce|mikrotik|ssh],2026-09-09,2026-09-17
 64.89.163.22,exploit,wordpress,CVE-2026-63030,[container|docker|rce|sql|wordpress|api|http],2026-06-18,2026-09-26
 64.205.72.238,exploit,router,CVE-2018-14847,[ics|modbus|write|credential-disclosure|mikrotik|router|winbox],2026-11-02,2026-11-02
+66.228.53.4,exploit,router,CVE-2018-14847,[fuzz|ics|modbus|nmap|scanner|credential-disclosure|mikrotik|router|winbox|masscan],2026-05-21,2026-12-04
+66.228.53.46,exploit,router,CVE-2018-14847,[multi-port|cve|mikrotik|router|rce|nmap|recon|scanner|masscan|fuzz|ics|modbus],2026-05-21,2026-10-20
 66.228.53.162,exploit,router,CVE-2018-14847,[multi-port|cve|mikrotik|router|rce|fuzz|ics|modbus],2026-05-21,2026-12-23
-66.228.62.150,exploit,router,CVE-2018-14847,[multi-port|cve|mikrotik|router|rce|masscan|scanner|fuzz|ics|modbus|nmap|credential-disclosure|winbox],2026-05-21,2026-10-16
+66.228.53.204,exploit,router,CVE-2018-14847,[cve|mikrotik|router|rce|nmap|recon|scanner|masscan|fuzz|ics|modbus],2026-08-15,2026-11-14
 69.17.3.71,exploit,rce,Redis replication hijack RCE (MODULE LOAD + system.exec),[module-load|rce|redis|reverse-shell|cron|persistence|info],2026-12-13,2026-12-13
 71.6.134.204,exploit,router,CVE-2018-14847,[cve|mikrotik|router|rce|vnc|remote|masscan|scanner|info|redis|dns|fingerprint],2026-07-01,2026-12-04
 71.6.134.228,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox|vnc|remote|masscan|scanner|info|redis],2026-08-30,2026-11-03
-71.6.134.229,exploit,router,CVE-2018-14847,[cve|mikrotik|router|rce|masscan|scanner|dns|fingerprint|credential-disclosure|winbox|nmap],2026-08-25,2026-12-11
 71.6.134.230,exploit,router,CVE-2018-14847,[cve|mikrotik|router|rce|vnc|remote|masscan|scanner|dns|fingerprint|info|redis],2026-03-16,2026-11-13
 71.6.134.231,exploit,router,CVE-2018-14847,[cve|mikrotik|router|rce|credential-disclosure|winbox|masscan|scanner|info|redis],2026-05-21,2026-12-06
 71.6.134.232,exploit,router,CVE-2018-14847,[multi-port|cve|mikrotik|router|rce|vnc|remote|masscan|scanner|dns|fingerprint],2026-05-21,2026-10-01
@@ -8558,9 +8545,10 @@ ip,category,detail,note,tags,first_seen,last_seen
 85.114.55.134,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox],2026-09-17,2026-09-18
 85.239.144.199,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox],2026-12-20,2026-12-20
 86.38.187.123,exploit,router,CVE-2018-14847,[router|zyxel|credential-disclosure|mikrotik|winbox],2026-10-13,2026-10-13
-87.251.64.19,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox|vnc|remote|nmap|scanner],2026-09-17,2026-09-17
-87.251.64.127,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox|ics|modbus|fuzz|nmap|scanner],2026-10-15,2026-11-30
+87.251.64.19,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox|vnc|remote|nmap|scanner],2026-09-17,2026-09-30
+87.251.64.127,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox|ics|modbus|fuzz|nmap|scanner],2026-10-15,2026-10-18
 87.251.64.128,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox],2026-10-24,2026-11-08
+87.251.64.131,exploit,router,CVE-2018-14847,[nmap|scanner|credential-disclosure|mikrotik|router|winbox|ics|modbus|masscan|fuzz],2026-09-16,2026-11-18
 89.42.231.200,exploit,router,CVE-2023-1389 (TP-Link Archer Luci RCE),[iot|luci|rce|router|tplink|hikvision],2026-09-05,2026-09-30
 91.92.35.215,exploit,rce,Redis unauthenticated persistence write (cron),[cron|persistence|rce|redis],2026-12-22,2026-12-25
 91.92.40.236,exploit,ssrf,CVE-2024-34351 (Next.js SSRF),[nextjs|rce|software|ssrf|iot|luci|router|tplink|nodejs|hikvision],2026-09-12,2026-12-03
@@ -8575,7 +8563,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 94.154.43.7,exploit,rce,Redis unauthenticated persistence write (cron),[cron|persistence|rce|redis|info],2026-09-21,2026-09-21
 94.154.43.60,exploit,router,CVE-2023-1389 (TP-Link Archer Luci RCE),[busybox|iot|luci|rce|router|tplink|infected],2026-07-16,2026-10-23
 94.183.174.95,exploit,router,CVE-2023-1389 (TP-Link Archer Luci RCE),[iot|luci|rce|router|tplink],2026-09-07,2026-10-18
-94.183.174.99,exploit,router,CVE-2023-1389 (TP-Link Archer Luci RCE),[iot|luci|rce|router|tplink|masscan|scanner|nmap|fuzz|ics|modbus|vnc|remote],2026-09-21,2026-12-01
+94.183.174.99,exploit,router,CVE-2023-1389 (TP-Link Archer Luci RCE),[iot|luci|rce|router|tplink|masscan|scanner|nmap|fuzz|ics|modbus|vnc|remote],2026-09-21,2026-11-30
 94.183.174.100,exploit,router,CVE-2023-1389 (TP-Link Archer Luci RCE),[iot|luci|rce|router|tplink],2026-10-17,2026-10-21
 95.85.245.227,exploit,rce,CVE-2017-9841 (redtail),[crypto|php|rce|redtail|software|apache|traversal],2026-09-24,2026-09-24
 97.107.138.210,exploit,rce,CVE-2010-0738 / CVE-2015-7501 (JBoss jmx-console/invoker RCE),[api|http|wordpress|ivanti|mdm|mobileiron|deserialization|jboss|rce],2026-10-26,2026-12-16
@@ -8648,8 +8636,8 @@ ip,category,detail,note,tags,first_seen,last_seen
 146.148.10.110,exploit,rce,CVE-2017-0144,[eternalblue|rce|smb|windows],2026-10-03,2026-10-03
 146.190.117.192,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox|ics|modbus|masscan|scanner|dnp3],2026-12-17,2026-12-17
 148.101.41.95,exploit,rce,CVE-2010-0738 / CVE-2015-7501 (JBoss jmx-console/invoker RCE),[deserialization|http|jboss|rce],2026-10-13,2026-10-13
-148.153.56.170,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox|dns|fingerprint|masscan|scanner],2026-05-12,2026-12-22
 149.245.196.34,exploit,router,CVE-2023-1389 (TP-Link Archer Luci RCE),[iot|luci|rce|router|tplink],2026-12-09,2026-12-25
+150.107.36.236,exploit,router,CVE-2018-14847,[nmap|rdp|scanner|zgrab|pptp|dns|fingerprint|masscan|credential-disclosure|mikrotik|router|winbox],2026-06-27,2026-12-26
 151.243.11.26,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox|amplification|ddos|dns|reflector],2026-11-05,2026-12-07
 151.243.11.27,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox|masscan|scanner],2026-11-30,2026-12-25
 151.243.11.28,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox],2026-12-04,2026-12-16
@@ -8657,7 +8645,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 151.243.11.32,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox],2026-11-02,2026-11-02
 151.243.11.35,exploit,router,CVE-2018-14847,[http|credential-disclosure|mikrotik|router|winbox|masscan|scanner],2026-05-22,2026-12-23
 151.243.11.36,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox],2026-11-17,2026-11-17
-151.243.11.37,exploit,router,CVE-2018-14847,[amplification|ddos|dns|credential-disclosure|mikrotik|router|winbox|masscan|scanner],2026-04-24,2026-12-23
+151.243.11.37,exploit,router,CVE-2018-14847,[amplification|ddos|dns|credential-disclosure|mikrotik|router|winbox|masscan|scanner],2026-04-24,2026-11-26
 151.243.11.38,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox],2026-12-20,2026-12-20
 151.243.11.40,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox],2026-11-05,2026-12-20
 151.243.11.42,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox],2026-11-04,2026-11-04
@@ -8666,7 +8654,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 151.243.11.48,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox],2026-12-12,2026-12-12
 151.243.11.49,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox],2026-12-22,2026-12-22
 151.243.11.105,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox],2026-11-06,2026-11-06
-151.243.11.107,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox|masscan|scanner],2026-11-06,2026-12-22
+151.243.11.107,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox|masscan|scanner],2026-11-06,2026-11-06
 151.243.11.111,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox|amplification|ddos|dns|reflector],2026-11-29,2026-11-29
 151.243.11.133,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox],2026-12-24,2026-12-24
 151.243.11.134,exploit,router,CVE-2018-14847,[amplification|ddos|dns|reflector|credential-disclosure|mikrotik|router|winbox],2026-12-06,2026-12-24
@@ -8745,7 +8733,6 @@ ip,category,detail,note,tags,first_seen,last_seen
 156.225.1.47,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox],2026-12-01,2026-12-01
 156.225.1.88,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox],2026-10-26,2026-10-26
 156.225.1.89,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox|nmap|pptp|scanner],2026-08-18,2026-11-12
-156.225.1.90,exploit,router,CVE-2018-14847,[cve|mikrotik|router|rce|credential-disclosure|winbox|ai|api|masscan|scanner|dns|fingerprint],2026-07-24,2026-12-05
 156.225.1.92,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox],2026-09-26,2026-09-26
 156.225.1.93,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox],2026-12-09,2026-12-09
 156.225.1.112,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox],2026-12-20,2026-12-20
@@ -8764,47 +8751,34 @@ ip,category,detail,note,tags,first_seen,last_seen
 165.154.118.215,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox],2026-10-20,2026-10-20
 165.154.119.158,exploit,router,CVE-2018-14847,[cve|mikrotik|router|rce|vnc|remote],2026-06-11,2026-11-24
 165.154.120.30,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox],2026-12-22,2026-12-22
-165.154.163.10,exploit,router,CVE-2018-14847,[multi-port|masscan|scanner|ics|modbus|fuzz|nmap|pptp|dns|fingerprint|credential-disclosure|mikrotik|router|winbox|vnc|remote],2026-05-21,2026-12-21
 165.154.164.79,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox],2026-12-08,2026-12-08
 165.154.218.226,exploit,rce,CVE-2017-9841 (redtail),[crypto|php|rce|redtail|software|apache|traversal],2026-09-26,2026-09-26
 166.0.100.70,exploit,rce,Redis unauthenticated persistence write (cron),[cron|persistence|rce|redis|info|human|ssh],2026-10-04,2026-10-15
 167.71.233.141,exploit,rce,CVE-2017-9841 (redtail),[crypto|php|rce|redtail|software|apache|traversal|http],2026-09-26,2026-09-26
 167.172.94.241,exploit,wordpress,CVE-2026-63030,[rce|sql|wordpress|api|http],2026-09-26,2026-09-26
 168.222.49.29,exploit,rce,Redis unauthenticated persistence write (cron),[info|redis|cron|persistence|rce],2026-10-23,2026-10-31
-170.231.236.98,exploit,router,CVE-2018-14847,[ics|modbus|credential-disclosure|mikrotik|router|winbox|masscan|scanner|info|redis],2026-10-15,2026-12-24
-170.231.237.214,exploit,router,CVE-2018-14847,[ics|modbus|credential-disclosure|mikrotik|router|winbox|masscan|scanner|info|redis],2026-10-04,2026-12-24
+170.231.236.98,exploit,router,CVE-2018-14847,[ics|modbus|credential-disclosure|mikrotik|router|winbox|masscan|scanner|info|redis],2026-10-15,2026-12-13
+170.231.237.214,exploit,router,CVE-2018-14847,[ics|modbus|credential-disclosure|mikrotik|router|winbox|masscan|scanner|info|redis],2026-10-04,2026-12-23
 172.86.81.140,exploit,wordpress,CVE-2026-63030,[rce|sql|wordpress|api|http],2026-09-24,2026-09-25
 172.105.109.85,exploit,rce,CVE-2010-0738 / CVE-2015-7501 (JBoss jmx-console/invoker RCE),[api|http|wordpress|ivanti|mdm|mobileiron|deserialization|jboss|rce],2026-12-12,2026-12-20
 172.180.64.72,exploit,rce,CVE-2021-26855,[exchange|http|rce|windows],2026-09-22,2026-09-22
 172.233.183.40,exploit,router,CVE-2018-14847,[cisco|recon|vpn|vnc|remote|masscan|scanner|ics|modbus|fuzz|info|redis|http|nikto|cgi|router|dlink|hnap|iot|nmap|rdp|zgrab|pptp|credential-disclosure|mikrotik|winbox],2026-06-17,2026-12-11
-172.234.217.192,exploit,router,CVE-2018-14847,[nmap|recon|scanner|masscan|fuzz|ics|modbus|credential-disclosure|mikrotik|router|winbox],2026-05-29,2026-12-16
-172.235.41.44,exploit,router,CVE-2018-14847,[cve|mikrotik|router|rce|vnc|remote|masscan|scanner|fuzz|ics|modbus],2026-06-18,2026-11-27
 172.235.41.110,exploit,router,CVE-2018-14847,[cve|mikrotik|router|rce|fuzz|ics|modbus|masscan|scanner],2026-06-10,2026-10-16
 172.236.17.214,exploit,rce,CVE-2021-41773 / CVE-2021-42013,[apache|rce|software|traversal|http|globalprotect|paloalto|vpn|credential-harvest|nextjs|ssrf|ai|api|credential-theft|php|symfony|phpinfo|cisco|database|sql|rds|rdweb|windows|docker|registry|aws|azure|cloud|git|fortinet|actuator|java|spring|server-status|recon],2026-09-17,2026-09-19
 172.236.28.161,exploit,wordpress,CVE-2026-4020,[api|http|wordpress|gravitysmtp|info-disclosure|ivanti|mdm|mobileiron|deserialization|jboss|rce],2026-10-04,2026-12-25
-172.236.127.133,exploit,router,CVE-2018-14847,[multi-port|cve|mikrotik|router|rce|vnc|remote|fuzz|ics|modbus|masscan|scanner|nmap],2026-05-21,2026-12-04
-172.236.228.38,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox|nmap|scanner|masscan|fuzz|ics|modbus],2026-05-21,2026-12-21
-172.236.228.39,exploit,router,CVE-2018-14847,[cve|mikrotik|router|rce|nmap|recon|scanner|masscan|fuzz|ics|modbus|credential-disclosure|winbox],2026-07-22,2026-12-24
-172.236.228.86,exploit,router,CVE-2018-14847,[multi-port|cve|mikrotik|router|rce|nmap|recon|scanner|masscan|fuzz|ics|modbus],2026-05-21,2026-12-19
-172.236.228.111,exploit,router,CVE-2018-14847,[multi-port|cve|mikrotik|router|rce|vnc|remote|masscan|scanner|ics|modbus|fuzz|credential-disclosure|winbox],2026-05-21,2026-12-24
-172.236.228.115,exploit,router,CVE-2018-14847,[cve|mikrotik|router|rce|nmap|recon|scanner|masscan|fuzz|ics|modbus|credential-disclosure|winbox],2026-07-26,2026-12-24
-172.236.228.193,exploit,router,CVE-2018-14847,[cve|mikrotik|router|rce|nmap|recon|scanner|vnc|remote|masscan|fuzz|ics|modbus|credential-disclosure|winbox],2026-07-28,2026-12-13
-172.236.228.198,exploit,router,CVE-2018-14847,[fuzz|ics|modbus|nmap|scanner|credential-disclosure|mikrotik|router|winbox|masscan],2026-05-15,2026-12-24
-172.236.228.202,exploit,router,CVE-2018-14847,[cve|mikrotik|router|rce|nmap|recon|scanner|vnc|remote|masscan|fuzz|ics|modbus|credential-disclosure|winbox],2026-07-07,2026-12-24
-172.236.228.208,exploit,router,CVE-2018-14847,[cve|mikrotik|router|rce|fuzz|ics|modbus|nmap|scanner|masscan|vnc|remote],2026-05-21,2026-12-20
-172.236.228.218,exploit,router,CVE-2018-14847,[nmap|scanner|credential-disclosure|mikrotik|router|winbox|ics|modbus|masscan|fuzz|vnc|remote],2026-03-31,2026-12-21
+172.236.127.133,exploit,router,CVE-2018-14847,[multi-port|cve|mikrotik|router|rce|vnc|remote|fuzz|ics|modbus|masscan|scanner|nmap],2026-05-21,2026-11-23
+172.236.228.111,exploit,router,CVE-2018-14847,[multi-port|cve|mikrotik|router|rce|vnc|remote|masscan|scanner|ics|modbus|fuzz|credential-disclosure|winbox],2026-05-21,2026-11-27
+172.236.228.115,exploit,router,CVE-2018-14847,[cve|mikrotik|router|rce|nmap|recon|scanner|masscan|fuzz|ics|modbus|credential-disclosure|winbox],2026-07-26,2026-10-21
+172.236.228.198,exploit,router,CVE-2018-14847,[fuzz|ics|modbus|nmap|scanner|credential-disclosure|mikrotik|router|winbox|masscan],2026-05-15,2026-11-06
+172.236.228.208,exploit,router,CVE-2018-14847,[cve|mikrotik|router|rce|fuzz|ics|modbus|nmap|scanner|masscan|vnc|remote],2026-05-21,2026-09-24
+172.236.228.218,exploit,router,CVE-2018-14847,[nmap|scanner|credential-disclosure|mikrotik|router|winbox|ics|modbus|masscan|fuzz|vnc|remote],2026-03-31,2026-12-08
 172.236.228.220,exploit,router,CVE-2018-14847,[cve|mikrotik|router|rce|masscan|scanner|ics|modbus|vnc|remote|fuzz],2026-05-13,2026-12-21
-172.236.228.222,exploit,router,CVE-2018-14847,[fuzz|ics|modbus|masscan|scanner|credential-disclosure|mikrotik|router|winbox|nmap],2026-07-04,2026-12-25
-172.236.228.224,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox|vnc|remote|ics|modbus|masscan|scanner],2026-05-21,2026-12-09
-172.236.228.227,exploit,router,CVE-2018-14847,[cve|mikrotik|router|rce|nmap|recon|scanner|vnc|remote|masscan|fuzz|ics|modbus],2026-06-10,2026-12-21
+172.236.228.222,exploit,router,CVE-2018-14847,[fuzz|ics|modbus|masscan|scanner|credential-disclosure|mikrotik|router|winbox|nmap],2026-07-04,2026-12-04
+172.236.228.227,exploit,router,CVE-2018-14847,[cve|mikrotik|router|rce|nmap|recon|scanner|vnc|remote|masscan|fuzz|ics|modbus],2026-06-10,2026-12-18
 172.236.228.229,exploit,router,CVE-2018-14847,[multi-port|vnc|remote|fuzz|ics|modbus|credential-disclosure|mikrotik|router|winbox|nmap|scanner|masscan],2026-05-21,2026-12-01
-172.236.228.245,exploit,router,CVE-2018-14847,[multi-port|cve|mikrotik|router|rce|masscan|scanner|fuzz|ics|modbus|vnc|remote|nmap],2026-05-21,2026-11-26
-172.239.64.84,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox|nmap|scanner|masscan],2026-06-22,2026-12-05
-172.239.64.155,exploit,router,CVE-2018-14847,[cve|mikrotik|router|rce|credential-disclosure|winbox|nmap|scanner|masscan|fuzz|ics|modbus],2026-06-10,2026-11-03
-172.239.71.244,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox|nmap|scanner|masscan|fuzz|ics|modbus],2026-06-29,2026-11-13
-172.239.71.245,exploit,router,CVE-2018-14847,[fuzz|ics|modbus|nmap|scanner|credential-disclosure|mikrotik|router|winbox|vnc|remote|masscan],2026-06-06,2026-12-18
-173.255.221.189,exploit,router,CVE-2018-14847,[multi-port|cve|mikrotik|router|rce|vnc|remote|masscan|scanner|fuzz|ics|modbus|credential-disclosure|winbox|nmap],2026-05-21,2026-10-09
-173.255.225.15,exploit,router,CVE-2018-14847,[cve|mikrotik|router|rce|nmap|recon|scanner|masscan|fuzz|ics|modbus],2026-09-05,2026-12-04
+172.236.228.245,exploit,router,CVE-2018-14847,[multi-port|cve|mikrotik|router|rce|masscan|scanner|fuzz|ics|modbus|vnc|remote|nmap],2026-05-21,2026-10-03
+172.239.71.245,exploit,router,CVE-2018-14847,[fuzz|ics|modbus|nmap|scanner|credential-disclosure|mikrotik|router|winbox|vnc|remote|masscan],2026-06-06,2026-10-25
+173.255.221.189,exploit,router,CVE-2018-14847,[multi-port|cve|mikrotik|router|rce|vnc|remote|masscan|scanner|fuzz|ics|modbus|credential-disclosure|winbox|nmap],2026-05-21,2026-10-05
 175.6.100.215,exploit,rce,Redis replication hijack RCE (MODULE LOAD + system.exec),[module-load|rce|redis|reverse-shell|cron|persistence|info],2026-10-21,2026-10-21
 175.30.48.143,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox],2026-11-07,2026-11-07
 175.107.2.236,exploit,rce,HTTP path command injection (Mirai-family router RCE),[iot|mirai|rce|router|download|infected|worm],2026-11-08,2026-11-08
@@ -8813,7 +8787,6 @@ ip,category,detail,note,tags,first_seen,last_seen
 176.65.148.2,exploit,rce,CVE-2021-21985,[http|rce|ssrf|vmware|vsphere],2026-09-19,2026-09-20
 176.65.148.207,exploit,router,CVE-2018-14847,[info|redis|credential-disclosure|mikrotik|router|winbox],2026-12-14,2026-12-14
 176.74.69.82,exploit,router,CVE-2016-6277,[iot|mozi|netgear|router|rce],2026-12-02,2026-12-02
-176.125.242.75,exploit,router,CVE-2018-14847,[cve|mikrotik|router|rce|nmap|recon|scanner|vnc|remote|masscan|credential-disclosure|winbox|tomcat],2026-09-12,2026-09-20
 178.20.210.136,exploit,router,CVE-2024-23108 (SonicWall SSL-VPN RCE),[cve|router|sonicwall|vpn],2026-09-27,2026-09-27
 178.20.210.183,exploit,router,CVE-2024-23108 (SonicWall SSL-VPN RCE),[cve|router|sonicwall|vpn],2026-09-27,2026-09-27
 178.62.118.56,exploit,router,CVE-2023-1389 (TP-Link Archer Luci RCE),[iot|luci|rce|router|tplink],2026-12-13,2026-12-13
@@ -8829,23 +8802,20 @@ ip,category,detail,note,tags,first_seen,last_seen
 185.129.62.63,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox|nmap|scanner],2026-11-19,2026-11-19
 185.136.15.55,exploit,router,CVE-2024-23108 (SonicWall SSL-VPN RCE),[cve|router|sonicwall|vpn|fortinet],2026-09-27,2026-09-28
 185.177.72.205,exploit,rce,CVE-2017-9841 (redtail),[remote|vnc|crypto|php|rce|redtail|credential-theft|git|gravitysmtp|info-disclosure|wordpress|phpinfo|config|http|aws|azure|cloud|traversal|nextjs|nodejs],2026-07-10,2026-12-09
-185.191.236.38,exploit,router,CVE-2018-14847,[ics|modbus|credential-disclosure|mikrotik|router|winbox|masscan|scanner],2026-10-06,2026-12-24
-185.220.100.240,exploit,rce,FreePBX unauthenticated command injection,[docker|rce|freepbx|vnc|remote|http|pbx|voip|ics|modbus|write|masscan|scanner|fuzz],2026-06-24,2026-11-19
+185.191.236.38,exploit,router,CVE-2018-14847,[ics|modbus|credential-disclosure|mikrotik|router|winbox|masscan|scanner],2026-10-06,2026-12-20
 185.231.33.46,exploit,router,CVE-2024-21762 (Fortinet SSL-VPN path traversal),[cve|fortinet|path-traversal|vpn|cisco],2026-04-12,2026-09-27
-185.233.247.245,exploit,router,CVE-2018-14847,[cve|mikrotik|router|rce|freepbx|sql|friendly-scanner|recon|sip|sipvicious|voip|nmap|scanner|vnc|remote|masscan|fuzz|ics|modbus|credential-disclosure|winbox],2026-08-17,2026-09-30
+185.233.247.245,exploit,router,CVE-2018-14847,[cve|mikrotik|router|rce|freepbx|sql|friendly-scanner|recon|sip|sipvicious|voip|nmap|scanner|vnc|remote|masscan|fuzz|ics|modbus|credential-disclosure|winbox],2026-08-17,2026-09-18
 187.14.87.23,exploit,rce,CVE-2025-57819 (FreePBX),[freepbx|rce|sql],2026-12-09,2026-12-09
 187.143.224.145,exploit,rce,CVE-2021-44228,[java|log4shell|rce|software],2026-12-10,2026-12-10
 188.125.237.75,exploit,rce,CVE-2019-0708,[bluekeep|rdp|rce|windows],2026-11-11,2026-11-11
-190.2.145.165,exploit,router,CVE-2018-14847,[sip|voip|credential-disclosure|mikrotik|router|winbox|vnc|remote|nmap|scanner|masscan|fuzz|ics|modbus],2026-11-20,2026-12-25
+190.2.145.165,exploit,router,CVE-2018-14847,[sip|voip|credential-disclosure|mikrotik|router|winbox|vnc|remote|nmap|scanner|masscan|fuzz|ics|modbus],2026-11-20,2026-12-11
 190.10.8.95,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox|ics|modbus|fuzz|masscan|scanner|vnc|remote],2026-08-04,2026-12-14
 190.92.96.7,exploit,router,CVE-2018-10561,[gpon|iot|mozi|router|rce],2026-10-04,2026-10-04
 190.211.252.4,exploit,router,CVE-2018-14847,[sip|voip|credential-disclosure|mikrotik|router|winbox],2026-09-29,2026-09-30
-192.42.116.21,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox|ics|modbus|write|fuzz|vnc|remote|freepbx|http|pbx|voip|masscan|scanner|infected],2026-06-16,2026-12-01
 192.42.116.48,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox|ics|modbus|write|infected],2026-09-04,2026-11-19
 192.42.116.54,exploit,rce,FreePBX unauthenticated command injection,[freepbx|rce|credential-harvest|docker|vnc|remote],2026-06-23,2026-11-06
 192.42.116.56,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox|vnc|remote|fuzz|ics|modbus|alpine|docker|infected],2026-06-17,2026-12-06
-192.42.116.116,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox|docker|rce|vnc|remote|masscan|scanner|fuzz|ics|modbus|infected],2026-06-17,2026-11-08
-192.42.116.145,exploit,router,CVE-2018-14847,[cve|mikrotik|router|rce|nmap|recon|scanner|masscan|fuzz|ics|modbus|freepbx|http|pbx|voip|container|docker|vnc|remote],2026-06-27,2026-12-06
+192.42.116.116,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox|docker|rce|vnc|remote|masscan|scanner|fuzz|ics|modbus|infected],2026-06-17,2026-10-29
 192.236.165.84,exploit,rce,Redis unauthenticated persistence write (cron),[container|docker|rce|image-enum|cron|persistence|redis|info],2026-10-29,2026-11-07
 192.236.171.17,exploit,rce,Redis unauthenticated persistence write (cron),[docker|container|rce|credential-harvest|ai|api|cron|persistence|redis|info|alpine],2026-10-21,2026-10-30
 192.241.184.196,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox|masscan|scanner|ics|modbus|dnp3],2026-12-21,2026-12-21
@@ -8861,12 +8831,11 @@ ip,category,detail,note,tags,first_seen,last_seen
 193.187.110.148,exploit,router,CVE-2024-23108 (SonicWall SSL-VPN RCE),[cve|router|sonicwall|vpn],2026-09-27,2026-09-27
 193.187.110.153,exploit,router,CVE-2024-23108 (SonicWall SSL-VPN RCE),[cve|router|sonicwall|vpn],2026-09-28,2026-09-28
 194.50.16.198,exploit,router,CVE-2018-14847,[multi-port|nmap|recon|scanner|vnc|remote|masscan|fuzz|ics|modbus|freepbx|http|pbx|voip|fortinet|sonicwall|vpn|credential-disclosure|mikrotik|router|winbox|friendly-scanner|sip|sipvicious],2026-05-21,2026-12-26
-194.164.107.4,exploit,router,CVE-2018-14847,[multi-port|cve|mikrotik|router|rce|vnc|remote|masscan|scanner|dns|fingerprint|credential-disclosure|winbox],2026-05-21,2026-12-20
-194.164.107.5,exploit,router,CVE-2018-14847,[multi-port|masscan|scanner|info|redis|dns|fingerprint|credential-disclosure|mikrotik|router|winbox],2026-05-21,2026-12-23
-194.164.107.6,exploit,router,CVE-2018-14847,[multi-port|cve|mikrotik|router|rce|vnc|remote|masscan|scanner|dns|fingerprint|credential-disclosure|winbox],2026-05-21,2026-12-16
+194.164.107.4,exploit,router,CVE-2018-14847,[multi-port|cve|mikrotik|router|rce|vnc|remote|masscan|scanner|dns|fingerprint|credential-disclosure|winbox],2026-05-21,2026-11-15
+194.164.107.5,exploit,router,CVE-2018-14847,[multi-port|masscan|scanner|info|redis|dns|fingerprint|credential-disclosure|mikrotik|router|winbox],2026-05-21,2026-11-08
+194.164.107.6,exploit,router,CVE-2018-14847,[multi-port|cve|mikrotik|router|rce|vnc|remote|masscan|scanner|dns|fingerprint|credential-disclosure|winbox],2026-05-21,2026-12-09
 194.187.179.131,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox],2026-09-28,2026-09-28
 194.187.179.141,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox],2026-12-18,2026-12-18
-194.195.210.47,exploit,router,CVE-2018-14847,[multi-port|cve|mikrotik|router|rce|nmap|recon|scanner|masscan|fuzz|ics|modbus|credential-disclosure|winbox],2026-05-21,2026-10-03
 194.233.84.90,exploit,rce,CVE-2017-9841 (redtail),[crypto|php|rce|redtail|software|apache|traversal|http],2026-09-20,2026-09-20
 195.80.150.214,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox],2026-12-25,2026-12-25
 195.96.138.104,exploit,router,CVE-2018-14847,[vnc|remote|credential-disclosure|mikrotik|router|winbox|masscan|scanner|nmap|ics|modbus|fuzz],2026-08-26,2026-12-05
@@ -8880,8 +8849,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 202.47.54.60,exploit,router,CVE-2016-6277,[iot|mozi|netgear|router|rce],2026-10-05,2026-10-05
 202.63.202.84,exploit,router,CVE-2016-6277,[iot|mozi|netgear|router|rce],2026-09-30,2026-09-30
 202.70.139.206,exploit,router,CVE-2018-10561,[gpon|iot|mozi|router|rce],2026-12-05,2026-12-05
-203.55.131.3,exploit,router,CVE-2018-14847,[multi-port|vnc|remote|masscan|scanner|info|redis|dns|fingerprint|credential-disclosure|mikrotik|router|winbox],2026-05-21,2026-12-23
-203.55.131.5,exploit,router,CVE-2018-14847,[multi-port|remote|vnc|cve|mikrotik|router|rce|masscan|scanner|info|redis|credential-disclosure|winbox|dns|fingerprint],2026-05-21,2026-12-14
+203.55.131.5,exploit,router,CVE-2018-14847,[multi-port|remote|vnc|cve|mikrotik|router|rce|masscan|scanner|info|redis|credential-disclosure|winbox|dns|fingerprint],2026-05-21,2026-10-28
 204.76.203.31,exploit,rce,CVE-2017-9841 (redtail),[crypto|php|rce|redtail|actuator|http|java|spring|credential-theft|git|credential-harvest|nextjs|nodejs|info|redis|recon],2026-09-18,2026-09-20
 206.189.203.122,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox],2026-10-26,2026-10-26
 207.90.244.17,exploit,rce,CVE-2019-0708,[bluekeep|rdp|rce|windows],2026-12-04,2026-12-04
@@ -8898,14 +8866,12 @@ ip,category,detail,note,tags,first_seen,last_seen
 213.111.155.75,exploit,rce,CVE-2012-1823 (PHP-CGI argument injection),[php|rce|software],2026-10-15,2026-10-15
 213.209.159.154,exploit,rce,CVE-2017-9841 (redtail),[http|credential-harvest|crypto|php|rce|redtail|phpinfo|credential-theft|symfony|aws|azure|cloud|traversal],2026-07-13,2026-09-25
 216.126.239.120,exploit,rce,CVE-2025-57819 (FreePBX),[freepbx|rce|sql],2026-12-09,2026-12-09
-216.226.76.20,exploit,router,CVE-2018-14847,[cve|mikrotik|router|rce|vnc|remote|masscan|scanner|dns|fingerprint],2026-06-17,2026-12-21
-216.226.76.30,exploit,router,CVE-2018-14847,[cve|mikrotik|router|rce|masscan|scanner|info|redis|dns|fingerprint|vnc|remote|credential-disclosure|winbox],2026-08-25,2026-12-01
-216.226.77.10,exploit,router,CVE-2018-14847,[cve|mikrotik|router|rce|vnc|remote|masscan|scanner|info|redis|dns|fingerprint],2026-07-16,2026-12-23
+216.226.76.30,exploit,router,CVE-2018-14847,[cve|mikrotik|router|rce|masscan|scanner|info|redis|dns|fingerprint|vnc|remote|credential-disclosure|winbox],2026-08-25,2026-11-26
 216.226.77.20,exploit,router,CVE-2018-14847,[cve|mikrotik|router|rce|vnc|remote|masscan|scanner|info|redis|dns|fingerprint|credential-disclosure|winbox],2026-07-14,2026-12-23
-216.226.77.30,exploit,router,CVE-2018-14847,[cve|mikrotik|router|rce|vnc|remote|masscan|scanner|info|redis],2026-07-31,2026-12-14
-216.226.78.10,exploit,router,CVE-2018-14847,[masscan|scanner|credential-disclosure|mikrotik|router|winbox|info|redis|dns|fingerprint|vnc|remote],2026-09-27,2026-12-23
+216.226.77.30,exploit,router,CVE-2018-14847,[cve|mikrotik|router|rce|vnc|remote|masscan|scanner|info|redis],2026-07-31,2026-10-27
+216.226.78.10,exploit,router,CVE-2018-14847,[masscan|scanner|credential-disclosure|mikrotik|router|winbox|info|redis|dns|fingerprint|vnc|remote],2026-09-27,2026-12-16
 216.226.78.20,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox],2026-12-23,2026-12-23
-216.226.78.30,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox|info|redis|vnc|remote|masscan|scanner|dns|fingerprint],2026-10-14,2026-12-23
+216.226.78.30,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox|info|redis|vnc|remote|masscan|scanner|dns|fingerprint],2026-10-14,2026-12-16
 218.236.255.132,exploit,rce,CVE-2017-9841 (redtail),[crypto|php|rce|redtail|software|apache|traversal|http],2026-09-22,2026-09-22
 220.202.112.3,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox],2026-12-09,2026-12-09
 220.202.112.65,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox],2026-12-14,2026-12-14
@@ -9243,7 +9209,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 31.97.178.35,intrusion,router,MikroTik RouterOS hijack,[mikrotik|router|rce|human|ssh|ddns|persistence],2026-12-20,2026-12-20
 31.131.31.177,intrusion,remote,VNC session established,[remote|vnc],2026-12-07,2026-12-07
 31.133.0.235,intrusion,remote,VNC session established,[fuzz|ics|modbus|vnc|remote],2026-10-06,2026-11-23
-31.184.195.246,intrusion,remote,VNC session established,[info|redis|vnc|remote|masscan|scanner],2026-10-13,2026-12-25
+31.184.195.246,intrusion,remote,VNC session established,[info|redis|vnc|remote|masscan|scanner],2026-10-13,2026-10-15
 31.207.75.117,intrusion,connect,PPTP tunnel established,[pptp],2026-12-11,2026-12-11
 34.1.250.121,intrusion,remote,VNC session established,[remote|vnc],2026-11-15,2026-11-15
 34.3.94.19,intrusion,remote,VNC session established,[remote|vnc],2026-11-20,2026-11-20
@@ -9279,7 +9245,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 35.210.110.106,intrusion,remote,VNC session established,[vnc|remote],2026-12-10,2026-12-10
 35.210.114.224,intrusion,remote,VNC session established,[remote|vnc],2026-12-15,2026-12-15
 35.210.142.71,intrusion,remote,VNC session established,[nmap|scanner|vnc|remote],2026-11-10,2026-12-12
-35.210.184.157,intrusion,remote,VNC session established,[remote|vnc|nmap|scanner],2026-11-28,2026-12-22
+35.210.184.157,intrusion,remote,VNC session established,[remote|vnc|nmap|scanner],2026-11-28,2026-11-28
 35.210.198.246,intrusion,remote,VNC session established,[vnc|remote],2026-12-12,2026-12-12
 35.210.208.132,intrusion,remote,VNC session established,[nmap|scanner|vnc|remote],2026-11-01,2026-12-21
 35.210.212.218,intrusion,remote,VNC session established,[remote|vnc|info|redis],2026-11-17,2026-11-17
@@ -9636,7 +9602,6 @@ ip,category,detail,note,tags,first_seen,last_seen
 66.116.225.71,intrusion,ssh,Interactive SSH session (5+ distinct commands),[worm|crypto|infected|backdoor|human|ssh],2026-09-09,2026-12-01
 66.116.253.148,intrusion,ssh,Interactive SSH session (5+ distinct commands),[worm|crypto|infected|backdoor|human|ssh],2026-10-16,2026-12-01
 66.179.10.139,intrusion,remote,,[vnc|remote|nmap|rdp|scanner|zgrab],2026-05-06,2026-12-26
-66.228.53.157,intrusion,remote,VNC session established,[multi-port|vnc|remote|fuzz|ics|modbus|nmap|scanner],2026-05-21,2026-12-12
 66.234.159.166,intrusion,remote,VNC session established,[remote|vnc],2026-12-17,2026-12-17
 66.234.159.191,intrusion,remote,VNC session established,[remote|vnc],2026-12-17,2026-12-17
 66.234.159.193,intrusion,remote,VNC session established,[remote|vnc],2026-12-17,2026-12-17
@@ -9779,9 +9744,9 @@ ip,category,detail,note,tags,first_seen,last_seen
 87.199.198.250,intrusion,connect,PPTP tunnel established,[pptp],2026-11-27,2026-11-27
 87.251.64.121,intrusion,remote,VNC session established,[remote|vnc],2026-10-20,2026-10-20
 87.251.64.124,intrusion,ics,Modbus coil register polling (unauthorized ICS read),[fuzz|ics|modbus],2026-10-21,2026-10-21
-87.251.64.126,intrusion,ics,Modbus coil register polling (unauthorized ICS read),[nmap|scanner|ics|modbus|fuzz],2026-10-14,2026-11-13
+87.251.64.126,intrusion,ics,Modbus coil register polling (unauthorized ICS read),[nmap|scanner|ics|modbus|fuzz],2026-10-14,2026-11-26
 87.251.64.129,intrusion,ics,Modbus coil register polling (unauthorized ICS read),[nmap|recon|scanner|ics|modbus|fuzz|masscan],2026-09-14,2026-10-20
-87.251.64.132,intrusion,ics,Modbus coil register polling (unauthorized ICS read),[fuzz|ics|modbus|nmap|scanner],2026-11-01,2026-11-03
+87.251.64.132,intrusion,ics,Modbus coil register polling (unauthorized ICS read),[fuzz|ics|modbus|nmap|scanner],2026-11-01,2026-11-26
 87.251.64.143,intrusion,ics,Modbus coil register polling (unauthorized ICS read),[fuzz|ics|modbus],2026-12-24,2026-12-24
 88.205.172.170,intrusion,ssh,Interactive SSH session (5+ distinct commands),[worm|crypto|infected|backdoor|human|ssh],2026-05-13,2026-12-17
 88.214.23.100,intrusion,ssh,Interactive SSH session (5+ distinct commands),[worm|crypto|infected|backdoor|human|ssh],2026-11-23,2026-11-23
@@ -10291,7 +10256,6 @@ ip,category,detail,note,tags,first_seen,last_seen
 134.122.94.215,intrusion,remote,VNC session established,[remote|vnc],2026-12-09,2026-12-20
 134.122.107.213,intrusion,remote,VNC session established,[remote|vnc],2026-10-05,2026-10-05
 134.175.222.132,intrusion,remote,VNC session established,[remote|vnc],2026-07-02,2026-12-20
-134.209.217.177,intrusion,remote,VNC session established,[nmap|recon|scanner|vnc|remote|masscan|fuzz|ics|modbus],2026-09-15,2026-09-21
 134.228.96.62,intrusion,router,MikroTik RouterOS hijack,[mikrotik|router|rce|human|ssh|ddns|persistence],2026-12-16,2026-12-16
 134.228.172.209,intrusion,router,MikroTik RouterOS hijack,[mikrotik|router|rce|human|ssh|ddns|persistence],2026-12-16,2026-12-16
 135.125.226.234,intrusion,software,Docker daemon takeover,[container|docker|rce|credential-harvest],2026-08-18,2026-09-25
@@ -10508,7 +10472,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 147.224.162.134,intrusion,router,MikroTik RouterOS hijack,[mikrotik|router|rce|human|ssh|ddns|persistence],2026-08-31,2026-09-28
 148.103.14.230,intrusion,ssh,Interactive SSH session (5+ distinct commands),[human|ssh|worm|crypto|infected|backdoor],2026-11-30,2026-12-17
 148.153.56.174,intrusion,remote,VNC session established,[vnc|remote|nmap|pptp|scanner|masscan],2026-08-05,2026-12-23
-148.153.188.246,intrusion,remote,VNC session established,[docker|nmap|rdp|scanner|zgrab|vnc|remote|masscan],2026-05-13,2026-12-13
+148.153.188.246,intrusion,remote,VNC session established,[docker|nmap|rdp|scanner|zgrab|vnc|remote|masscan],2026-05-13,2026-12-05
 148.153.188.254,intrusion,ics,Modbus coil register polling (unauthorized ICS read),[info|redis|dns|fingerprint|masscan|scanner|ics|modbus|fuzz|nmap|pptp|rdp|zgrab],2026-06-04,2026-12-23
 148.216.108.65,intrusion,software,Docker daemon takeover,[container|docker|rce|credential-harvest],2026-06-05,2026-10-06
 149.34.245.22,intrusion,remote,VNC session established,[remote|vnc],2026-09-24,2026-09-24
@@ -10523,7 +10487,6 @@ ip,category,detail,note,tags,first_seen,last_seen
 149.113.96.219,intrusion,software,Docker daemon takeover,[container|docker|rce],2026-11-25,2026-11-25
 149.245.193.56,intrusion,software,Docker daemon takeover,[docker|rce],2026-12-24,2026-12-24
 150.5.146.193,intrusion,ssh,Interactive SSH session (5+ distinct commands),[human|ssh|worm|crypto|infected|backdoor],2026-11-27,2026-12-03
-150.107.38.251,intrusion,remote,VNC session established,[vnc|remote|masscan|scanner|ics|modbus|fuzz|nmap|pptp|rdp|zgrab],2026-06-09,2026-12-23
 150.107.210.168,intrusion,remote,VNC session established,[remote|vnc],2026-11-06,2026-11-28
 150.109.4.192,intrusion,remote,VNC session established,[remote|vnc],2026-09-04,2026-11-28
 150.109.159.253,intrusion,connect,PPTP tunnel established,[pptp],2026-12-15,2026-12-15
@@ -10664,7 +10627,6 @@ ip,category,detail,note,tags,first_seen,last_seen
 159.253.36.225,intrusion,ssh,Interactive SSH session (5+ distinct commands),[human|ssh|worm|crypto|infected|backdoor],2026-12-15,2026-12-15
 160.119.76.10,intrusion,connect,,[pptp|ics|modbus|fuzz],2026-05-06,2026-10-29
 160.119.76.123,intrusion,connect,PPTP tunnel established,[pptp],2026-09-20,2026-09-20
-160.119.76.210,intrusion,remote,VNC session established,[nmap|recon|scanner|vnc|remote|masscan|fuzz|ics|modbus],2026-07-23,2026-11-02
 160.251.231.65,intrusion,ssh,Interactive SSH session (5+ distinct commands),[human|ssh|worm|crypto|infected|backdoor],2026-12-17,2026-12-17
 161.33.230.48,intrusion,remote,VNC session established,[remote|vnc],2026-07-05,2026-10-21
 161.35.121.0,intrusion,remote,VNC session established,[remote|vnc],2026-09-17,2026-09-17
@@ -10692,7 +10654,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 162.243.50.222,intrusion,remote,VNC session established,[remote|vnc],2026-12-12,2026-12-12
 162.248.100.97,intrusion,ssh,Interactive SSH session (5+ distinct commands),[worm|crypto|infected|backdoor|human|ssh],2026-11-07,2026-12-01
 162.248.100.206,intrusion,remote,VNC session established,[remote|vnc],2026-09-18,2026-09-18
-163.5.26.151,intrusion,remote,VNC session established,[remote|vnc],2026-12-24,2026-12-24
+163.5.26.151,intrusion,remote,VNC session established,[remote|vnc],2026-12-24,2026-12-26
 163.5.26.230,intrusion,remote,VNC session established,[remote|vnc],2026-12-15,2026-12-15
 163.5.26.231,intrusion,remote,VNC session established,[remote|vnc],2026-12-13,2026-12-16
 163.7.1.218,intrusion,ssh,Interactive SSH session (5+ distinct commands),[worm|crypto|infected|backdoor|human|ssh],2026-05-16,2026-12-19
@@ -10792,7 +10754,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 172.216.244.35,intrusion,remote,VNC session established,[remote|vnc],2026-10-01,2026-10-01
 172.233.178.66,intrusion,ics,Modbus coil register polling (unauthorized ICS read),[multi-port|ics|modbus|nmap|scanner|masscan|fuzz],2026-05-21,2026-11-11
 172.235.40.131,intrusion,ics,Modbus coil register polling (unauthorized ICS read),[multi-port|masscan|scanner|fuzz|ics|modbus|nmap],2026-05-21,2026-12-25
-172.236.228.197,intrusion,ics,Modbus coil register polling (unauthorized ICS read),[multi-port|fuzz|ics|modbus|masscan|scanner|vnc|remote],2026-05-21,2026-12-17
+172.236.228.197,intrusion,ics,Modbus coil register polling (unauthorized ICS read),[multi-port|fuzz|ics|modbus|masscan|scanner|vnc|remote],2026-05-21,2026-09-22
 172.245.195.21,intrusion,remote,VNC session established,[remote|vnc],2026-08-01,2026-11-17
 173.209.5.64,intrusion,remote,VNC session established,[vnc|remote],2026-12-17,2026-12-17
 173.209.5.81,intrusion,remote,VNC session established,[remote|vnc],2026-12-18,2026-12-18
@@ -10935,7 +10897,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 185.126.82.90,intrusion,remote,VNC session established,[remote|vnc],2026-12-02,2026-12-02
 185.129.62.62,intrusion,ics,Modbus coil register polling (unauthorized ICS read),[fuzz|ics|modbus],2026-10-06,2026-10-06
 185.135.159.41,intrusion,router,MikroTik RouterOS hijack,[ddns|mikrotik|persistence|router|rce],2026-12-06,2026-12-06
-185.136.15.17,intrusion,remote,VNC session established,[fuzz|ics|modbus|vnc|remote|masscan|scanner],2026-10-26,2026-12-20
+185.136.15.17,intrusion,remote,VNC session established,[fuzz|ics|modbus|vnc|remote|masscan|scanner],2026-10-26,2026-10-26
 185.136.205.177,intrusion,ssh,Interactive SSH session (5+ distinct commands),[human|ssh|worm|crypto|infected|backdoor],2026-12-19,2026-12-19
 185.141.61.156,intrusion,connect,PPTP tunnel established,[pptp],2026-10-02,2026-10-02
 185.141.216.56,intrusion,connect,PPTP tunnel established,[pptp],2026-11-21,2026-11-23
@@ -11052,16 +11014,14 @@ ip,category,detail,note,tags,first_seen,last_seen
 190.223.36.108,intrusion,remote,VNC session established,[vnc|remote],2026-12-16,2026-12-16
 190.230.219.208,intrusion,ssh,Interactive SSH session (5+ distinct commands),[worm|crypto|infected|backdoor|human|ssh],2026-10-23,2026-12-02
 191.37.76.156,intrusion,ssh,Interactive SSH session (5+ distinct commands),[worm|crypto|infected|backdoor|human|ssh],2026-09-10,2026-12-16
+191.84.240.75,intrusion,ssh,Interactive SSH session (5+ distinct commands),[human|ssh|worm|crypto|infected|backdoor],2026-12-26,2026-12-26
 191.84.242.43,intrusion,ssh,Interactive SSH session (5+ distinct commands),[human|ssh|worm|crypto|infected|backdoor],2026-12-22,2026-12-22
 191.180.161.164,intrusion,router,MikroTik RouterOS hijack,[mikrotik|router|rce|human|ssh|ddns|persistence],2026-11-13,2026-11-13
 191.217.210.48,intrusion,software,container filesystem credential extraction,[docker|image-enum|credential-harvest],2026-12-10,2026-12-12
 192.3.13.106,intrusion,remote,VNC session established,[remote|vnc],2026-12-18,2026-12-20
-192.42.116.18,intrusion,software,container filesystem credential extraction,[credential-harvest|docker|fuzz|ics|modbus|rce|vnc|remote|masscan|scanner],2026-06-24,2026-11-19
+192.42.116.18,intrusion,software,container filesystem credential extraction,[credential-harvest|docker|fuzz|ics|modbus|rce|vnc|remote|masscan|scanner],2026-06-24,2026-11-06
 192.42.116.47,intrusion,software,Docker daemon takeover,[container|docker|rce|vnc|remote],2026-06-14,2026-12-06
 192.42.116.92,intrusion,software,Docker daemon takeover,[container|docker|rce|ics|modbus|vnc|remote|freepbx|http|pbx|voip],2026-06-14,2026-11-06
-192.42.116.100,intrusion,software,Docker daemon takeover,[container|docker|rce|alpine|infected|vnc|remote|masscan|scanner|fuzz|ics|modbus],2026-06-18,2026-10-26
-192.42.116.103,intrusion,software,Docker daemon takeover,[container|docker|rce|infected|fuzz|ics|modbus|masscan|scanner],2026-06-16,2026-12-21
-192.42.116.104,intrusion,software,Docker daemon takeover,[docker|rce|ics|modbus|vnc|remote|masscan|scanner|nmap],2026-06-24,2026-12-21
 192.42.116.115,intrusion,software,Docker daemon takeover,[container|docker|rce|credential-harvest|image-enum|vnc|remote|freepbx|http|pbx|voip],2026-06-18,2026-12-15
 192.76.153.253,intrusion,software,Docker daemon takeover,[container|docker|rce|infected|ics|modbus],2026-06-18,2026-10-06
 192.88.180.143,intrusion,software,Docker daemon takeover,[docker|rce|container],2026-11-12,2026-11-12
@@ -11104,7 +11064,6 @@ ip,category,detail,note,tags,first_seen,last_seen
 194.127.165.184,intrusion,remote,VNC session established,[remote|vnc],2026-12-17,2026-12-17
 194.127.165.187,intrusion,remote,VNC session established,[remote|vnc],2026-12-17,2026-12-17
 194.127.165.247,intrusion,remote,VNC session established,[remote|vnc],2026-12-17,2026-12-17
-194.165.16.162,intrusion,remote,VNC session established,[multi-port|vnc|remote|masscan|scanner|fuzz|ics|modbus],2026-05-21,2026-11-11
 194.180.174.28,intrusion,ics,Modbus coil register polling (unauthorized ICS read),[ics|modbus|fuzz],2026-12-14,2026-12-14
 194.187.178.158,intrusion,remote,,[vnc|remote|nmap|scanner],2026-05-06,2026-12-13
 195.20.115.241,intrusion,remote,VNC session established,[remote|vnc],2026-10-22,2026-10-22
@@ -11181,7 +11140,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 202.165.22.173,intrusion,ssh,Interactive SSH session (5+ distinct commands),[worm|crypto|infected|backdoor|human|ssh],2026-10-04,2026-11-28
 202.165.26.170,intrusion,ssh,Interactive SSH session (5+ distinct commands),[worm|crypto|infected|backdoor|human|ssh],2026-10-13,2026-12-03
 203.25.223.151,intrusion,software,Docker daemon takeover,[container|docker|rce],2026-04-01,2026-12-01
-203.55.131.4,intrusion,connect,,[openvpn|vnc|remote|masscan|scanner|info|redis|dns|fingerprint],2026-04-15,2026-12-23
+203.55.131.4,intrusion,connect,,[openvpn|vnc|remote|masscan|scanner|info|redis|dns|fingerprint],2026-04-15,2026-11-05
 203.96.226.38,intrusion,remote,VNC session established,[remote|vnc],2026-07-20,2026-12-04
 203.113.105.99,intrusion,ssh,Interactive SSH session (5+ distinct commands),[worm|crypto|infected|backdoor|human|ssh],2026-10-30,2026-11-29
 203.170.190.117,intrusion,remote,VNC session established,[remote|vnc],2026-11-04,2026-11-04
@@ -11233,7 +11192,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 212.132.111.47,intrusion,remote,,[rdp|nmap|scanner|zgrab],2026-05-15,2026-11-17
 212.132.118.184,intrusion,remote,,[vnc|remote|nmap|rdp|scanner|zgrab],2026-05-06,2026-11-25
 212.189.31.232,intrusion,software,Docker daemon takeover,[container|docker|rce],2026-11-12,2026-11-12
-213.6.162.17,intrusion,remote,VNC session established,[vnc|remote|nmap|scanner|masscan],2026-10-29,2026-10-31
+213.6.162.17,intrusion,remote,VNC session established,[vnc|remote|nmap|scanner|masscan],2026-10-29,2026-10-29
 213.32.67.132,intrusion,ssh,Interactive SSH session (5+ distinct commands),[human|ssh|worm|crypto|infected|backdoor],2026-12-15,2026-12-15
 213.67.210.12,intrusion,router,MikroTik RouterOS hijack,[mikrotik|router|rce|human|ssh|ddns|persistence],2026-07-08,2026-12-02
 213.177.179.27,intrusion,connect,,[pptp],2026-05-06,2026-09-19
@@ -11249,7 +11208,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 216.75.142.67,intrusion,software,Docker daemon takeover,[container|docker|rce|image-enum|info|redis],2026-10-30,2026-11-11
 216.158.95.190,intrusion,connect,PPTP tunnel established,[pptp],2026-10-30,2026-10-31
 216.158.235.118,intrusion,remote,VNC session established,[remote|vnc],2026-10-18,2026-10-18
-216.226.76.10,intrusion,remote,VNC session established,[multi-port|masscan|scanner|dns|fingerprint|vnc|remote],2026-05-21,2026-12-23
+216.226.76.10,intrusion,remote,VNC session established,[multi-port|masscan|scanner|dns|fingerprint|vnc|remote],2026-05-21,2026-11-30
 216.245.184.148,intrusion,remote,VNC session established,[nmap|scanner|vnc|remote|fuzz|ics|modbus|masscan],2026-09-30,2026-09-30
 216.250.113.165,intrusion,software,Docker daemon takeover,[docker|rce|image-enum],2026-10-20,2026-10-20
 217.31.165.70,intrusion,ssh,Interactive SSH session (5+ distinct commands),[worm|crypto|infected|backdoor|human|ssh],2026-11-26,2026-12-01
@@ -12241,7 +12200,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 43.133.81.133,recon,rdp,RDP scanner tool fingerprint (nmap/zgrab/placeholder credential),[nmap|rdp|scanner|zgrab],2026-09-30,2026-12-17
 43.133.90.155,recon,rdp,RDP scanner tool fingerprint (nmap/zgrab/placeholder credential),[nmap|rdp|scanner|zgrab],2026-10-08,2026-11-17
 43.133.253.95,recon,rdp,RDP scanner tool fingerprint (nmap/zgrab/placeholder credential),[nmap|rdp|scanner|zgrab],2026-09-30,2026-10-10
-43.134.11.201,recon,rdp,RDP scanner tool fingerprint (nmap/zgrab/placeholder credential),[nmap|rdp|scanner|zgrab],2026-06-04,2026-12-25
+43.134.11.201,recon,rdp,RDP scanner tool fingerprint (nmap/zgrab/placeholder credential),[nmap|rdp|scanner|zgrab],2026-06-04,2026-12-26
 43.134.23.43,recon,rdp,RDP scanner tool fingerprint (nmap/zgrab/placeholder credential),[nmap|rdp|scanner|zgrab],2026-11-18,2026-12-09
 43.134.83.191,recon,rdp,RDP scanner tool fingerprint (nmap/zgrab/placeholder credential),[nmap|rdp|scanner|zgrab],2026-11-08,2026-11-09
 43.135.160.30,recon,rdp,RDP scanner tool fingerprint (nmap/zgrab/placeholder credential),[nmap|rdp|scanner|zgrab|masscan],2026-10-20,2026-10-20
@@ -13193,11 +13152,10 @@ ip,category,detail,note,tags,first_seen,last_seen
 66.222.214.95,recon,rdp,RDP scanner tool fingerprint (nmap/zgrab/placeholder credential),[nmap|rdp|scanner|zgrab],2026-12-03,2026-12-25
 66.222.227.120,recon,docker,Docker daemon recon sweep,[docker],2026-12-24,2026-12-24
 66.228.36.223,recon,rdp,RDP scanner tool fingerprint (nmap/zgrab/placeholder credential),[nmap|rdp|scanner|zgrab],2026-04-19,2026-09-18
-66.228.40.100,recon,ics,Modbus function code fuzzing,[fuzz|ics|modbus|nmap|scanner|masscan],2026-06-02,2026-10-08
 66.228.42.204,recon,rdp,RDP scanner tool fingerprint (nmap/zgrab/placeholder credential),[nmap|rdp|scanner|zgrab|dlink|hnap|iot|router|http|nikto],2026-05-01,2026-10-02
-66.228.53.78,recon,,6+ Protocols,[multi-port|nmap|recon|scanner|fuzz|ics|modbus],2026-05-21,2026-10-15
+66.228.53.78,recon,,6+ Protocols,[multi-port|nmap|recon|scanner|fuzz|ics|modbus],2026-05-21,2026-10-05
 66.228.53.136,recon,,5+ Protocols,[multi-port|fuzz|ics|modbus],2026-05-21,2026-11-19
-66.228.53.174,recon,,6+ Protocols,[multi-port|masscan|scanner|fuzz|ics|modbus|nmap],2026-05-21,2026-12-03
+66.228.53.174,recon,,6+ Protocols,[multi-port|masscan|scanner|fuzz|ics|modbus|nmap],2026-05-21,2026-10-08
 66.232.121.113,recon,software,Redis INFO probe,[info|redis],2026-11-04,2026-11-04
 66.234.32.116,recon,docker,Docker daemon recon sweep,[docker],2026-12-15,2026-12-15
 67.21.101.44,recon,docker,Docker daemon recon sweep,[docker],2026-12-23,2026-12-23
@@ -17019,7 +16977,6 @@ ip,category,detail,note,tags,first_seen,last_seen
 118.179.128.43,recon,voip,"SIP-only, high connect volume",[sip|voip],2026-11-06,2026-11-07
 118.179.184.86,recon,voip,"SIP-only, high connect volume",[sip|voip],2026-11-06,2026-11-07
 118.179.188.168,recon,voip,"SIP-only, high connect volume",[sip|voip],2026-12-14,2026-12-16
-118.193.35.202,recon,credential-theft,Config file credential sweep,[config|credential-theft|http|masscan|scanner],2026-05-22,2026-12-11
 118.193.44.104,recon,pptp,Nmap PPTP scan,[nmap|pptp|scanner|dns|fingerprint],2026-10-12,2026-10-15
 118.193.56.149,recon,docker,Docker daemon recon sweep,[docker|config|credential-theft|http],2026-05-15,2026-09-18
 118.193.56.184,recon,credential-theft,Config file credential sweep,[config|credential-theft|http],2026-09-18,2026-09-18
@@ -17038,7 +16995,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 121.6.97.6,recon,docker,Docker daemon recon sweep,[docker],2026-09-17,2026-10-08
 121.29.84.50,recon,dns,DNS server version fingerprint (CHAOS TXT query),[dns|fingerprint],2026-09-26,2026-09-26
 121.197.12.120,recon,scanner,Internet-wide multi-protocol mass scanner,[masscan|scanner|ics|modbus],2026-11-23,2026-11-23
-121.237.244.78,recon,software,Redis INFO probe,[info|redis],2026-11-12,2026-12-24
+121.237.244.78,recon,software,Redis INFO probe,[info|redis],2026-11-12,2026-12-26
 122.10.19.150,recon,voip,"SIP-only, high connect volume",[sip|voip],2026-12-21,2026-12-26
 122.10.27.141,recon,voip,"SIP-only, high connect volume",[sip|voip],2026-12-19,2026-12-25
 122.161.67.176,recon,rdp,RDP scanner tool fingerprint (nmap/zgrab/placeholder credential),[nmap|rdp|scanner|zgrab],2026-11-25,2026-11-25
@@ -17211,7 +17168,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 135.119.112.229,recon,ics,Modbus device identification,[ics|modbus|fuzz],2026-11-11,2026-11-11
 135.119.113.95,recon,software,CVE-2021-21985,[http|rce|vmware|vsphere],2026-09-28,2026-09-28
 135.119.114.117,recon,ics,Modbus device identification,[ics|modbus|fuzz],2026-11-02,2026-11-02
-135.119.114.141,recon,ics,Modbus device identification,[ics|modbus|fuzz],2026-12-08,2026-12-08
+135.119.114.141,recon,ics,Modbus device identification,[ics|modbus|fuzz|nmap|rdp|scanner|zgrab],2026-12-08,2026-12-26
 135.119.114.142,recon,ics,Modbus device identification,[ics|modbus|fuzz],2026-11-30,2026-11-30
 135.119.114.160,recon,software,Redis INFO probe,[info|redis],2026-10-26,2026-10-26
 135.119.115.166,recon,rdp,RDP scanner tool fingerprint (nmap/zgrab/placeholder credential),[nmap|rdp|scanner|zgrab],2026-09-25,2026-09-25
@@ -17735,7 +17692,6 @@ ip,category,detail,note,tags,first_seen,last_seen
 149.245.195.29,recon,ddos,,[amplification|ddos|dns],2026-12-05,2026-12-06
 150.40.117.44,recon,voip,"SIP-only, high connect volume",[sip|voip],2026-11-17,2026-11-18
 150.40.126.53,recon,ddos,,[amplification|ddos|dns],2026-05-16,2026-11-28
-150.107.36.236,recon,rdp,RDP scanner tool fingerprint (nmap/zgrab/placeholder credential),[nmap|rdp|scanner|zgrab|pptp|dns|fingerprint|masscan],2026-06-27,2026-12-15
 150.107.38.40,recon,,5+ Protocols,[multi-port|dns|fingerprint|config|credential-theft|http],2026-05-21,2026-10-07
 150.109.82.227,recon,rdp,RDP scanner tool fingerprint (nmap/zgrab/placeholder credential),[nmap|rdp|scanner|zgrab],2026-10-12,2026-10-27
 150.109.245.99,recon,rdp,RDP scanner tool fingerprint (nmap/zgrab/placeholder credential),[nmap|rdp|scanner|zgrab],2026-10-08,2026-10-09
@@ -18338,7 +18294,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 172.86.87.202,recon,sip,SIP VoIP toll-fraud scanner,[friendly-scanner|sip|sipvicious|voip],2026-10-21,2026-10-25
 172.93.27.183,recon,docker,Docker daemon recon sweep,[docker],2026-11-25,2026-11-25
 172.93.160.77,recon,docker,Docker daemon recon sweep,[docker],2026-11-27,2026-11-27
-172.94.9.112,recon,scanner,Internet-wide multi-protocol mass scanner,[masscan|scanner|ics|modbus|info|redis],2026-10-08,2026-10-14
+172.94.9.112,recon,scanner,Internet-wide multi-protocol mass scanner,[masscan|scanner|ics|modbus|info|redis],2026-10-08,2026-10-08
 172.97.136.129,recon,docker,Docker image enumeration sweep,[docker|image-enum],2026-12-15,2026-12-15
 172.97.140.32,recon,docker,Docker daemon recon sweep,[docker],2026-11-27,2026-11-27
 172.97.152.124,recon,docker,Docker Swarm secrets enumeration,[credential-harvest|docker],2026-11-29,2026-11-29
@@ -18352,7 +18308,6 @@ ip,category,detail,note,tags,first_seen,last_seen
 172.103.218.47,recon,docker,Docker daemon recon sweep,[docker],2026-12-13,2026-12-13
 172.103.231.30,recon,docker,Docker daemon recon sweep,[docker],2026-12-23,2026-12-23
 172.104.30.66,recon,rdp,RDP scanner tool fingerprint (nmap/zgrab/placeholder credential),[nmap|rdp|scanner|zgrab|http|nikto|dlink|hnap|iot|router],2026-04-03,2026-11-10
-172.104.210.105,recon,,6+ Protocols,[multi-port|nmap|recon|scanner|masscan|fuzz|ics|modbus],2026-05-21,2026-10-13
 172.110.223.9,recon,sip,SIP VoIP toll-fraud scanner,[friendly-scanner|sip|sipvicious|voip],2026-11-08,2026-12-06
 172.110.223.17,recon,voip,"SIP-only, high connect volume",[sip|voip],2026-09-19,2026-09-19
 172.110.223.18,recon,voip,"SIP-only, high connect volume",[sip|voip],2026-09-16,2026-09-17
@@ -18410,7 +18365,6 @@ ip,category,detail,note,tags,first_seen,last_seen
 172.232.166.5,recon,software,Redis INFO probe,[info|redis],2026-12-11,2026-12-11
 172.232.221.148,recon,scanner,Internet-wide multi-protocol mass scanner,[masscan|scanner|info|redis|dns|fingerprint],2026-08-09,2026-12-06
 172.233.117.214,recon,scanner,Internet-wide multi-protocol mass scanner,[masscan|scanner|info|redis|dns|fingerprint],2026-10-27,2026-10-27
-172.234.217.129,recon,,6+ Protocols,[multi-port|nmap|recon|scanner|fuzz|ics|modbus|masscan],2026-05-21,2026-11-26
 172.235.41.245,recon,ics,Modbus function code fuzzing,[fuzz|ics|modbus|masscan|scanner],2026-07-16,2026-11-10
 172.236.22.242,recon,software,Spring Boot Actuator env probe,[actuator|http|java|spring|apache|server-status|credential-theft|git|php|phpinfo|config|aws|azure|cloud|traversal|masscan|scanner|recon],2026-12-14,2026-12-14
 172.239.71.239,recon,ics,Modbus function code fuzzing,[fuzz|ics|modbus|masscan|scanner|nmap],2026-09-01,2026-10-01
@@ -18678,7 +18632,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 175.169.218.182,recon,telnet,Nmap telnet scan,[nmap|scanner],2026-12-24,2026-12-24
 175.203.151.179,recon,telnet,Nmap telnet scan,[nmap|scanner],2026-12-13,2026-12-13
 176.29.155.207,recon,docker,Docker daemon recon sweep,[docker],2026-12-25,2026-12-25
-176.32.193.16,recon,,10+ Protocols,[multi-port|masscan|scanner|info|redis],2026-05-21,2026-12-21
+176.32.193.16,recon,,10+ Protocols,[multi-port|masscan|scanner|info|redis],2026-05-21,2026-12-09
 176.65.139.79,recon,voip,"SIP-only, high connect volume",[sip|voip],2026-10-17,2026-10-17
 176.65.139.132,recon,voip,"SIP-only, high connect volume",[sip|voip],2026-10-28,2026-10-29
 176.65.144.78,recon,sip,SIP VoIP toll-fraud scanner,[friendly-scanner|sip|sipvicious|voip],2026-11-22,2026-11-29
@@ -19102,7 +19056,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 185.218.124.186,recon,rdp,RDP scanner tool fingerprint (nmap/zgrab/placeholder credential),[nmap|rdp|scanner|zgrab],2026-12-03,2026-12-25
 185.219.142.34,recon,rdp,RDP scanner tool fingerprint (nmap/zgrab/placeholder credential),[nmap|rdp|scanner|zgrab],2026-12-03,2026-12-25
 185.224.128.198,recon,sip,SIP VoIP toll-fraud scanner,[friendly-scanner|sip|sipvicious|voip],2026-10-25,2026-11-29
-185.224.128.252,recon,scanner,Internet-wide multi-protocol mass scanner,[masscan|scanner|fortinet|sonicwall|vpn|friendly-scanner|sip|sipvicious|voip],2026-09-20,2026-10-18
+185.224.128.252,recon,scanner,Internet-wide multi-protocol mass scanner,[masscan|scanner|fortinet|sonicwall|vpn|friendly-scanner|sip|sipvicious|voip],2026-09-20,2026-10-03
 185.230.251.33,recon,docker,Docker daemon recon sweep,[docker],2026-11-17,2026-11-17
 185.241.167.158,recon,docker,Docker daemon recon sweep,[docker],2026-11-01,2026-11-01
 185.243.5.46,recon,voip,"SIP-only, high connect volume",[sip|voip|tftp|friendly-scanner|sipvicious],2026-04-11,2026-09-23
@@ -19387,7 +19341,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 194.187.179.2,recon,software,Redis INFO probe,[info|redis],2026-11-29,2026-11-29
 194.187.179.29,recon,ics,Modbus device identification,[ics|modbus],2026-12-14,2026-12-14
 194.187.179.70,recon,ics,Modbus device identification,[ics|modbus],2026-12-14,2026-12-14
-194.187.179.246,recon,ics,Modbus device identification,[ics|modbus|nmap|scanner],2026-09-23,2026-11-22
+194.187.179.246,recon,ics,Modbus device identification,[ics|modbus|nmap|scanner],2026-09-23,2026-09-23
 194.207.190.187,recon,docker,Docker daemon recon sweep,[docker],2026-11-02,2026-11-02
 194.213.3.184,recon,voip,"SIP-only, high connect volume",[sip|voip|tftp|mac-enum|bruteforce|pplsip],2026-11-08,2026-12-23
 194.238.25.5,recon,voip,VoIP provisioning scan,[sip|tftp|voip],2026-09-24,2026-10-17
@@ -19500,44 +19454,44 @@ ip,category,detail,note,tags,first_seen,last_seen
 199.126.155.149,recon,docker,Docker daemon recon sweep,[docker],2026-12-22,2026-12-22
 199.126.195.145,recon,docker,Docker daemon recon sweep,[docker],2026-12-04,2026-12-04
 199.126.226.163,recon,docker,Docker daemon recon sweep,[docker],2026-12-23,2026-12-23
-199.165.159.9,recon,ics,Modbus device identification,[ics|modbus|nmap|rdp|scanner|zgrab|masscan],2026-11-15,2026-12-25
+199.165.159.9,recon,ics,Modbus device identification,[ics|modbus|nmap|rdp|scanner|zgrab|masscan],2026-11-15,2026-12-21
 199.165.159.17,recon,ics,Modbus device identification,[ics|modbus],2026-10-09,2026-12-24
-199.165.159.25,recon,software,Redis INFO probe,[info|redis|nmap|rdp|scanner|zgrab|masscan],2026-10-08,2026-12-25
+199.165.159.25,recon,software,Redis INFO probe,[info|redis|nmap|rdp|scanner|zgrab|masscan],2026-10-08,2026-10-08
 199.165.159.33,recon,rdp,RDP scanner tool fingerprint (nmap/zgrab/placeholder credential),[nmap|rdp|scanner|zgrab],2026-12-15,2026-12-15
-199.165.159.41,recon,software,Redis INFO probe,[info|redis|nmap|scanner],2026-12-03,2026-12-24
+199.165.159.41,recon,software,Redis INFO probe,[info|redis|nmap|scanner],2026-12-03,2026-12-03
 199.165.159.49,recon,rdp,RDP scanner tool fingerprint (nmap/zgrab/placeholder credential),[nmap|rdp|scanner|zgrab|ics|modbus|masscan|info|redis],2026-11-22,2026-12-15
-199.165.159.57,recon,software,Redis INFO probe,[info|redis|nmap|rdp|scanner|zgrab|ics|modbus|masscan],2026-10-09,2026-12-25
-199.165.159.65,recon,telnet,Nmap telnet scan,[nmap|scanner|rdp|zgrab|info|redis|masscan],2026-10-06,2026-12-26
+199.165.159.57,recon,software,Redis INFO probe,[info|redis|nmap|rdp|scanner|zgrab|ics|modbus|masscan],2026-10-09,2026-12-17
+199.165.159.65,recon,telnet,Nmap telnet scan,[nmap|scanner|rdp|zgrab|info|redis|masscan],2026-10-06,2026-11-04
 199.165.159.73,recon,ics,Modbus device identification,[ics|modbus|nmap|rdp|scanner|zgrab|masscan],2026-11-13,2026-12-25
 199.165.159.77,recon,dns,DNS server version fingerprint (CHAOS TXT query),[dns|fingerprint],2026-12-07,2026-12-07
 199.165.159.80,recon,dns,DNS server version fingerprint (CHAOS TXT query),[dns|fingerprint],2026-12-05,2026-12-05
 199.165.159.81,recon,rdp,RDP scanner tool fingerprint (nmap/zgrab/placeholder credential),[nmap|rdp|scanner|zgrab],2026-11-04,2026-11-04
 199.165.159.84,recon,dns,DNS server version fingerprint (CHAOS TXT query),[dns|fingerprint],2026-10-28,2026-12-21
 199.165.159.86,recon,dns,DNS server version fingerprint (CHAOS TXT query),[dns|fingerprint],2026-12-23,2026-12-23
-199.165.159.89,recon,telnet,Nmap telnet scan,[nmap|scanner|masscan|ics|modbus],2026-11-24,2026-12-17
+199.165.159.89,recon,telnet,Nmap telnet scan,[nmap|scanner|masscan|ics|modbus],2026-11-24,2026-12-02
 199.165.159.91,recon,dns,DNS server version fingerprint (CHAOS TXT query),[dns|fingerprint],2026-11-05,2026-11-05
 199.165.159.95,recon,dns,DNS server version fingerprint (CHAOS TXT query),[dns|fingerprint],2026-12-08,2026-12-08
-199.165.159.97,recon,telnet,Nmap telnet scan,[nmap|scanner|rdp|zgrab|masscan|info|redis|ics|modbus],2026-11-19,2026-12-14
+199.165.159.97,recon,telnet,Nmap telnet scan,[nmap|scanner|rdp|zgrab|masscan|info|redis|ics|modbus],2026-11-19,2026-12-12
 199.165.159.103,recon,dns,DNS server version fingerprint (CHAOS TXT query),[dns|fingerprint],2026-10-30,2026-10-30
-199.165.159.105,recon,rdp,RDP scanner tool fingerprint (nmap/zgrab/placeholder credential),[nmap|rdp|scanner|zgrab|masscan|info|redis],2026-10-27,2026-12-25
+199.165.159.105,recon,rdp,RDP scanner tool fingerprint (nmap/zgrab/placeholder credential),[nmap|rdp|scanner|zgrab|masscan|info|redis],2026-10-27,2026-12-18
 199.165.159.107,recon,dns,DNS server version fingerprint (CHAOS TXT query),[dns|fingerprint],2026-11-11,2026-11-14
-199.165.159.113,recon,ics,Modbus device identification,[ics|modbus|info|redis|nmap|scanner|masscan],2026-10-28,2026-12-23
-199.165.159.121,recon,dns,DNS server version fingerprint (CHAOS TXT query),[dns|fingerprint|ics|modbus|masscan|scanner|nmap],2026-10-26,2026-12-24
+199.165.159.113,recon,ics,Modbus device identification,[ics|modbus|info|redis|nmap|scanner|masscan],2026-10-28,2026-11-26
+199.165.159.121,recon,dns,DNS server version fingerprint (CHAOS TXT query),[dns|fingerprint|ics|modbus|masscan|scanner|nmap],2026-10-26,2026-10-26
 199.165.159.122,recon,dns,DNS server version fingerprint (CHAOS TXT query),[dns|fingerprint],2026-12-13,2026-12-13
-199.165.159.129,recon,dns,DNS server version fingerprint (CHAOS TXT query),[dns|fingerprint|ics|modbus|masscan|scanner|nmap|rdp|zgrab|info|redis],2026-11-08,2026-12-23
+199.165.159.129,recon,dns,DNS server version fingerprint (CHAOS TXT query),[dns|fingerprint|ics|modbus|masscan|scanner|nmap|rdp|zgrab|info|redis],2026-11-08,2026-11-08
 199.165.159.130,recon,dns,DNS server version fingerprint (CHAOS TXT query),[dns|fingerprint],2026-12-24,2026-12-24
 199.165.159.134,recon,dns,DNS server version fingerprint (CHAOS TXT query),[dns|fingerprint],2026-11-07,2026-11-07
 199.165.159.136,recon,dns,DNS server version fingerprint (CHAOS TXT query),[dns|fingerprint],2026-11-10,2026-11-10
-199.165.159.137,recon,software,Redis INFO probe,[info|redis|ics|modbus|nmap|scanner|rdp|zgrab|masscan],2026-11-05,2026-12-26
+199.165.159.137,recon,software,Redis INFO probe,[info|redis|ics|modbus|nmap|scanner|rdp|zgrab|masscan],2026-11-05,2026-11-05
 199.165.159.145,recon,software,Redis INFO probe,[info|redis|nmap|scanner|masscan],2026-11-09,2026-12-25
 199.165.159.153,recon,software,Redis INFO probe,[info|redis|ics|modbus],2026-11-17,2026-11-17
-199.165.159.161,recon,rdp,RDP scanner tool fingerprint (nmap/zgrab/placeholder credential),[nmap|rdp|scanner|zgrab|ics|modbus],2026-11-08,2026-12-19
-199.165.159.169,recon,telnet,Nmap telnet scan,[nmap|scanner|ics|modbus|rdp|zgrab|masscan],2026-11-05,2026-12-24
+199.165.159.161,recon,rdp,RDP scanner tool fingerprint (nmap/zgrab/placeholder credential),[nmap|rdp|scanner|zgrab|ics|modbus],2026-11-08,2026-12-11
+199.165.159.169,recon,telnet,Nmap telnet scan,[nmap|scanner|ics|modbus|rdp|zgrab|masscan],2026-11-05,2026-11-11
 199.165.159.177,recon,rdp,RDP scanner tool fingerprint (nmap/zgrab/placeholder credential),[nmap|rdp|scanner|zgrab|masscan],2026-10-30,2026-12-22
-199.165.159.185,recon,telnet,Nmap telnet scan,[nmap|scanner|ics|modbus|info|redis],2026-10-26,2026-10-26
+199.165.159.185,recon,telnet,Nmap telnet scan,[nmap|scanner|ics|modbus|info|redis],2026-10-26,2026-12-08
 199.165.159.193,recon,ics,Modbus device identification,[ics|modbus|nmap|rdp|scanner|zgrab],2026-10-31,2026-12-24
-199.165.159.201,recon,ics,Modbus device identification,[ics|modbus|nmap|rdp|scanner|zgrab|info|redis|masscan],2026-10-26,2026-12-09
-199.165.159.209,recon,rdp,RDP scanner tool fingerprint (nmap/zgrab/placeholder credential),[nmap|rdp|scanner|zgrab|ics|modbus|masscan],2026-11-07,2026-12-25
+199.165.159.201,recon,ics,Modbus device identification,[ics|modbus|nmap|rdp|scanner|zgrab|info|redis|masscan],2026-10-26,2026-11-27
+199.165.159.209,recon,rdp,RDP scanner tool fingerprint (nmap/zgrab/placeholder credential),[nmap|rdp|scanner|zgrab|ics|modbus|masscan],2026-11-07,2026-11-24
 199.165.159.217,recon,rdp,RDP scanner tool fingerprint (nmap/zgrab/placeholder credential),[nmap|rdp|scanner|zgrab|info|redis],2026-12-21,2026-12-22
 199.185.194.71,recon,docker,Docker daemon recon sweep,[docker],2026-12-24,2026-12-24
 199.189.91.215,recon,docker,Docker daemon recon sweep,[docker],2026-12-24,2026-12-24
@@ -19881,7 +19835,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 207.244.224.115,recon,voip,VoIP provisioning scan,[mac-enum|sip|tftp|voip],2026-09-18,2026-10-17
 207.244.230.153,recon,rdp,RDP scanner tool fingerprint (nmap/zgrab/placeholder credential),[nmap|rdp|scanner|zgrab],2026-12-21,2026-12-26
 207.244.232.91,recon,voip,"SIP-only, high connect volume",[sip|voip],2026-11-05,2026-12-05
-207.244.242.22,recon,rdp,RDP scanner tool fingerprint (nmap/zgrab/placeholder credential),[nmap|rdp|scanner|zgrab],2026-11-07,2026-12-25
+207.244.242.22,recon,rdp,RDP scanner tool fingerprint (nmap/zgrab/placeholder credential),[nmap|rdp|scanner|zgrab],2026-11-07,2026-12-26
 207.248.10.82,recon,sip,SIP VoIP toll-fraud scanner,[friendly-scanner|sip|sipvicious|voip],2026-11-30,2026-12-22
 207.253.7.186,recon,docker,Docker image enumeration sweep,[docker|image-enum],2026-12-09,2026-12-09
 208.52.144.135,recon,docker,Docker image enumeration sweep,[docker|image-enum],2026-12-09,2026-12-09
