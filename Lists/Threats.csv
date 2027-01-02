@@ -53,7 +53,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 14.202.87.215,abuse,proxy-abuse,SSH port-forward abuse (HTTPS proxy tunnel to external host),[abuse|proxy|ssh|ssh-tunnel],2026-09-25,2026-09-25
 14.240.187.61,abuse,proxy-abuse,SSH port-forward abuse (HTTPS proxy tunnel to external host),[abuse|proxy|ssh|ssh-tunnel],2026-10-12,2026-10-12
 14.244.48.30,abuse,proxy-abuse,SSH port-forward abuse (HTTPS proxy tunnel to external host),[abuse|proxy|ssh|ssh-tunnel],2026-11-07,2026-11-07
-16.5.0.234,abuse,ddos-reflector,DNS amplification query (confirmed non-spoofed via prior fingerprint/query),[amplification|ddos|dns|reflector|masscan|scanner],2026-10-04,2026-10-04
+16.5.0.234,abuse,ddos-reflector,DNS amplification query (confirmed non-spoofed via prior fingerprint/query),[amplification|ddos|dns|reflector|masscan|scanner],2026-10-04,2026-11-09
 23.178.88.57,abuse,proxy-abuse,SSH port-forward abuse (relay pivot to external host),[abuse|pivot|proxy|ssh|ssh-tunnel],2026-11-23,2026-11-23
 23.245.207.118,abuse,proxy-abuse,SSH port-forward abuse (HTTPS proxy tunnel to external host),[abuse|proxy|ssh|ssh-tunnel],2026-10-10,2026-10-10
 24.37.7.22,abuse,proxy-abuse,SSH port-forward abuse (relay pivot to external host),[abuse|pivot|proxy|ssh|ssh-tunnel],2026-11-23,2026-11-23
@@ -136,7 +136,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 37.255.211.238,abuse,proxy-abuse,SSH port-forward abuse (relay pivot to external host),[abuse|pivot|proxy|ssh|ssh-tunnel],2026-11-23,2026-11-23
 38.25.162.28,abuse,proxy-abuse,SSH port-forward abuse (HTTPS proxy tunnel to external host),[abuse|proxy|ssh|ssh-tunnel],2026-10-12,2026-10-12
 38.50.70.97,abuse,proxy-abuse,SSH port-forward abuse (HTTPS proxy tunnel to external host),[abuse|proxy|ssh|ssh-tunnel],2026-10-09,2026-10-09
-38.60.206.97,abuse,ddos-reflector,DNS amplification query (confirmed non-spoofed via prior fingerprint/query),[dns|fingerprint|amplification|ddos|reflector],2026-10-26,2026-10-28
+38.60.206.97,abuse,ddos-reflector,DNS amplification query (confirmed non-spoofed via prior fingerprint/query),[dns|fingerprint|amplification|ddos|reflector],2026-10-26,2026-10-26
 38.133.226.254,abuse,proxy-abuse,SSH port-forward abuse (relay pivot to external host),[abuse|pivot|proxy|ssh|ssh-tunnel],2026-11-23,2026-11-23
 38.199.215.119,abuse,proxy-abuse,SSH port-forward abuse (HTTPS proxy tunnel to external host),[abuse|proxy|ssh|ssh-tunnel],2026-11-28,2026-11-28
 38.236.53.116,abuse,proxy-abuse,SSH port-forward abuse (HTTPS proxy tunnel to external host),[abuse|proxy|ssh|ssh-tunnel],2026-09-24,2026-09-24
@@ -256,7 +256,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 45.236.19.28,abuse,proxy-abuse,SSH port-forward abuse (relay pivot to external host),[abuse|pivot|proxy|ssh|ssh-tunnel],2026-11-23,2026-11-23
 46.0.56.190,abuse,proxy-abuse,SSH port-forward abuse (HTTPS proxy tunnel to external host),[abuse|proxy|ssh|ssh-tunnel],2026-11-28,2026-11-28
 46.8.246.27,abuse,proxy-abuse,SSH port-forward abuse (relay pivot to external host),[abuse|pivot|proxy|ssh|ssh-tunnel],2026-11-23,2026-11-23
-46.29.26.140,abuse,proxy-abuse,SSH port-forward abuse (external IP-check tunnel),[fortinet|vpn|abuse|proxy|ssh-tunnel],2026-09-27,2026-12-11
+46.29.26.140,abuse,proxy-abuse,SSH port-forward abuse (external IP-check tunnel),[fortinet|vpn|abuse|proxy|ssh-tunnel],2026-09-27,2026-09-27
 46.44.0.185,abuse,proxy-abuse,SSH port-forward abuse (relay pivot to external host),[abuse|pivot|proxy|ssh|ssh-tunnel],2026-11-23,2026-11-23
 46.44.36.143,abuse,proxy-abuse,SSH port-forward abuse (relay pivot to external host),[abuse|pivot|proxy|ssh|ssh-tunnel],2026-11-23,2026-11-23
 46.59.88.25,abuse,proxy-abuse,SSH port-forward abuse (HTTPS proxy tunnel to external host),[abuse|proxy|ssh|ssh-tunnel],2026-09-29,2026-09-29
@@ -486,7 +486,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 74.209.100.246,abuse,proxy-abuse,SSH port-forward abuse (relay pivot to external host),[abuse|pivot|proxy|ssh|ssh-tunnel],2026-11-23,2026-12-07
 75.87.96.21,abuse,proxy-abuse,SSH port-forward abuse (HTTPS proxy tunnel to external host),[abuse|proxy|ssh|ssh-tunnel],2026-11-06,2026-11-06
 75.89.213.188,abuse,proxy-abuse,SSH port-forward abuse (HTTPS proxy tunnel to external host),[abuse|proxy|ssh|ssh-tunnel],2026-10-12,2026-10-12
-75.127.6.2,abuse,ddos-reflector,DNS amplification query (confirmed non-spoofed via prior fingerprint/query),[scanner|zmap|dns|fingerprint|amplification|ddos|reflector],2026-08-02,2026-10-31
+75.127.6.2,abuse,ddos-reflector,DNS amplification query (confirmed non-spoofed via prior fingerprint/query),[scanner|zmap|dns|fingerprint|amplification|ddos|reflector],2026-08-02,2026-10-30
 76.14.99.72,abuse,proxy-abuse,SSH port-forward abuse (relay pivot to external host),[abuse|pivot|proxy|ssh|ssh-tunnel],2026-11-23,2026-11-23
 76.87.219.84,abuse,proxy-abuse,SSH port-forward abuse (HTTPS proxy tunnel to external host),[abuse|proxy|ssh|ssh-tunnel],2026-09-24,2026-09-24
 76.102.129.12,abuse,proxy-abuse,SSH port-forward abuse (HTTPS proxy tunnel to external host),[abuse|proxy|ssh|ssh-tunnel],2026-11-20,2026-11-20
@@ -1138,7 +1138,6 @@ ip,category,detail,note,tags,first_seen,last_seen
 130.12.181.21,abuse,proxy-abuse,SSH port-forward abuse (HTTPS proxy tunnel to external host),[abuse|proxy|ssh|ssh-tunnel],2026-08-13,2026-12-05
 130.12.182.98,abuse,proxy-abuse,SSH port-forward abuse (HTTPS proxy tunnel to external host),[abuse|proxy|ssh|ssh-tunnel],2026-08-11,2026-12-02
 130.12.182.107,abuse,proxy-abuse,SSH port-forward abuse (HTTPS proxy tunnel to external host),[abuse|proxy|ssh|ssh-tunnel],2026-07-05,2026-12-05
-130.12.182.110,abuse,proxy-abuse,SSH port-forward abuse (HTTPS proxy tunnel to external host),[fuzz|ics|modbus|abuse|proxy|ssh|ssh-tunnel],2026-08-15,2026-12-01
 131.108.162.24,abuse,proxy-abuse,SSH port-forward abuse (relay pivot to external host),[abuse|pivot|proxy|ssh|ssh-tunnel],2026-12-06,2026-12-06
 131.161.184.46,abuse,proxy-abuse,SSH port-forward abuse (relay pivot to external host),[abuse|pivot|proxy|ssh|ssh-tunnel],2026-12-06,2026-12-06
 133.242.169.239,abuse,proxy-abuse,SSH port-forward abuse (relay pivot to external host),[abuse|pivot|proxy|ssh|ssh-tunnel],2026-11-23,2026-11-23
@@ -1194,7 +1193,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 151.237.115.206,abuse,proxy-abuse,SSH port-forward abuse (relay pivot to external host),[abuse|pivot|proxy|ssh|ssh-tunnel],2026-11-23,2026-12-06
 151.243.11.29,abuse,ddos-reflector,DNS amplification query (confirmed non-spoofed via prior fingerprint/query),[amplification|ddos|dns|reflector],2026-12-01,2026-12-17
 151.243.11.31,abuse,ddos-reflector,DNS amplification query (confirmed non-spoofed via prior fingerprint/query),[amplification|ddos|dns|reflector],2026-11-24,2026-11-24
-151.243.11.34,abuse,ddos-reflector,DNS amplification query (confirmed non-spoofed via prior fingerprint/query),[amplification|ddos|dns|reflector|masscan|scanner],2026-12-02,2026-12-02
+151.243.11.34,abuse,ddos-reflector,DNS amplification query (confirmed non-spoofed via prior fingerprint/query),[amplification|ddos|dns|reflector|masscan|scanner],2026-12-02,2026-12-23
 151.243.11.41,abuse,ddos-reflector,DNS amplification query (confirmed non-spoofed via prior fingerprint/query),[amplification|ddos|dns|reflector],2026-11-18,2026-12-15
 151.243.11.104,abuse,ddos-reflector,DNS amplification query (confirmed non-spoofed via prior fingerprint/query),[amplification|ddos|dns|reflector],2026-12-25,2026-12-25
 151.243.11.108,abuse,ddos-reflector,DNS amplification query (confirmed non-spoofed via prior fingerprint/query),[amplification|ddos|dns|reflector],2026-11-21,2026-11-21
@@ -1313,7 +1312,6 @@ ip,category,detail,note,tags,first_seen,last_seen
 176.37.15.210,abuse,proxy-abuse,SSH port-forward abuse (HTTPS proxy tunnel to external host),[abuse|proxy|ssh|ssh-tunnel],2026-11-03,2026-11-03
 176.53.159.196,abuse,proxy-abuse,SSH port-forward abuse (external IP-check tunnel),[abuse|proxy|ssh-tunnel],2026-07-01,2026-11-27
 176.58.109.202,abuse,proxy-abuse,SSH port-forward abuse (relay pivot to external host),[abuse|pivot|proxy|ssh|ssh-tunnel],2026-11-23,2026-11-23
-176.65.149.233,abuse,ddos-reflector,DNS amplification query (confirmed non-spoofed via prior fingerprint/query),[info|redis|masscan|scanner|amplification|ddos|dns|reflector],2026-08-30,2026-11-01
 176.99.110.229,abuse,proxy-abuse,SSH port-forward abuse (relay pivot to external host),[abuse|pivot|proxy|ssh|ssh-tunnel],2026-12-06,2026-12-07
 176.103.15.155,abuse,proxy-abuse,SSH port-forward abuse (relay pivot to external host),[abuse|pivot|proxy|ssh|ssh-tunnel],2026-11-23,2026-11-23
 176.103.15.188,abuse,proxy-abuse,SSH port-forward abuse (relay pivot to external host),[abuse|pivot|proxy|ssh|ssh-tunnel],2026-11-23,2026-11-23
@@ -1596,7 +1594,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 192.95.30.69,abuse,proxy-abuse,SSH port-forward abuse (relay pivot to external host),[abuse|pivot|proxy|ssh|ssh-tunnel],2026-11-23,2026-11-23
 192.99.56.84,abuse,proxy-abuse,SSH port-forward abuse (relay pivot to external host),[abuse|pivot|proxy|ssh|ssh-tunnel],2026-11-23,2026-11-23
 192.255.209.14,abuse,proxy-abuse,SSH port-forward abuse (HTTPS proxy tunnel to external host),[abuse|proxy|ssh|ssh-tunnel],2026-12-02,2026-12-28
-192.255.209.76,abuse,ddos-reflector,DNS amplification query (confirmed non-spoofed via prior fingerprint/query),[dns|fingerprint|amplification|ddos|reflector],2026-10-30,2026-12-06
+192.255.209.76,abuse,ddos-reflector,DNS amplification query (confirmed non-spoofed via prior fingerprint/query),[dns|fingerprint|amplification|ddos|reflector],2026-10-30,2026-11-02
 193.17.32.35,abuse,proxy-abuse,SSH port-forward abuse (HTTPS proxy tunnel to external host),[abuse|proxy|ssh|ssh-tunnel],2026-11-06,2026-11-06
 193.24.211.206,abuse,proxy-abuse,SSH port-forward abuse (external IP-check tunnel),[abuse|proxy|ssh-tunnel],2026-11-13,2026-12-01
 193.24.211.213,abuse,proxy-abuse,SSH port-forward abuse (external IP-check tunnel),[abuse|proxy|ssh-tunnel],2026-12-03,2027-01-01
@@ -1630,6 +1628,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 195.158.14.232,abuse,proxy-abuse,SSH port-forward abuse (relay pivot to external host),[abuse|pivot|proxy|ssh|ssh-tunnel],2026-12-06,2026-12-06
 195.162.82.16,abuse,proxy-abuse,SSH port-forward abuse (relay pivot to external host),[abuse|pivot|proxy|ssh|ssh-tunnel],2026-11-23,2026-11-23
 195.162.82.46,abuse,proxy-abuse,SSH port-forward abuse (relay pivot to external host),[abuse|pivot|proxy|ssh|ssh-tunnel],2026-11-23,2026-11-23
+195.178.110.137,abuse,proxy-abuse,SSH port-forward abuse (external IP-check tunnel),[abuse|proxy|ssh-tunnel|credential-theft|ds-store|http|macos|php|phpinfo],2026-07-04,2026-10-21
 195.182.210.124,abuse,proxy-abuse,SSH port-forward abuse (relay pivot to external host),[abuse|pivot|proxy|ssh|ssh-tunnel],2026-11-23,2026-11-23
 195.190.126.122,abuse,proxy-abuse,SSH port-forward abuse (relay pivot to external host),[abuse|pivot|proxy|ssh|ssh-tunnel],2026-12-06,2026-12-06
 195.222.43.138,abuse,proxy-abuse,SSH port-forward abuse (relay pivot to external host),[abuse|pivot|proxy|ssh|ssh-tunnel],2026-12-06,2026-12-06
@@ -1817,7 +1816,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 217.60.76.58,abuse,ddos-reflector,DNS amplification query (confirmed non-spoofed via prior fingerprint/query),[amplification|ddos|dns|reflector],2026-10-26,2026-10-26
 217.60.76.59,abuse,ddos-reflector,DNS amplification query (confirmed non-spoofed via prior fingerprint/query),[amplification|ddos|dns|reflector],2026-10-21,2026-10-21
 217.60.76.129,abuse,ddos-reflector,DNS amplification query (confirmed non-spoofed via prior fingerprint/query),[amplification|ddos|dns|reflector],2026-10-20,2026-10-20
-217.60.242.22,abuse,ddos-reflector,DNS amplification query (confirmed non-spoofed via prior fingerprint/query),[dns|fingerprint|amplification|ddos|reflector],2026-11-19,2026-11-21
+217.60.242.22,abuse,ddos-reflector,DNS amplification query (confirmed non-spoofed via prior fingerprint/query),[dns|fingerprint|amplification|ddos|reflector],2026-11-19,2026-11-19
 217.60.255.130,abuse,proxy-abuse,SSH port-forward abuse (external IP-check tunnel),[credential stuffing|abuse|proxy|ssh-tunnel],2026-08-19,2026-10-19
 217.155.250.172,abuse,proxy-abuse,SSH port-forward abuse (relay pivot to external host),[abuse|pivot|proxy|ssh|ssh-tunnel],2026-11-23,2026-11-23
 217.160.129.54,abuse,proxy-abuse,SSH port-forward abuse (relay pivot to external host),[abuse|pivot|proxy|ssh|ssh-tunnel],2026-11-23,2026-11-23
@@ -2150,7 +2149,6 @@ ip,category,detail,note,tags,first_seen,last_seen
 14.22.23.243,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-08,2026-10-24
 14.22.82.73,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-09-29,2026-10-03
 14.29.170.93,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-09-19,2026-10-08
-14.29.181.34,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-12,2026-12-25
 14.29.198.130,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-08,2026-12-11
 14.29.208.128,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-12,2026-11-29
 14.29.214.161,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-20,2026-10-17
@@ -2191,7 +2189,6 @@ ip,category,detail,note,tags,first_seen,last_seen
 14.103.83.214,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-08-04,2026-10-16
 14.103.86.48,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-29,2026-11-19
 14.103.87.77,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-09-21,2026-11-23
-14.103.90.3,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-21,2026-11-30
 14.103.103.211,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-04-24,2026-12-25
 14.103.105.40,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-11,2026-10-31
 14.103.105.246,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-04-07,2026-11-25
@@ -2207,7 +2204,6 @@ ip,category,detail,note,tags,first_seen,last_seen
 14.103.111.110,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-04-17,2026-11-25
 14.103.114.85,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-05-19,2026-10-26
 14.103.114.244,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-15,2026-11-30
-14.103.115.181,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-17,2026-11-30
 14.103.115.182,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-04-21,2026-11-01
 14.103.115.250,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-11-02,2026-11-30
 14.103.115.253,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-15,2026-11-17
@@ -2217,8 +2213,6 @@ ip,category,detail,note,tags,first_seen,last_seen
 14.103.117.85,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-04-09,2026-10-18
 14.103.117.97,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-20,2026-11-29
 14.103.118.25,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-09-30,2026-09-30
-14.103.118.61,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-04-14,2026-11-29
-14.103.118.74,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-14,2026-12-20
 14.103.118.106,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-06,2026-11-30
 14.103.118.107,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-08,2026-09-26
 14.103.118.121,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-28,2026-11-03
@@ -2269,8 +2263,6 @@ ip,category,detail,note,tags,first_seen,last_seen
 20.77.26.9,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-08-28,2026-10-07
 20.88.55.220,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-04-30,2026-11-07
 20.89.68.9,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-09-13,2026-10-07
-20.96.179.87,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-05-22,2026-11-30
-20.102.98.53,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-06-22,2026-11-30
 20.103.46.97,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-11-19,2026-11-19
 20.115.209.228,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-08-31,2026-11-06
 20.116.34.103,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-30,2026-11-28
@@ -2414,7 +2406,6 @@ ip,category,detail,note,tags,first_seen,last_seen
 36.57.96.78,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-11-04,2026-11-04
 36.64.68.99,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-15,2026-11-30
 36.64.131.68,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-06-12,2026-11-27
-36.66.16.233,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-07,2026-11-30
 36.66.130.53,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-12-02,2026-12-02
 36.67.227.241,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-24,2026-11-28
 36.67.227.242,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-09-20,2026-10-02
@@ -2428,7 +2419,6 @@ ip,category,detail,note,tags,first_seen,last_seen
 36.93.249.106,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-12,2026-09-25
 36.95.221.140,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-05-19,2026-11-26
 36.103.222.120,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-04-16,2026-11-01
-36.103.243.179,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-31,2026-11-29
 36.104.144.114,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-07,2026-11-24
 36.104.147.6,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-29,2026-11-25
 36.133.53.52,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-08-31,2026-11-23
@@ -2439,10 +2429,8 @@ ip,category,detail,note,tags,first_seen,last_seen
 36.134.69.15,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-06,2026-11-25
 36.134.96.76,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-05-11,2026-11-23
 36.134.208.91,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-05-17,2026-12-26
-36.134.211.170,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-06-14,2026-12-31
 36.135.89.45,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-11-04,2026-11-04
 36.137.180.219,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-09-20,2026-12-09
-36.137.249.148,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-07,2026-12-07
 36.138.134.121,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-09,2026-10-25
 36.139.43.130,botnet node,,,[telnet],2026-04-30,2026-10-25
 36.139.161.140,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-07-06,2026-11-20
@@ -2542,14 +2530,11 @@ ip,category,detail,note,tags,first_seen,last_seen
 39.130.240.253,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-05-30,2026-10-31
 39.152.176.57,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-11-15,2026-11-15
 39.170.37.133,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-09-27,2026-11-06
-39.170.108.144,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-06-04,2026-12-04
 39.174.42.18,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-29,2026-12-11
 39.191.29.31,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-12,2026-10-13
 40.71.90.11,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-04-14,2026-10-27
 40.74.68.248,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-28,2026-10-28
 40.82.214.8,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-22,2026-09-24
-40.83.182.122,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-07,2026-11-29
-40.117.97.0,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-17,2026-11-29
 40.121.179.100,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-05-25,2026-11-28
 40.121.200.75,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-21,2026-11-24
 41.38.1.131,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2027-01-01,2027-01-01
@@ -2595,7 +2580,6 @@ ip,category,detail,note,tags,first_seen,last_seen
 42.2.27.151,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-10-30,2026-10-30
 42.2.72.218,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-09-27,2026-09-27
 42.4.249.229,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-11-24,2026-11-24
-42.51.32.228,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-10,2026-11-30
 42.51.33.162,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-04-22,2026-10-02
 42.51.37.22,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-07-20,2026-11-12
 42.51.40.51,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-07,2026-10-17
@@ -2789,7 +2773,6 @@ ip,category,detail,note,tags,first_seen,last_seen
 45.162.112.34,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-11-25,2026-11-25
 45.162.179.46,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-10-20,2026-10-20
 45.163.1.131,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-11-18,2026-11-18
-45.164.39.253,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-14,2026-11-29
 45.165.46.51,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-10-26,2026-10-26
 45.167.233.27,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-10-12,2026-10-12
 45.173.193.140,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-11-20,2026-11-20
@@ -2891,7 +2874,6 @@ ip,category,detail,note,tags,first_seen,last_seen
 46.238.231.158,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-19,2026-10-19
 46.250.171.200,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-09-24,2026-09-24
 46.251.96.166,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-12-05,2026-12-05
-46.253.45.10,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-06,2026-11-29
 47.36.30.53,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-10-28,2026-10-28
 47.77.217.213,botnet node,,,[infected],2026-09-26,2026-10-03
 47.77.234.185,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-12-27,2026-12-27
@@ -2966,12 +2948,10 @@ ip,category,detail,note,tags,first_seen,last_seen
 49.37.214.145,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-11-29,2026-11-29
 49.37.227.131,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-29,2026-11-01
 49.51.228.187,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-10,2026-10-10
-49.64.85.138,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-04-10,2026-12-12
 49.64.169.153,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-29,2026-11-30
 49.70.78.75,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-10-26,2026-10-26
 49.71.101.99,botnet node,,,[infected],2026-10-14,2026-10-14
 49.72.212.22,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-20,2026-12-08
-49.75.185.71,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-10,2026-12-07
 49.142.4.199,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-11-30,2026-11-30
 49.142.109.213,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-11-24,2026-11-24
 49.142.208.11,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-11-30,2026-11-30
@@ -3067,7 +3047,6 @@ ip,category,detail,note,tags,first_seen,last_seen
 50.6.249.168,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-26,2026-10-31
 50.6.249.246,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-06,2026-10-24
 50.35.168.148,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-04-07,2026-09-23
-50.84.211.204,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-29,2026-11-29
 50.114.113.11,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-25,2026-10-25
 50.114.236.21,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-09-26,2026-10-28
 50.114.236.89,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-14,2026-10-18
@@ -3075,7 +3054,6 @@ ip,category,detail,note,tags,first_seen,last_seen
 51.4.104.28,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-04,2026-10-16
 51.38.224.114,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-08-17,2026-10-15
 51.68.151.167,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-07-25,2026-11-26
-51.68.226.87,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-13,2026-11-30
 51.75.27.218,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-07-23,2026-11-29
 51.75.194.10,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-09,2026-10-19
 51.75.247.232,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-04-10,2026-11-20
@@ -3103,7 +3081,6 @@ ip,category,detail,note,tags,first_seen,last_seen
 52.142.222.187,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-22,2026-11-25
 52.168.141.47,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-05-13,2026-11-16
 52.172.177.191,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-15,2026-11-29
-52.176.211.73,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-05-16,2026-11-29
 52.233.193.61,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-10,2026-11-28
 54.36.99.29,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-13,2026-10-10
 57.128.214.238,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-28,2026-11-06
@@ -3124,7 +3101,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 58.47.65.125,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-12-16,2026-12-16
 58.47.66.78,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-10-28,2026-10-28
 58.48.170.235,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-09,2026-11-27
-58.49.26.202,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-06,2026-12-12
+58.49.26.202,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-06,2026-11-25
 58.50.17.103,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-10-26,2026-10-26
 58.50.194.204,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-10-26,2026-10-26
 58.51.79.43,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-10-24,2026-10-24
@@ -3145,15 +3122,12 @@ ip,category,detail,note,tags,first_seen,last_seen
 58.186.20.101,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-10,2026-11-21
 58.186.20.143,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-11,2026-11-24
 58.208.84.103,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-09,2026-10-20
-58.209.82.184,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-10,2026-12-06
 58.209.234.84,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-28,2026-11-24
 58.220.10.131,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-06-09,2026-11-26
 58.220.39.200,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-05-25,2026-10-14
 58.221.60.25,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-07,2026-11-23
 58.222.194.138,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-26,2026-10-26
 58.222.214.3,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-12-04,2026-12-12
-58.222.244.226,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-04-01,2026-12-07
-58.229.253.119,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-05-25,2026-11-28
 58.240.84.3,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-09-21,2026-10-25
 58.242.64.246,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-01,2026-12-05
 58.242.118.12,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-08-04,2026-12-05
@@ -3190,7 +3164,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 59.36.75.227,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-09,2026-10-23
 59.36.78.66,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-09,2026-11-26
 59.36.211.132,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-21,2026-10-30
-59.36.254.224,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-08-12,2026-11-30
+59.36.254.224,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-08-12,2027-01-01
 59.39.212.53,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-11-25,2026-11-25
 59.50.190.203,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-11,2026-10-11
 59.63.215.165,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-25,2026-10-25
@@ -3267,7 +3241,6 @@ ip,category,detail,note,tags,first_seen,last_seen
 61.106.81.10,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-11-04,2026-11-04
 61.129.41.146,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-15,2026-10-26
 61.151.249.194,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-30,2026-10-05
-61.155.106.101,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-18,2026-11-29
 61.171.36.43,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-11-24,2026-11-24
 61.171.65.219,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-09-29,2026-11-21
 61.171.95.18,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-26,2026-10-27
@@ -3280,7 +3253,6 @@ ip,category,detail,note,tags,first_seen,last_seen
 61.219.112.40,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-11-08,2026-11-08
 61.220.179.158,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-11-03,2026-11-24
 61.220.235.10,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-20,2026-11-28
-61.222.211.114,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-08,2026-12-03
 61.231.192.8,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-28,2026-10-28
 61.231.193.189,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-11-04,2026-11-04
 61.231.210.184,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-12-25,2026-12-25
@@ -3346,7 +3318,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 66.212.127.125,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-11-29,2026-11-29
 67.6.3.47,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-11-08,2026-11-08
 67.6.14.145,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-11-09,2026-11-09
-67.52.95.38,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-08,2026-12-02
+67.52.95.38,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-08,2026-11-24
 67.84.114.219,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-11-30,2026-11-30
 67.205.141.247,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-11-01,2026-11-01
 67.215.249.166,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-11-03,2026-11-05
@@ -3473,7 +3445,6 @@ ip,category,detail,note,tags,first_seen,last_seen
 78.142.231.126,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-12-06,2026-12-12
 78.155.152.231,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-27,2026-10-28
 79.0.5.138,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-10-20,2026-10-20
-79.3.96.178,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-21,2026-12-25
 79.23.104.252,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-11-29,2026-11-29
 79.24.72.223,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-11-05,2026-11-05
 79.25.3.48,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-24,2026-10-24
@@ -3528,8 +3499,6 @@ ip,category,detail,note,tags,first_seen,last_seen
 81.192.46.32,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-10,2026-10-05
 81.192.46.36,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-27,2026-10-25
 81.192.46.49,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-15,2026-11-28
-81.192.138.65,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-06-04,2026-11-30
-81.193.216.17,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-06,2026-12-03
 81.197.250.27,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-12-04,2026-12-04
 81.211.72.167,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-14,2026-11-27
 81.218.86.58,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-09-30,2026-10-18
@@ -3581,7 +3550,6 @@ ip,category,detail,note,tags,first_seen,last_seen
 84.143.67.217,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-12-11,2026-12-11
 84.143.71.56,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-10-18,2026-10-18
 84.200.80.6,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-11-10,2026-11-10
-84.201.243.44,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-10,2026-12-25
 84.236.141.132,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-10-27,2026-10-27
 84.236.141.133,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-10-26,2026-10-26
 84.238.218.123,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-27,2026-10-27
@@ -3612,7 +3580,6 @@ ip,category,detail,note,tags,first_seen,last_seen
 85.198.19.241,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-08-28,2026-10-23
 85.216.81.75,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-07-31,2026-10-27
 85.235.75.52,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-15,2026-10-15
-85.240.193.104,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-29,2026-12-14
 86.7.196.217,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-09-25,2026-09-25
 86.13.215.13,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-03,2026-10-13
 86.18.41.255,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-11-28,2026-11-28
@@ -3847,7 +3814,6 @@ ip,category,detail,note,tags,first_seen,last_seen
 101.36.107.233,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-10,2026-10-23
 101.36.108.72,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-26,2026-10-27
 101.36.108.160,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-11-02,2026-11-02
-101.36.116.204,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-06-03,2026-11-29
 101.36.116.216,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-28,2026-10-28
 101.36.116.232,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-09-19,2026-09-23
 101.36.119.203,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-06-30,2026-10-29
@@ -3900,7 +3866,6 @@ ip,category,detail,note,tags,first_seen,last_seen
 101.206.216.26,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-10-18,2026-10-18
 101.227.203.162,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-14,2026-11-29
 101.227.236.176,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-24,2026-10-24
-102.88.137.80,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-06,2026-12-01
 102.88.137.145,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-21,2026-11-30
 102.129.68.181,botnet node,gafgyt,Gafgyt/BASHLITE bot identification marker (GAYFGT hex echo),[bashlite|fingerprint|gafgyt|telnet|worm],2026-10-21,2026-10-21
 102.129.137.28,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-09-30,2026-09-30
@@ -3934,7 +3899,6 @@ ip,category,detail,note,tags,first_seen,last_seen
 103.22.142.247,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-10-27,2026-10-27
 103.23.95.99,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-21,2026-10-21
 103.23.199.22,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-09-25,2026-09-25
-103.25.47.94,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-06,2026-12-01
 103.26.82.45,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-11-10,2026-11-10
 103.26.136.20,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-29,2026-10-29
 103.26.136.173,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-05-25,2026-10-23
@@ -3958,14 +3922,11 @@ ip,category,detail,note,tags,first_seen,last_seen
 103.60.175.206,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-19,2026-11-28
 103.60.182.22,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-11-01,2026-11-02
 103.60.242.169,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-06-14,2026-11-19
-103.61.44.43,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-06-17,2026-12-29
 103.63.25.111,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-09-29,2026-09-29
-103.63.108.25,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-20,2026-12-08
 103.66.148.82,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-07-06,2026-10-28
 103.67.162.139,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-06,2026-10-26
 103.67.236.8,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-09-01,2026-10-24
 103.69.96.120,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-04-15,2026-11-28
-103.70.40.36,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-05-27,2026-12-22
 103.70.157.192,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-11-10,2026-11-10
 103.71.176.25,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-26,2026-11-01
 103.71.176.30,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-23,2026-10-28
@@ -4054,7 +4015,6 @@ ip,category,detail,note,tags,first_seen,last_seen
 103.145.63.218,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-08,2026-11-24
 103.146.52.157,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-05,2026-10-25
 103.146.158.85,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-09-29,2026-09-29
-103.147.159.91,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-15,2026-11-29
 103.149.86.228,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-11-25,2026-11-25
 103.150.239.220,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-12-12,2026-12-12
 103.151.60.214,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-27,2026-10-27
@@ -4085,7 +4045,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 103.175.225.238,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-12,2026-11-04
 103.176.20.115,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-08,2026-11-28
 103.176.64.36,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-08-27,2026-10-03
-103.177.111.164,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-23,2026-11-29
+103.177.111.164,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-23,2026-11-25
 103.178.158.51,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-10-29,2026-10-29
 103.179.95.103,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-11-03,2026-11-23
 103.179.240.153,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-10-06,2026-10-06
@@ -4164,7 +4124,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 103.243.27.155,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-09-27,2026-11-30
 103.245.236.132,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-04,2026-10-04
 103.245.236.153,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-14,2026-10-23
-103.248.120.6,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-04-30,2026-12-03
+103.248.120.6,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-04-30,2026-11-23
 103.249.199.5,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-11-09,2026-11-09
 103.250.10.42,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-29,2026-12-02
 103.250.11.140,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-29,2026-10-29
@@ -4236,14 +4196,12 @@ ip,category,detail,note,tags,first_seen,last_seen
 106.13.107.35,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-06-03,2026-10-25
 106.13.123.237,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-05-24,2026-09-29
 106.13.124.251,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-08-28,2026-11-20
-106.13.182.16,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-06-08,2026-11-30
 106.13.186.96,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-04-22,2026-10-15
 106.13.194.13,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-02,2026-10-02
 106.13.199.24,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-11-28,2026-11-28
 106.13.228.234,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-06-03,2026-11-04
 106.13.234.209,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-07-24,2026-10-31
 106.35.128.198,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-10-24,2026-10-24
-106.37.72.234,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-10,2026-12-17
 106.41.138.72,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-10-28,2026-10-28
 106.44.25.89,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-08,2026-10-08
 106.51.50.23,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-26,2026-11-03
@@ -4254,7 +4212,6 @@ ip,category,detail,note,tags,first_seen,last_seen
 106.54.192.51,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-19,2026-10-19
 106.54.204.124,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-06-25,2026-10-28
 106.54.213.252,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-25,2026-10-25
-106.75.25.139,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-04-26,2026-12-03
 106.75.26.244,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-05-26,2026-12-05
 106.75.37.123,botnet node,,,[infected],2026-10-28,2026-11-01
 106.75.77.231,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-28,2026-11-27
@@ -4270,8 +4227,6 @@ ip,category,detail,note,tags,first_seen,last_seen
 106.227.75.197,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-04-17,2026-11-26
 106.227.76.197,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-09-11,2026-11-02
 106.243.25.83,botnet node,,,[busybox],2026-05-12,2026-12-16
-106.243.155.71,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-05-23,2026-12-24
-106.251.244.178,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-14,2026-11-28
 107.0.200.227,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-04-23,2026-11-30
 107.150.96.71,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-23,2026-10-23
 107.150.99.91,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-20,2026-11-20
@@ -4336,7 +4291,6 @@ ip,category,detail,note,tags,first_seen,last_seen
 110.164.203.173,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-29,2026-11-06
 110.166.64.59,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-12-13,2026-12-13
 110.166.67.189,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-04-17,2026-11-20
-110.166.87.119,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-06-10,2026-12-09
 110.172.28.143,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-19,2026-10-19
 110.226.7.89,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-17,2026-10-24
 110.226.114.130,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-09-28,2026-09-28
@@ -4346,7 +4300,6 @@ ip,category,detail,note,tags,first_seen,last_seen
 111.16.137.41,botnet node,gafgyt,Gafgyt/BASHLITE bot identification marker (GAYFGT hex echo),[bashlite|fingerprint|gafgyt|telnet|worm],2026-12-09,2026-12-09
 111.17.199.57,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-06-12,2026-11-17
 111.20.172.234,botnet node,,,[infected],2026-10-19,2026-10-19
-111.29.38.32,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-05-18,2026-12-26
 111.32.153.180,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-28,2026-10-28
 111.38.168.47,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-12-14,2026-12-14
 111.42.183.124,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-12,2026-11-02
@@ -4508,7 +4461,6 @@ ip,category,detail,note,tags,first_seen,last_seen
 113.120.155.3,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-10-15,2026-10-15
 113.125.188.52,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-27,2026-10-27
 113.137.40.250,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-12,2026-10-20
-113.141.171.139,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-10,2026-11-29
 113.160.150.99,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-09-26,2026-10-11
 113.161.79.218,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-20,2026-11-30
 113.161.149.20,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-07-29,2026-11-30
@@ -4521,7 +4473,6 @@ ip,category,detail,note,tags,first_seen,last_seen
 113.182.92.78,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-11-17,2026-11-17
 113.182.211.205,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-23,2026-10-23
 113.193.128.226,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-08-28,2026-10-25
-113.193.234.210,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-10,2026-11-29
 113.196.199.148,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-11-18,2026-11-18
 113.200.174.68,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-11-24,2026-11-24
 113.203.195.248,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-11-06,2026-11-06
@@ -4554,13 +4505,11 @@ ip,category,detail,note,tags,first_seen,last_seen
 114.111.18.51,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-12-03,2026-12-17
 114.112.96.82,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-30,2026-11-05
 114.116.182.62,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-09-18,2026-10-25
-114.130.85.36,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-08,2026-11-29
 114.141.59.195,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-05-02,2026-10-05
 114.141.59.196,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-11,2026-10-21
 114.188.77.81,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-11-18,2026-11-18
 114.216.152.246,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-10-25,2026-10-25
 114.217.10.60,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-22,2026-11-28
-114.220.176.69,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-06,2026-12-05
 114.220.238.21,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-06-25,2026-11-23
 114.220.238.224,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-08,2026-11-08
 114.224.83.112,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-24,2026-10-30
@@ -4595,14 +4544,12 @@ ip,category,detail,note,tags,first_seen,last_seen
 115.190.54.14,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-05-28,2026-11-14
 115.190.55.55,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-09-21,2026-10-04
 115.190.126.68,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-04-26,2026-10-04
-115.190.138.163,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-06-06,2026-12-11
 115.190.149.134,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-06-20,2026-11-01
 115.190.151.242,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-06-08,2026-11-24
 115.190.156.16,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-31,2026-11-27
 115.190.165.93,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-07-26,2026-10-14
 115.190.166.75,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-30,2026-09-23
 115.190.172.63,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-17,2026-09-24
-115.190.179.68,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-04-26,2026-12-30
 115.190.184.184,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-06,2026-11-20
 115.190.185.243,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-09-30,2026-10-30
 115.190.188.201,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-23,2026-11-28
@@ -4611,7 +4558,6 @@ ip,category,detail,note,tags,first_seen,last_seen
 115.190.197.138,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-05-31,2026-10-10
 115.190.207.155,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-09-10,2026-10-29
 115.190.211.2,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-06-06,2026-11-27
-115.190.211.57,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-06-01,2026-11-30
 115.190.213.72,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-07-21,2026-12-09
 115.190.213.206,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-07-28,2026-10-27
 115.190.215.101,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-05-24,2026-10-18
@@ -4647,7 +4593,6 @@ ip,category,detail,note,tags,first_seen,last_seen
 115.235.20.245,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-10-23,2026-10-23
 115.235.30.206,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-12-06,2026-12-06
 115.237.147.142,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-11-20,2026-11-20
-116.1.149.196,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-15,2026-12-02
 116.48.64.245,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-10-26,2026-10-26
 116.49.193.202,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-09-30,2026-09-30
 116.55.245.26,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-08,2026-11-25
@@ -4686,19 +4631,14 @@ ip,category,detail,note,tags,first_seen,last_seen
 117.39.46.158,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-03,2026-10-03
 117.48.147.99,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-07-11,2026-09-29
 117.48.216.168,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-11-25,2026-11-25
-117.50.44.85,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-05-16,2026-12-07
 117.50.46.117,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-08-28,2026-10-17
 117.50.51.119,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-04-01,2026-10-15
-117.50.51.198,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-18,2026-12-17
 117.50.70.125,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-06,2026-11-26
-117.50.70.169,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-06-06,2026-12-07
-117.50.73.90,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-08,2026-11-30
 117.50.122.20,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-08-07,2026-11-29
 117.50.137.84,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-17,2026-10-25
 117.50.178.180,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-08-13,2026-10-23
 117.50.199.249,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-05-13,2026-10-12
 117.50.208.11,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-06-09,2026-12-10
-117.62.22.127,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-17,2026-12-09
 117.62.203.160,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-22,2026-10-05
 117.63.84.248,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-10-27,2026-10-27
 117.63.141.47,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-10-28,2026-10-28
@@ -4720,7 +4660,6 @@ ip,category,detail,note,tags,first_seen,last_seen
 117.173.65.4,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-07-09,2026-11-23
 117.187.180.162,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-05-31,2026-10-28
 117.187.180.166,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-05-25,2026-11-17
-117.187.180.215,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-06-14,2026-12-03
 117.187.180.236,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-09-19,2026-11-26
 117.187.180.251,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-06-13,2026-10-26
 117.197.100.250,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-09-29,2026-09-29
@@ -4807,7 +4746,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 118.193.37.97,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-11-25,2026-11-26
 118.193.37.145,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-24,2026-10-24
 118.193.39.103,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-07-06,2026-11-26
-118.193.45.134,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-07-06,2026-12-30
+118.193.45.134,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-07-06,2026-11-27
 118.193.69.59,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-11-17,2026-11-17
 118.193.69.235,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-11-19,2026-11-19
 118.194.228.101,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-05-29,2026-11-27
@@ -4842,7 +4781,6 @@ ip,category,detail,note,tags,first_seen,last_seen
 119.93.40.244,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-10-19,2026-10-19
 119.93.221.255,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-10-19,2026-10-19
 119.96.157.188,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-14,2026-11-23
-119.96.158.87,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-10,2026-12-17
 119.96.158.238,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-17,2026-11-17
 119.96.159.237,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-04-01,2026-11-18
 119.96.173.169,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-07,2026-11-20
@@ -4883,7 +4821,6 @@ ip,category,detail,note,tags,first_seen,last_seen
 119.255.245.44,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-20,2026-10-29
 120.10.19.70,botnet node,gafgyt,Gafgyt/BASHLITE bot identification marker (GAYFGT hex echo),[bashlite|fingerprint|gafgyt|telnet|worm],2026-10-06,2026-10-06
 120.12.166.170,botnet node,gafgyt,Gafgyt/BASHLITE bot identification marker (GAYFGT hex echo),[bashlite|fingerprint|gafgyt|telnet|worm],2026-11-18,2026-11-18
-120.28.109.188,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-04-02,2026-12-02
 120.28.194.92,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-10-26,2026-10-26
 120.38.202.147,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-11-05,2026-11-05
 120.46.24.167,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-25,2026-10-25
@@ -4903,7 +4840,6 @@ ip,category,detail,note,tags,first_seen,last_seen
 120.48.53.136,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-09-09,2026-10-13
 120.48.56.8,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-09-18,2026-12-10
 120.48.64.102,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-08-05,2026-10-13
-120.48.67.104,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-05-30,2026-12-09
 120.48.72.190,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-22,2026-10-24
 120.48.80.100,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-08-03,2026-10-18
 120.48.84.2,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-06-19,2026-10-24
@@ -4927,7 +4863,6 @@ ip,category,detail,note,tags,first_seen,last_seen
 120.48.170.74,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-09-16,2026-10-12
 120.48.171.123,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-08-18,2026-10-01
 120.48.174.193,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-12-06,2026-12-11
-120.48.175.69,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-15,2026-12-07
 120.48.176.103,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-09-14,2026-10-23
 120.48.176.104,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-05-12,2026-12-06
 120.48.178.72,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-04-14,2026-10-22
@@ -4955,7 +4890,6 @@ ip,category,detail,note,tags,first_seen,last_seen
 120.234.195.41,botnet node,direct-tcpip,78.128.114.118,,2026-04-09,2026-12-06
 121.11.96.13,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-05-25,2026-10-16
 121.16.205.112,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-10-24,2026-10-24
-121.31.210.125,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-04-16,2026-12-11
 121.40.146.212,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-09-30,2026-09-30
 121.40.233.220,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-11-08,2026-11-08
 121.55.92.131,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-12-01,2026-12-01
@@ -5023,7 +4957,6 @@ ip,category,detail,note,tags,first_seen,last_seen
 121.196.42.224,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-12-03,2026-12-03
 121.204.171.142,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-05-27,2026-10-20
 121.206.220.35,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-10-16,2026-10-16
-121.224.78.164,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-12,2026-12-01
 121.225.55.133,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-28,2026-10-30
 121.225.55.137,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-09-29,2026-09-29
 121.225.55.165,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-06,2026-10-06
@@ -5035,7 +4968,6 @@ ip,category,detail,note,tags,first_seen,last_seen
 121.229.9.97,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-07,2026-12-13
 121.229.9.110,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-22,2026-11-03
 121.229.13.210,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-17,2026-11-28
-121.229.25.10,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-09,2026-12-08
 121.229.202.143,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-05-16,2026-10-26
 121.229.205.104,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-07-17,2026-10-22
 121.234.56.70,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-12-15,2026-12-15
@@ -5064,7 +4996,6 @@ ip,category,detail,note,tags,first_seen,last_seen
 122.100.169.200,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-12-12,2026-12-12
 122.100.244.100,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-11-19,2026-11-19
 122.114.12.133,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-26,2026-10-29
-122.114.69.235,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-28,2026-11-29
 122.114.113.177,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-09,2026-10-06
 122.116.80.123,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-11-25,2026-11-25
 122.155.132.40,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-09-30,2026-09-30
@@ -5183,7 +5114,6 @@ ip,category,detail,note,tags,first_seen,last_seen
 125.43.0.234,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-10-20,2026-10-20
 125.75.151.34,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-11-16,2026-11-30
 125.78.32.226,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-11-23,2026-11-23
-125.91.33.72,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-10,2026-11-29
 125.91.35.169,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-09-06,2026-11-25
 125.94.106.195,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-04-02,2026-10-16
 125.112.206.250,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-12-04,2026-12-04
@@ -5440,7 +5370,6 @@ ip,category,detail,note,tags,first_seen,last_seen
 140.246.70.45,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-16,2026-10-17
 140.246.70.177,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-23,2026-11-24
 140.246.108.106,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-10,2026-11-27
-140.246.137.102,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-13,2026-12-31
 140.246.218.62,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-03,2026-10-04
 140.249.22.89,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-30,2026-10-24
 140.249.189.35,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-21,2026-10-26
@@ -5563,7 +5492,6 @@ ip,category,detail,note,tags,first_seen,last_seen
 152.32.174.171,botnet node,,,[infected|worm|crypto|backdoor],2026-05-17,2026-10-06
 152.32.175.168,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-09-21,2026-10-13
 152.32.175.179,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-05-16,2026-10-02
-152.32.182.8,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-06-27,2026-12-07
 152.32.188.136,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-09-27,2026-10-14
 152.32.189.181,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-02,2026-10-02
 152.32.191.226,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-04-09,2026-11-02
@@ -5574,7 +5502,6 @@ ip,category,detail,note,tags,first_seen,last_seen
 152.32.212.226,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-06-15,2026-10-09
 152.32.213.175,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-08,2026-10-16
 152.32.216.247,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-26,2026-10-26
-152.32.218.149,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-10,2026-11-30
 152.32.225.117,botnet node,,,[infected],2026-10-10,2026-10-16
 152.32.225.199,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-29,2026-10-29
 152.32.226.147,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-29,2026-10-29
@@ -5595,7 +5522,6 @@ ip,category,detail,note,tags,first_seen,last_seen
 152.200.205.180,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-05-13,2026-10-12
 153.67.7.226,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-11-20,2026-11-20
 153.80.249.226,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-10-03,2026-10-03
-153.99.92.11,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-27,2026-12-03
 153.117.1.144,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-11-27,2026-11-27
 153.117.1.172,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-11-13,2026-11-13
 153.117.1.198,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-11-17,2026-11-17
@@ -5621,7 +5547,6 @@ ip,category,detail,note,tags,first_seen,last_seen
 154.58.28.86,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-12-10,2026-12-10
 154.61.65.41,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-11-04,2026-11-04
 154.61.65.51,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-10-24,2026-10-24
-154.70.102.114,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-16,2026-12-16
 154.73.110.151,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-03,2026-10-03
 154.73.171.250,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-30,2026-11-26
 154.80.128.174,botnet node,,,[infected],2026-11-10,2026-11-10
@@ -5630,7 +5555,6 @@ ip,category,detail,note,tags,first_seen,last_seen
 154.83.15.101,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-04-21,2026-09-23
 154.83.16.14,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-06-03,2026-11-27
 154.83.17.239,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-08-27,2026-10-25
-154.83.196.237,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-20,2026-11-29
 154.91.170.52,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-09-30,2026-10-08
 154.92.17.128,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-14,2026-11-30
 154.92.19.226,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-15,2026-10-23
@@ -5645,7 +5569,6 @@ ip,category,detail,note,tags,first_seen,last_seen
 154.125.161.99,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-12-13,2026-12-13
 154.125.228.145,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-11-02,2026-11-21
 154.126.178.19,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-10-22,2026-10-22
-154.144.225.226,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-04-03,2026-11-30
 154.177.166.139,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-11-24,2026-11-26
 154.198.162.234,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-09-30,2026-09-30
 154.201.89.198,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-16,2026-10-16
@@ -5791,7 +5714,6 @@ ip,category,detail,note,tags,first_seen,last_seen
 163.7.9.55,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-05-07,2026-10-29
 163.7.9.84,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-14,2026-10-10
 163.7.11.126,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-04-15,2026-11-24
-163.7.11.155,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-06-03,2026-11-29
 163.61.31.52,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-24,2026-10-24
 163.61.110.233,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-19,2026-10-30
 163.61.156.21,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-11-07,2026-11-07
@@ -5805,7 +5727,6 @@ ip,category,detail,note,tags,first_seen,last_seen
 164.90.142.33,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-09-24,2026-10-04
 164.92.112.151,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-03,2026-10-25
 164.132.240.90,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-13,2026-10-13
-164.152.250.192,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-25,2026-11-30
 164.163.189.151,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-10-24,2026-10-24
 165.22.18.19,botnet node,,,[infected],2026-09-27,2026-10-01
 165.73.201.216,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-08-31,2026-10-19
@@ -5995,7 +5916,6 @@ ip,category,detail,note,tags,first_seen,last_seen
 171.229.237.134,botnet node,mirai,Mirai-family shell-verification (SHELL_TEST + busybox),[busybox|handshake|mirai|telnet|worm],2026-10-05,2026-10-05
 171.234.193.24,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-10-17,2026-10-17
 171.237.170.148,botnet node,,,[infected],2026-10-30,2026-10-30
-171.237.176.209,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-04-01,2026-11-30
 171.244.141.86,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-28,2026-10-23
 171.244.143.209,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-05-13,2026-11-30
 171.244.185.149,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-04-22,2026-11-29
@@ -6011,15 +5931,12 @@ ip,category,detail,note,tags,first_seen,last_seen
 172.172.214.224,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-25,2026-11-25
 172.173.200.62,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-05-15,2026-11-30
 172.174.17.234,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-08,2026-12-06
-172.174.46.118,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-04-11,2026-12-06
 172.174.72.225,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-14,2026-10-25
-172.178.16.179,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-16,2026-12-06
 172.184.111.202,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-11-26,2026-11-26
 172.190.13.234,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-30,2026-10-25
 172.190.24.225,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-06-11,2026-10-31
 172.190.51.254,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-29,2026-10-27
 172.190.89.127,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-29,2026-10-11
-172.190.216.105,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-04-15,2026-12-06
 172.190.220.228,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-04-16,2026-11-17
 172.191.94.172,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-25,2026-11-20
 172.191.132.202,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-31,2026-12-01
@@ -6132,8 +6049,6 @@ ip,category,detail,note,tags,first_seen,last_seen
 177.8.166.171,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-11-07,2026-11-07
 177.8.223.71,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-11-01,2026-11-01
 177.10.160.46,botnet node,,,[infected],2026-11-08,2026-11-08
-177.10.203.106,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-06-20,2026-11-29
-177.11.196.84,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-21,2026-11-29
 177.12.135.106,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-10-13,2026-10-13
 177.22.41.83,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-11-12,2026-11-12
 177.22.41.167,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-10-29,2026-10-29
@@ -6213,7 +6128,6 @@ ip,category,detail,note,tags,first_seen,last_seen
 179.42.52.83,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-11-30,2026-11-30
 179.43.172.194,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-11-03,2026-11-03
 179.43.182.115,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-26,2026-11-08
-179.51.153.37,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-04-20,2026-12-12
 179.57.170.71,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-07,2026-10-11
 179.60.228.74,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-06-04,2026-11-09
 179.61.185.190,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-12,2026-10-12
@@ -6261,8 +6175,6 @@ ip,category,detail,note,tags,first_seen,last_seen
 180.76.138.16,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-08,2026-10-08
 180.76.143.203,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-31,2026-11-25
 180.76.146.45,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-11,2026-11-28
-180.76.146.178,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-06-12,2026-12-02
-180.76.146.235,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-08,2026-12-04
 180.76.147.68,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-03,2026-10-25
 180.76.173.228,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-05-19,2026-09-24
 180.76.184.31,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-28,2026-12-07
@@ -6287,7 +6199,6 @@ ip,category,detail,note,tags,first_seen,last_seen
 180.93.193.100,botnet node,mirai,Mirai-family shell-verification (SHELL_TEST + busybox),[busybox|handshake|mirai|telnet|worm],2026-10-26,2026-10-28
 180.94.155.108,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-09-25,2026-09-25
 180.100.217.164,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-14,2026-11-19
-180.106.80.16,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-05-13,2026-12-29
 180.106.83.59,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-08,2026-10-23
 180.106.91.81,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-10-27,2026-10-27
 180.106.228.107,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-10-27,2026-10-27
@@ -6300,7 +6211,6 @@ ip,category,detail,note,tags,first_seen,last_seen
 180.151.244.110,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-30,2026-10-30
 180.153.91.15,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-08,2026-12-09
 180.157.11.85,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-11-18,2026-11-18
-180.167.207.234,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-12,2026-12-13
 180.168.24.186,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-08,2026-11-17
 180.173.122.111,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-11-03,2026-11-03
 180.173.167.237,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-09-24,2026-09-24
@@ -6381,7 +6291,6 @@ ip,category,detail,note,tags,first_seen,last_seen
 182.10.168.206,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-11-17,2026-11-17
 182.32.229.84,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-12-29,2026-12-29
 182.42.93.139,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-08,2026-12-01
-182.43.164.191,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-21,2026-11-30
 182.43.235.75,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-07,2026-11-20
 182.43.235.218,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-08,2026-11-23
 182.44.4.202,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-05-24,2026-11-20
@@ -6449,7 +6358,6 @@ ip,category,detail,note,tags,first_seen,last_seen
 183.66.149.42,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-04-19,2026-11-13
 183.76.88.150,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-10-18,2026-10-18
 183.78.181.124,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-09-14,2026-11-30
-183.82.111.224,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-27,2026-12-07
 183.83.198.79,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-06-30,2026-11-27
 183.83.219.132,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-11-15,2026-11-15
 183.91.186.36,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-04-10,2026-12-04
@@ -6473,7 +6381,6 @@ ip,category,detail,note,tags,first_seen,last_seen
 183.160.124.157,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-14,2026-10-14
 183.186.161.247,botnet node,gafgyt,Gafgyt/BASHLITE bot identification marker (GAYFGT hex echo),[bashlite|fingerprint|gafgyt|telnet|worm],2026-12-29,2026-12-29
 183.199.214.237,botnet node,gafgyt,Gafgyt/BASHLITE bot identification marker (GAYFGT hex echo),[bashlite|fingerprint|gafgyt|telnet|worm],2026-10-31,2026-10-31
-183.201.208.25,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-08,2026-12-18
 183.222.230.188,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-06-08,2026-11-24
 183.232.212.207,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-29,2026-11-28
 183.233.149.100,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-15,2026-10-15
@@ -6533,7 +6440,6 @@ ip,category,detail,note,tags,first_seen,last_seen
 185.227.152.135,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-07-09,2026-10-06
 185.227.153.96,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-11-28,2026-11-28
 185.230.216.5,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-24,2026-11-23
-185.233.3.95,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-07,2026-11-30
 185.244.110.242,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-10-26,2026-10-26
 186.4.115.4,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-10-31,2026-10-31
 186.10.86.130,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-12,2026-11-25
@@ -6564,7 +6470,6 @@ ip,category,detail,note,tags,first_seen,last_seen
 186.130.125.8,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-10-22,2026-10-22
 186.139.251.57,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-09-18,2026-10-28
 186.158.170.42,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-10-08,2026-10-08
-186.158.183.66,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-06-25,2026-12-01
 186.176.11.79,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-29,2026-10-29
 186.182.105.49,botnet node,,,[infected],2026-10-17,2026-10-17
 186.188.104.230,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-10-23,2026-10-23
@@ -6581,7 +6486,6 @@ ip,category,detail,note,tags,first_seen,last_seen
 186.227.149.237,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-27,2026-11-24
 186.233.183.150,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-12-22,2026-12-22
 186.235.236.111,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-11-10,2026-11-10
-186.248.197.77,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-04-16,2026-11-30
 186.251.71.202,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-07,2026-10-18
 187.8.120.90,botnet node,direct-tcpip,78.128.114.118,,2026-04-09,2026-12-06
 187.16.4.238,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-09-18,2026-09-26
@@ -6705,7 +6609,6 @@ ip,category,detail,note,tags,first_seen,last_seen
 189.194.140.172,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-28,2026-10-28
 189.203.163.10,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-04-03,2026-11-26
 189.204.230.91,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-07-07,2026-10-13
-189.217.130.86,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-11,2026-11-29
 189.239.140.71,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-11-28,2026-11-28
 189.244.107.78,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-29,2026-10-29
 189.251.35.35,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-27,2026-10-27
@@ -6845,8 +6748,6 @@ ip,category,detail,note,tags,first_seen,last_seen
 196.50.29.16,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-30,2026-11-24
 196.65.238.152,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-10-27,2026-10-27
 196.89.220.245,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-10-30,2026-10-30
-196.92.7.247,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-31,2026-11-30
-196.92.7.249,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-04-17,2026-11-30
 196.176.166.157,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-10-09,2026-10-09
 196.188.93.169,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-14,2026-10-27
 196.188.120.232,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-16,2026-11-27
@@ -6887,7 +6788,6 @@ ip,category,detail,note,tags,first_seen,last_seen
 197.221.232.44,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-07,2026-12-21
 197.225.146.23,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-13,2026-11-27
 197.227.8.186,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-13,2026-11-24
-197.243.14.52,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-30,2026-11-29
 197.248.8.33,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-08,2026-10-17
 197.248.34.233,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-27,2026-10-29
 197.248.178.226,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-11-24,2026-11-24
@@ -6931,7 +6831,6 @@ ip,category,detail,note,tags,first_seen,last_seen
 200.59.127.175,botnet node,gafgyt,Gafgyt/BASHLITE bot identification marker (GAYFGT hex echo),[bashlite|fingerprint|gafgyt|telnet|worm],2026-10-06,2026-10-06
 200.59.127.201,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-10-23,2026-10-23
 200.63.168.90,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-09-30,2026-11-23
-200.77.172.159,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-09,2026-11-30
 200.80.180.17,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-12-28,2026-12-28
 200.81.165.28,botnet node,gafgyt,Gafgyt/BASHLITE bot identification marker (GAYFGT hex echo),[bashlite|fingerprint|gafgyt|telnet|worm],2026-10-04,2026-10-04
 200.81.188.4,botnet node,gafgyt,Gafgyt/BASHLITE bot identification marker (GAYFGT hex echo),[bashlite|fingerprint|gafgyt|telnet|worm],2026-10-05,2026-10-05
@@ -7021,7 +6920,6 @@ ip,category,detail,note,tags,first_seen,last_seen
 202.47.50.67,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-12-21,2026-12-21
 202.47.51.150,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-12-02,2026-12-02
 202.47.55.3,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-10-23,2026-10-23
-202.51.214.98,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-20,2026-11-29
 202.51.214.99,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-16,2026-10-25
 202.61.74.205,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-25,2026-10-25
 202.63.242.138,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-01,2026-10-06
@@ -7063,7 +6961,6 @@ ip,category,detail,note,tags,first_seen,last_seen
 203.17.85.22,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-11-26,2026-11-26
 203.17.85.124,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-12-13,2026-12-13
 203.17.87.209,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-18,2026-10-18
-203.25.208.110,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-31,2026-11-29
 203.28.238.9,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-19,2026-10-19
 203.29.18.160,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-26,2026-10-26
 203.56.198.45,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-06-15,2026-09-30
@@ -7073,12 +6970,12 @@ ip,category,detail,note,tags,first_seen,last_seen
 203.83.231.93,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-04-02,2026-11-10
 203.83.234.180,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-18,2026-12-12
 203.86.124.222,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-09-24,2026-09-24
+203.101.186.75,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2027-01-01,2027-01-01
 203.101.186.243,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-10-19,2026-10-19
 203.101.186.249,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-11-15,2026-11-15
 203.121.40.210,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-26,2026-11-28
 203.128.6.159,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-12,2026-10-12
 203.142.160.143,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-04-28,2026-10-29
-203.145.143.163,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-04-02,2027-01-01
 203.145.217.125,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-09-30,2026-09-30
 203.150.107.87,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-09-01,2026-10-23
 203.150.157.160,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-10-30,2026-10-30
@@ -7104,7 +7001,6 @@ ip,category,detail,note,tags,first_seen,last_seen
 204.148.30.38,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-11-26,2026-11-26
 204.194.50.25,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-19,2026-10-19
 206.42.8.243,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-06-05,2026-10-23
-206.75.13.194,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-06-13,2026-11-29
 206.81.14.245,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-07-26,2026-11-18
 206.183.129.159,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-11-24,2026-11-24
 206.189.40.120,botnet node,mirai,Mirai-family shell-verification (SHELL_TEST + busybox),[busybox|handshake|mirai|telnet|worm],2026-11-22,2026-11-22
@@ -7120,7 +7016,6 @@ ip,category,detail,note,tags,first_seen,last_seen
 209.99.187.10,botnet node,,,[infected],2026-08-22,2026-10-01
 209.99.190.113,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-04-28,2026-10-26
 209.99.190.174,botnet node,,,[infected],2026-07-23,2026-09-26
-209.99.190.200,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-04-24,2026-11-29
 209.124.216.126,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-12-11,2026-12-11
 209.126.84.64,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-09-28,2026-09-28
 209.126.103.97,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-09-25,2026-09-25
@@ -7152,7 +7047,6 @@ ip,category,detail,note,tags,first_seen,last_seen
 211.43.96.224,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-09-30,2026-09-30
 211.43.97.233,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-09-27,2026-09-27
 211.46.177.174,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-18,2026-11-24
-211.46.188.16,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-10,2026-11-29
 211.51.132.104,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-06-30,2026-10-27
 211.51.137.166,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-11-01,2026-11-01
 211.54.230.146,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-10-31,2026-10-31
@@ -7196,7 +7090,6 @@ ip,category,detail,note,tags,first_seen,last_seen
 211.245.36.240,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-11-25,2026-12-03
 211.250.184.21,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-11-20,2026-11-20
 211.251.11.198,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-09-26,2026-09-26
-211.251.245.88,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-04-16,2026-12-29
 211.253.2.115,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-10-28,2026-10-28
 211.253.31.30,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-04-07,2026-11-29
 211.253.37.225,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-04-18,2026-11-01
@@ -7230,7 +7123,6 @@ ip,category,detail,note,tags,first_seen,last_seen
 213.225.7.250,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-26,2026-10-27
 213.225.12.29,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-11-04,2026-11-04
 213.230.111.14,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-05-14,2026-10-20
-213.230.127.104,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-04-12,2026-12-15
 213.231.47.103,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-10-24,2026-10-24
 213.232.114.119,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-12-02,2026-12-02
 213.238.180.31,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-19,2026-10-19
@@ -7272,7 +7164,6 @@ ip,category,detail,note,tags,first_seen,last_seen
 218.62.138.6,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-10-20,2026-10-20
 218.78.46.81,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-14,2026-11-23
 218.78.63.123,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-05-18,2026-10-20
-218.78.64.229,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-06-23,2026-11-30
 218.78.91.158,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-05-21,2026-11-26
 218.78.92.76,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-23,2026-10-26
 218.78.92.200,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-06,2026-10-08
@@ -7340,8 +7231,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 220.177.11.227,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-12-14,2026-12-14
 220.180.119.22,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-09-16,2026-10-18
 220.190.96.11,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-11-17,2026-11-17
-220.243.133.81,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-05-30,2026-12-30
-220.247.224.226,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-04-02,2026-12-18
+220.243.133.81,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-05-30,2026-11-25
 220.250.52.89,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-05-24,2026-10-28
 220.250.52.94,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-05-24,2026-11-30
 220.250.52.101,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-05-24,2026-10-19
@@ -7384,7 +7274,6 @@ ip,category,detail,note,tags,first_seen,last_seen
 221.182.185.190,botnet node,direct-tcpip,78.128.114.118,,2026-04-09,2026-11-23
 221.205.171.61,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-10-25,2026-10-25
 221.213.129.46,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-12,2026-09-26
-221.229.220.180,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-28,2026-12-06
 221.230.34.225,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-09-26,2026-09-26
 221.233.30.62,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-10-25,2026-10-25
 221.233.56.48,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-10-28,2026-10-28
@@ -7420,9 +7309,8 @@ ip,category,detail,note,tags,first_seen,last_seen
 222.142.245.234,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-12-17,2026-12-17
 222.187.100.82,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-04-09,2026-09-28
 222.208.64.40,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-14,2026-12-03
-222.219.131.47,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-06-14,2026-12-31
+222.219.131.47,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-06-14,2026-10-13
 222.220.102.32,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-08-04,2026-12-13
-222.222.168.9,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-07,2026-11-29
 222.232.176.7,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-13,2026-10-24
 222.246.40.42,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-10-26,2026-10-26
 222.246.41.15,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-12-21,2026-12-21
@@ -7444,17 +7332,14 @@ ip,category,detail,note,tags,first_seen,last_seen
 223.137.168.222,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-11-01,2026-11-01
 223.151.73.86,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-10-20,2026-10-20
 223.151.73.195,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-10-13,2026-10-13
-223.197.186.7,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-29,2026-11-30
 223.207.96.23,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-11-17,2026-11-17
 223.207.97.89,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-11-26,2026-11-26
 223.221.38.226,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-04-01,2026-10-07
-223.223.199.221,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-30,2026-12-13
 223.233.82.0,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-06,2026-10-06
 223.233.82.234,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-11-25,2026-11-25
 223.233.83.110,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-06,2026-10-06
 223.233.83.213,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-11-14,2026-11-14
 223.247.153.211,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-18,2026-11-12
-223.247.218.112,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-30,2026-12-13
 5.175.221.19,dropper host,,,,2026-12-02,2026-12-03
 5.175.253.231,dropper host,,,[handshake|mirai|worm|busybox],2026-11-03,2026-11-04
 13.140.176.180,dropper host,,3fe634abe12ecaaaa52597bed14bd61e3d58908e55c803ab20b09043f80da76f,[busybox|ddos],2026-09-14,2026-09-27
@@ -7751,12 +7636,13 @@ ip,category,detail,note,tags,first_seen,last_seen
 35.210.20.53,exploit,rce,CVE-2017-0144,[eternalblue|rce|smb|windows|vnc|remote],2026-12-28,2026-12-31
 35.210.24.13,exploit,rce,CVE-2017-0144,[eternalblue|rce|smb|windows],2026-11-27,2026-11-27
 35.210.24.61,exploit,rce,CVE-2017-0144,[info|redis|ics|modbus|eternalblue|rce|smb|windows],2026-11-17,2026-11-17
-35.210.28.250,exploit,rce,CVE-2017-0144,[eternalblue|rce|smb|windows],2026-12-03,2026-12-03
+35.210.28.250,exploit,rce,CVE-2017-0144,[eternalblue|rce|smb|windows],2026-12-03,2027-01-01
 35.210.29.250,exploit,rce,CVE-2017-0144,[eternalblue|rce|smb|windows],2026-11-03,2026-12-21
 35.210.31.160,exploit,rce,CVE-2017-0144,[eternalblue|rce|smb|windows],2026-11-02,2026-11-02
 35.210.35.168,exploit,rce,CVE-2017-0144,[eternalblue|rce|smb|windows],2026-11-13,2026-11-13
 35.210.38.107,exploit,rce,CVE-2017-0144,[eternalblue|rce|smb|windows],2026-11-01,2026-11-16
 35.210.39.84,exploit,rce,CVE-2017-0144,[eternalblue|rce|smb|windows],2026-11-15,2026-11-24
+35.210.40.228,exploit,rce,CVE-2017-0144,[eternalblue|rce|smb|windows],2027-01-01,2027-01-01
 35.210.41.8,exploit,rce,CVE-2017-0144,[eternalblue|rce|smb|windows|ics|modbus],2026-12-04,2026-12-04
 35.210.41.98,exploit,rce,CVE-2017-0144,[info|redis|eternalblue|rce|smb|windows],2026-11-13,2026-11-13
 35.210.42.29,exploit,rce,CVE-2017-0144,[eternalblue|rce|smb|windows|http|nikto|scanner],2026-12-03,2026-12-11
@@ -7847,6 +7733,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 35.210.157.247,exploit,rce,CVE-2017-0144,[eternalblue|rce|smb|windows|vnc|remote],2026-12-08,2026-12-08
 35.210.160.81,exploit,rce,CVE-2017-0144,[eternalblue|rce|smb|windows],2026-12-01,2026-12-01
 35.210.163.9,exploit,rce,CVE-2017-0144,[ics|modbus|eternalblue|rce|smb|windows],2026-10-30,2026-10-30
+35.210.167.3,exploit,rce,CVE-2017-0144,[eternalblue|rce|smb|windows],2027-01-01,2027-01-01
 35.210.167.103,exploit,rce,CVE-2017-0144,[vnc|remote|eternalblue|rce|smb|windows],2026-11-13,2026-11-13
 35.210.167.237,exploit,rce,CVE-2017-0144,[eternalblue|rce|smb|windows],2026-12-29,2026-12-29
 35.210.172.109,exploit,rce,CVE-2017-0144,[eternalblue|rce|smb|windows],2026-11-27,2026-11-27
@@ -7923,6 +7810,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 36.255.97.39,exploit,ssrf,CVE-2024-34351 (Next.js SSRF),[vnc|nextjs|nodejs|rce|software|ssrf],2026-05-06,2026-12-13
 38.207.137.41,exploit,rce,Redis unauthenticated persistence write (cron),[cron|persistence|rce|redis|info],2026-09-27,2026-09-27
 38.248.19.246,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox],2026-10-27,2026-10-27
+39.107.142.38,exploit,rce,CVE-2017-9841 (redtail),[crypto|php|rce|redtail|software|apache|traversal|infected],2026-08-12,2026-09-25
 43.98.116.11,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox],2026-12-24,2026-12-24
 43.106.52.115,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox],2026-10-13,2026-10-13
 43.106.62.205,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox],2026-10-01,2026-10-01
@@ -8051,7 +7939,6 @@ ip,category,detail,note,tags,first_seen,last_seen
 83.48.53.100,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox],2026-10-01,2026-12-07
 85.239.144.199,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox],2026-12-20,2026-12-20
 86.38.187.123,exploit,router,CVE-2018-14847,[router|zyxel|credential-disclosure|mikrotik|winbox],2026-10-13,2026-10-13
-87.192.253.110,exploit,rce,CVE-2017-9841 (redtail),[crypto|php|rce|redtail|software|apache|traversal|http|infected|handshake|mirai|worm],2026-08-22,2026-09-27
 87.251.64.127,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox|ics|modbus|fuzz|nmap|scanner],2026-10-15,2026-10-18
 87.251.64.128,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox],2026-10-24,2026-11-08
 87.251.64.131,exploit,router,CVE-2018-14847,[nmap|scanner|credential-disclosure|mikrotik|router|winbox|ics|modbus|masscan|fuzz],2026-09-16,2026-11-18
@@ -8066,6 +7953,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 93.123.109.118,exploit,router,CVE-2018-14847,[ics|modbus|credential-disclosure|mikrotik|router|winbox|fuzz|masscan|scanner],2026-04-22,2026-11-23
 93.123.109.122,exploit,router,CVE-2018-14847,[ics|modbus|credential-disclosure|mikrotik|router|winbox|masscan|scanner],2026-10-09,2026-10-09
 93.152.208.10,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox],2027-01-01,2027-01-01
+94.154.43.60,exploit,router,CVE-2023-1389 (TP-Link Archer Luci RCE),[busybox|iot|luci|rce|router|tplink|infected],2026-07-16,2026-10-23
 94.183.174.95,exploit,router,CVE-2023-1389 (TP-Link Archer Luci RCE),[iot|luci|rce|router|tplink],2026-09-07,2026-10-18
 94.183.174.99,exploit,router,CVE-2023-1389 (TP-Link Archer Luci RCE),[iot|luci|rce|router|tplink|masscan|scanner|nmap|fuzz|ics|modbus|vnc|remote],2026-09-21,2026-11-28
 94.183.174.100,exploit,router,CVE-2023-1389 (TP-Link Archer Luci RCE),[iot|luci|rce|router|tplink],2026-10-17,2026-10-21
@@ -8080,7 +7968,6 @@ ip,category,detail,note,tags,first_seen,last_seen
 101.53.235.246,exploit,router,CVE-2018-10561,[gpon|iot|mozi|router|rce],2026-10-29,2026-10-29
 101.96.192.198,exploit,rce,Redis replication hijack RCE (MODULE LOAD + system.exec),[module-load|rce|redis|reverse-shell|cron|persistence|info],2026-10-07,2026-10-07
 103.46.186.148,exploit,rce,CVE-2017-9841 (redtail),[docker|crypto|php|rce|redtail|software|apache|traversal],2026-09-03,2026-09-24
-103.63.101.24,exploit,rce,CVE-2017-9841 (redtail),[crypto|php|rce|redtail|software|apache|traversal|http|worm|infected|backdoor],2026-07-21,2026-11-30
 103.174.243.202,exploit,router,CVE-2018-10561,[gpon|iot|mozi|router|rce],2026-10-28,2026-10-28
 104.155.62.240,exploit,rce,CVE-2017-0144,[eternalblue|rce|smb|windows],2026-10-29,2026-10-29
 104.155.76.154,exploit,rce,CVE-2017-0144,[eternalblue|rce|smb|windows],2026-10-13,2026-10-13
@@ -8092,7 +7979,6 @@ ip,category,detail,note,tags,first_seen,last_seen
 104.237.145.228,exploit,router,CVE-2018-14847,[cve|mikrotik|router|rce|fuzz|ics|modbus],2026-05-27,2026-10-27
 106.58.237.189,exploit,rce,Redis unauthenticated persistence write (cron),[info|redis|cron|persistence|rce],2026-09-23,2026-09-23
 106.225.235.90,exploit,rce,Redis replication hijack RCE (MODULE LOAD + system.exec),[module-load|rce|redis|reverse-shell|cron|persistence|ssh-key],2026-09-26,2026-09-26
-107.155.48.46,exploit,rce,CVE-2012-1823 (PHP-CGI argument injection),[infected|php|rce|software|crypto|redtail|apache|traversal|handshake|mirai|worm],2026-03-26,2026-10-26
 108.165.95.35,exploit,wordpress,CVE-2026-63030,[rce|sql|wordpress|api|http],2026-12-10,2026-12-11
 111.113.88.238,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox],2026-11-07,2026-11-07
 111.229.197.27,exploit,rce,Redis replication hijack RCE (MODULE LOAD + system.exec),[module-load|rce|redis|reverse-shell|cron|persistence|info],2026-10-05,2026-10-05
@@ -8125,7 +8011,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 129.121.128.211,exploit,rce,CVE-2017-9841 (redtail),[crypto|php|rce|redtail|software|apache|traversal|http],2026-09-27,2026-09-27
 129.121.129.101,exploit,rce,CVE-2017-9841 (redtail),[crypto|php|rce|redtail|software|apache|traversal|http],2026-09-28,2026-09-28
 129.121.129.184,exploit,rce,CVE-2017-9841 (redtail),[crypto|php|rce|redtail|software|apache|traversal|http],2026-09-27,2026-09-27
-130.12.180.32,exploit,rce,CVE-2012-1823 (PHP-CGI argument injection),[infected|php|rce|software|java|ognl|struts2],2026-10-07,2026-10-13
+130.12.180.32,exploit,rce,CVE-2012-1823 (PHP-CGI argument injection),[infected|php|rce|software|java|ognl|struts2],2026-10-07,2026-10-18
 130.211.69.38,exploit,rce,CVE-2017-0144,[eternalblue|rce|smb|windows],2026-10-18,2026-10-18
 130.211.75.60,exploit,rce,CVE-2017-0144,[eternalblue|rce|smb|windows],2026-10-22,2026-10-22
 130.211.95.135,exploit,rce,CVE-2017-0144,[eternalblue|rce|smb|windows],2026-10-19,2026-10-19
@@ -8147,7 +8033,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 151.243.11.26,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox|amplification|ddos|dns|reflector],2026-11-05,2026-12-07
 151.243.11.27,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox|masscan|scanner],2026-11-30,2026-12-25
 151.243.11.28,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox],2026-12-04,2026-12-16
-151.243.11.30,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox|amplification|ddos|dns|reflector|masscan|scanner],2026-12-09,2026-12-13
+151.243.11.30,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox|amplification|ddos|dns|reflector|masscan|scanner],2026-12-09,2026-12-28
 151.243.11.32,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox|masscan|scanner],2026-11-02,2026-12-28
 151.243.11.35,exploit,router,CVE-2018-14847,[http|credential-disclosure|mikrotik|router|winbox|masscan|scanner],2026-05-22,2026-12-31
 151.243.11.36,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox],2026-11-17,2026-11-17
@@ -8164,13 +8050,13 @@ ip,category,detail,note,tags,first_seen,last_seen
 151.243.11.111,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox|amplification|ddos|dns|reflector],2026-11-29,2026-11-29
 151.243.11.132,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox|masscan|scanner],2026-11-07,2026-12-31
 151.243.11.133,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox],2026-12-24,2026-12-26
-151.243.11.134,exploit,router,CVE-2018-14847,[amplification|ddos|dns|reflector|credential-disclosure|mikrotik|router|winbox],2026-12-06,2026-12-06
+151.243.11.134,exploit,router,CVE-2018-14847,[amplification|ddos|dns|reflector|credential-disclosure|mikrotik|router|winbox],2026-12-06,2026-12-24
 151.243.11.137,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox],2026-12-22,2026-12-22
 151.243.11.138,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox|amplification|ddos|dns|reflector],2026-10-23,2026-11-22
 151.243.11.139,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox],2026-12-22,2026-12-22
 151.243.11.141,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox],2027-01-01,2027-01-01
 151.243.11.142,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox],2027-01-01,2027-01-01
-151.243.11.145,exploit,router,CVE-2018-14847,[amplification|ddos|dns|reflector|credential-disclosure|mikrotik|router|winbox],2026-12-08,2026-12-08
+151.243.11.145,exploit,router,CVE-2018-14847,[amplification|ddos|dns|reflector|credential-disclosure|mikrotik|router|winbox],2026-12-08,2026-12-14
 151.243.11.151,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox],2026-11-21,2026-11-21
 151.243.11.168,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox],2026-11-27,2026-11-27
 151.243.11.169,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox],2026-12-31,2026-12-31
@@ -8254,9 +8140,9 @@ ip,category,detail,note,tags,first_seen,last_seen
 157.245.14.169,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox|vnc|remote|masscan|scanner|ics|modbus|info|redis|dns|fingerprint|dnp3],2026-12-31,2026-12-31
 158.173.154.156,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox],2026-11-25,2026-11-25
 159.89.116.89,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox|ics|modbus|masscan|scanner|dnp3],2026-12-31,2026-12-31
-160.250.132.238,exploit,rce,CVE-2017-9841 (redtail),[crypto|php|rce|redtail|software|apache|traversal|http|infected|handshake|mirai|worm],2026-08-25,2026-10-14
 161.97.85.253,exploit,rce,Redis unauthenticated persistence write (cron),[info|redis|cron|persistence|rce],2026-11-04,2026-11-04
 162.217.249.203,exploit,rce,Redis unauthenticated persistence write (cron),[cron|persistence|rce|redis|info],2026-12-25,2026-12-25
+163.7.1.156,exploit,rce,CVE-2017-9841 (redtail),[crypto|php|rce|redtail|infected|apache|software|traversal],2026-05-30,2026-09-29
 164.52.24.186,exploit,router,CVE-2018-14847,[cve|mikrotik|router|rce|credential-disclosure|winbox],2026-05-15,2026-12-05
 165.154.12.139,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox|vnc|remote],2026-10-09,2026-10-09
 165.154.36.177,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox],2026-12-22,2026-12-22
@@ -8331,6 +8217,9 @@ ip,category,detail,note,tags,first_seen,last_seen
 190.10.8.95,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox|ics|modbus|fuzz|masscan|scanner|vnc|remote],2026-08-04,2026-12-14
 190.92.96.7,exploit,router,CVE-2018-10561,[gpon|iot|mozi|router|rce],2026-10-04,2026-10-04
 190.211.252.4,exploit,router,CVE-2018-14847,[sip|voip|credential-disclosure|mikrotik|router|winbox],2026-09-29,2026-09-30
+192.42.116.17,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox|fuzz|ics|modbus|freepbx|http|pbx|voip|infected],2026-04-17,2026-11-19
+192.42.116.21,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox|ics|modbus|write|fuzz|vnc|remote|freepbx|http|pbx|voip|masscan|scanner|infected],2026-06-16,2026-11-19
+192.42.116.48,exploit,router,CVE-2018-14847,[credential-disclosure|mikrotik|router|winbox|ics|modbus|write|infected],2026-09-04,2026-11-19
 192.42.116.54,exploit,rce,FreePBX unauthenticated command injection,[freepbx|rce|credential-harvest|docker|vnc|remote],2026-06-23,2026-11-06
 192.236.165.84,exploit,rce,Redis unauthenticated persistence write (cron),[container|docker|rce|image-enum|cron|persistence|redis|info],2026-10-29,2026-11-07
 192.236.171.17,exploit,rce,Redis unauthenticated persistence write (cron),[docker|container|rce|credential-harvest|ai|api|cron|persistence|redis|info|alpine],2026-10-21,2026-10-28
@@ -9051,7 +8940,6 @@ ip,category,detail,note,tags,first_seen,last_seen
 51.89.37.110,intrusion,ssh,Interactive SSH session (5+ distinct commands),[human|ssh|worm|crypto|infected|backdoor],2026-12-16,2026-12-17
 51.254.136.153,intrusion,ssh,Interactive SSH session (5+ distinct commands),[worm|crypto|infected|backdoor|human|ssh],2026-10-28,2026-12-03
 52.187.9.8,intrusion,ssh,Interactive SSH session (5+ distinct commands),[worm|crypto|infected|backdoor|human|ssh],2026-03-08,2026-12-01
-54.38.52.18,intrusion,ssh,Interactive SSH session (5+ distinct commands),[worm|crypto|infected|backdoor|human|ssh],2026-03-12,2026-11-30
 54.38.109.115,intrusion,ssh,Interactive SSH session (5+ distinct commands),[worm|crypto|infected|backdoor|human|ssh],2026-05-21,2026-12-03
 54.38.180.48,intrusion,ssh,Interactive SSH session (5+ distinct commands),[worm|crypto|infected|backdoor|human|ssh],2026-08-01,2026-12-03
 54.179.46.45,intrusion,software,Docker daemon takeover,[container|docker|rce],2026-09-30,2026-10-01
@@ -9283,7 +9171,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 87.251.64.141,intrusion,remote,VNC session established,[vnc|remote],2026-12-28,2026-12-28
 87.251.64.143,intrusion,ics,Modbus coil register polling (unauthorized ICS read),[fuzz|ics|modbus],2026-12-24,2026-12-24
 87.251.64.144,intrusion,remote,VNC session established,[vnc|remote],2026-12-28,2026-12-28
-88.147.30.59,intrusion,ssh,Interactive SSH session (5+ distinct commands),[worm|crypto|infected|backdoor|human|ssh],2026-03-28,2026-12-31
+88.147.30.59,intrusion,ssh,Interactive SSH session (5+ distinct commands),[worm|crypto|infected|backdoor|human|ssh],2026-03-28,2026-11-19
 88.205.172.170,intrusion,ssh,Interactive SSH session (5+ distinct commands),[worm|crypto|infected|backdoor|human|ssh],2026-05-13,2026-12-17
 88.214.23.100,intrusion,ssh,Interactive SSH session (5+ distinct commands),[worm|crypto|infected|backdoor|human|ssh],2026-11-23,2026-11-23
 89.19.215.95,intrusion,remote,VNC session established,[friendly-scanner|sip|sipvicious|voip|fuzz|ics|modbus|vnc|remote|masscan|scanner|nmap],2026-09-28,2026-09-28
@@ -9347,7 +9235,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 93.152.220.15,intrusion,connect,PPTP tunnel established,[pptp],2026-10-23,2026-12-30
 93.152.220.43,intrusion,connect,PPTP tunnel established,[pptp],2026-10-26,2026-12-26
 93.152.220.177,intrusion,connect,PPTP tunnel established,[pptp],2026-10-20,2026-12-28
-93.152.221.37,intrusion,remote,VNC session established,[abuse|proxy|ssh|ssh-tunnel|vnc|remote],2026-09-16,2026-11-13
+93.152.221.37,intrusion,remote,VNC session established,[abuse|proxy|ssh|ssh-tunnel|vnc|remote],2026-09-16,2026-11-18
 93.152.221.229,intrusion,remote,VNC session established,[busybox|vnc|remote],2026-11-25,2026-11-27
 94.20.62.78,intrusion,ssh,Interactive SSH session (5+ distinct commands),[human|ssh|worm|crypto|infected|backdoor],2026-12-01,2026-12-03
 94.26.105.16,intrusion,remote,VNC session established,[remote|vnc],2026-12-17,2027-01-01
@@ -9443,14 +9331,12 @@ ip,category,detail,note,tags,first_seen,last_seen
 103.78.166.108,intrusion,remote,VNC session established,[remote|vnc],2026-10-03,2026-11-23
 103.84.236.242,intrusion,ssh,Interactive SSH session (5+ distinct commands),[worm|crypto|infected|backdoor|human|ssh],2026-05-18,2026-12-16
 103.85.20.177,intrusion,remote,VNC session established,[remote|vnc],2026-11-04,2026-11-04
-103.88.76.27,intrusion,ssh,Interactive SSH session (5+ distinct commands),[worm|crypto|infected|backdoor|human|ssh],2026-03-12,2026-11-29
 103.94.131.131,intrusion,ssh,Interactive SSH session (5+ distinct commands),[human|ssh|worm|crypto|infected|backdoor],2026-12-03,2026-12-03
 103.106.191.53,intrusion,software,Docker daemon takeover,[container|docker|rce],2026-11-02,2026-11-02
 103.112.69.15,intrusion,remote,VNC session established,[vnc|remote],2026-11-04,2026-11-04
 103.123.53.42,intrusion,ssh,Interactive SSH session (5+ distinct commands),[worm|crypto|infected|backdoor|human|ssh],2026-11-25,2026-12-01
 103.141.137.177,intrusion,remote,VNC session established,[remote|vnc],2026-12-04,2026-12-06
 103.145.253.45,intrusion,remote,VNC session established,[remote|vnc],2026-12-07,2026-12-07
-103.146.159.173,intrusion,ssh,Interactive SSH session (5+ distinct commands),[worm|crypto|infected|backdoor|human|ssh],2026-04-25,2026-11-28
 103.149.12.123,intrusion,remote,VNC session established,[remote|vnc],2026-12-20,2026-12-21
 103.152.179.78,intrusion,ssh,Interactive SSH session (5+ distinct commands),[human|ssh|worm|crypto|infected|backdoor],2026-12-17,2026-12-17
 103.153.79.49,intrusion,remote,VNC session established,[vnc|remote],2026-10-20,2026-10-20
@@ -10292,7 +10178,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 169.150.211.149,intrusion,remote,VNC session established,[remote|vnc],2026-10-24,2026-10-24
 169.150.211.157,intrusion,remote,VNC session established,[remote|vnc],2026-12-17,2026-12-17
 169.150.227.230,intrusion,software,Docker daemon takeover,[container|docker|rce],2026-12-26,2026-12-26
-169.211.232.182,intrusion,remote,VNC session established,[abuse|pivot|proxy|ssh-tunnel|ssh|vnc|remote],2026-08-15,2026-11-23
+169.211.232.182,intrusion,remote,VNC session established,[abuse|pivot|proxy|ssh-tunnel|ssh|vnc|remote],2026-08-15,2026-12-24
 170.62.100.243,intrusion,remote,VNC session established,[remote|vnc],2026-11-18,2026-11-18
 170.106.52.211,intrusion,connect,PPTP tunnel established,[pptp],2026-12-14,2026-12-30
 170.106.116.238,intrusion,connect,PPTP tunnel established,[pptp],2026-12-13,2026-12-30
@@ -10437,6 +10323,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 184.51.33.19,intrusion,ssh,Interactive SSH session (5+ distinct commands),[human|ssh|worm|crypto|infected|backdoor],2026-12-16,2026-12-16
 184.67.58.230,intrusion,remote,VNC session established,[remote|vnc],2026-09-12,2026-12-26
 184.153.171.150,intrusion,router,MikroTik RouterOS hijack,[mikrotik|router|rce|human|ssh|ddns|persistence],2026-09-30,2026-09-30
+185.9.16.100,intrusion,remote,VNC session established,[abuse|proxy|ssh-tunnel|vnc|remote],2026-09-14,2026-10-02
 185.16.214.226,intrusion,ssh,Interactive SSH session (5+ distinct commands),[human|ssh|worm|crypto|infected|backdoor],2026-03-30,2026-12-01
 185.22.175.148,intrusion,remote,VNC session established,[vnc|remote],2026-05-06,2026-11-07
 185.28.61.19,intrusion,ssh,Interactive SSH session (5+ distinct commands),[worm|crypto|infected|backdoor|human|ssh],2026-10-26,2026-12-02
@@ -10582,6 +10469,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 191.180.161.164,intrusion,router,MikroTik RouterOS hijack,[mikrotik|router|rce|human|ssh|ddns|persistence],2026-11-13,2026-11-13
 191.217.210.48,intrusion,software,container filesystem credential extraction,[docker|image-enum|credential-harvest],2026-12-10,2026-12-12
 192.3.13.106,intrusion,remote,VNC session established,[remote|vnc],2026-12-18,2026-12-20
+192.42.116.12,intrusion,software,Docker daemon takeover,[container|docker|rce|infected|freepbx|http|pbx|voip|fuzz|ics|modbus|php|phpinfo],2026-06-16,2026-11-19
 192.42.116.19,intrusion,software,Docker daemon takeover,[docker|rce|credential-harvest|fuzz|ics|modbus],2026-06-17,2026-11-19
 192.42.116.47,intrusion,software,Docker daemon takeover,[container|docker|rce|vnc|remote],2026-06-14,2026-12-06
 192.42.116.92,intrusion,software,Docker daemon takeover,[container|docker|rce|ics|modbus|vnc|remote|freepbx|http|pbx|voip],2026-06-14,2026-11-06
@@ -10589,6 +10477,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 192.42.116.113,intrusion,software,Docker daemon takeover,[container|docker|rce|fuzz|ics|modbus],2026-06-14,2026-11-19
 192.42.116.115,intrusion,software,Docker daemon takeover,[container|docker|rce|credential-harvest|image-enum|vnc|remote|freepbx|http|pbx|voip],2026-06-18,2026-12-15
 192.42.116.118,intrusion,software,container filesystem credential extraction,[credential-harvest|docker],2026-06-24,2026-12-27
+192.76.153.253,intrusion,software,Docker daemon takeover,[container|docker|rce|infected|ics|modbus],2026-06-18,2026-10-06
 192.88.180.143,intrusion,software,Docker daemon takeover,[docker|rce|container],2026-11-12,2026-11-12
 192.99.145.154,intrusion,ssh,Interactive SSH session (5+ distinct commands),[worm|crypto|infected|backdoor|human|ssh],2026-04-21,2026-11-24
 192.169.233.115,intrusion,remote,,[vnc|remote|nmap|rdp|scanner|zgrab],2026-05-06,2026-12-04
@@ -10681,7 +10570,6 @@ ip,category,detail,note,tags,first_seen,last_seen
 200.138.46.223,intrusion,ics,Modbus coil write (confirmed ICS write),[ics|modbus|write],2026-12-20,2026-12-20
 200.138.46.230,intrusion,remote,VNC session established,[remote|vnc],2026-10-13,2026-10-13
 200.138.46.245,intrusion,ics,Modbus coil write (confirmed ICS write),[ics|modbus|write],2026-12-01,2026-12-01
-200.175.61.207,intrusion,ssh,Interactive SSH session (5+ distinct commands),[worm|crypto|infected|backdoor|human|ssh],2026-05-04,2026-11-29
 200.175.149.58,intrusion,ssh,Interactive SSH session (5+ distinct commands),[worm|crypto|infected|backdoor|human|ssh],2026-09-19,2026-12-18
 201.6.99.51,intrusion,ssh,Interactive SSH session (5+ distinct commands),[human|ssh|worm|crypto|infected|backdoor],2026-12-16,2026-12-16
 201.79.12.193,intrusion,remote,VNC session established,[remote|vnc],2026-12-07,2026-12-23
@@ -10786,7 +10674,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 218.234.70.243,intrusion,router,MikroTik RouterOS hijack,[ddns|mikrotik|persistence|router|rce|human|ssh],2026-12-14,2026-12-14
 219.95.215.132,intrusion,router,MikroTik RouterOS hijack,[mikrotik|router|rce|ddns|persistence],2026-10-06,2026-10-06
 220.76.68.23,intrusion,router,MikroTik RouterOS hijack,[mikrotik|router|rce|ddns|persistence|human|ssh],2026-07-20,2026-10-26
-220.80.223.144,intrusion,remote,VNC session established,[worm|crypto|infected|backdoor|vnc|remote|abuse|pivot|proxy|ssh|ssh-tunnel],2026-04-07,2026-11-23
+220.80.223.144,intrusion,remote,VNC session established,[worm|crypto|infected|backdoor|vnc|remote|abuse|pivot|proxy|ssh|ssh-tunnel],2026-04-07,2026-12-23
 220.85.210.200,intrusion,router,MikroTik RouterOS hijack,[mikrotik|router|rce|ddns|persistence|human|ssh],2026-08-22,2026-10-08
 220.90.220.204,intrusion,router,MikroTik RouterOS hijack,[mikrotik|router|rce|human|ssh|ddns|persistence],2026-09-08,2026-10-01
 220.100.225.85,intrusion,remote,VNC session established,[remote|vnc],2026-09-24,2026-09-24
@@ -12667,7 +12555,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 61.0.41.85,recon,rdp,RDP scanner tool fingerprint (nmap/zgrab/placeholder credential),[nmap|rdp|scanner|zgrab],2026-10-17,2026-10-17
 61.8.187.176,recon,docker,Docker image enumeration sweep,[docker|image-enum],2026-12-26,2026-12-26
 61.29.254.143,recon,software,Redis INFO probe,[info|redis],2026-11-07,2026-11-07
-62.3.58.235,recon,sip,SIP VoIP toll-fraud scanner,[friendly-scanner|sip|sipvicious|voip],2026-12-10,2026-12-25
+62.3.58.235,recon,sip,SIP VoIP toll-fraud scanner,[friendly-scanner|sip|sipvicious|voip],2026-12-10,2027-01-01
 62.7.103.123,recon,docker,Docker daemon recon sweep,[docker],2026-11-01,2026-11-01
 62.93.167.109,recon,docker,Docker daemon recon sweep,[docker],2026-12-15,2026-12-15
 62.93.178.103,recon,voip,"SIP-only, high connect volume",[sip|voip],2026-12-30,2026-12-30
@@ -19407,6 +19295,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 169.58.124.39,recon,rdp,RDP scanner tool fingerprint (nmap/zgrab/placeholder credential),[nmap|rdp|scanner|zgrab],2026-08-29,2026-10-05
 169.58.137.184,recon,docker,Docker daemon recon sweep,[docker],2026-10-22,2026-10-22
 169.58.157.110,recon,rdp,RDP scanner tool fingerprint (nmap/zgrab/placeholder credential),[nmap|rdp|scanner|zgrab],2026-10-05,2027-01-01
+169.58.199.186,recon,software,Redis INFO probe,[info|redis],2027-01-01,2027-01-01
 169.58.203.42,recon,docker,Docker daemon recon sweep,[docker|image-enum],2026-09-05,2026-10-17
 169.58.210.157,recon,rdp,RDP scanner tool fingerprint (nmap/zgrab/placeholder credential),[nmap|rdp|scanner|zgrab],2026-10-22,2026-10-26
 169.58.217.221,recon,software,Redis INFO probe,[info|redis],2026-12-30,2026-12-30
@@ -20410,7 +20299,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 185.230.251.33,recon,docker,Docker daemon recon sweep,[docker],2026-11-17,2026-11-17
 185.241.167.158,recon,docker,Docker daemon recon sweep,[docker],2026-11-01,2026-11-01
 185.242.246.115,recon,vpn,Fortinet SSL-VPN login page recon,[fortinet|vpn],2026-12-26,2026-12-26
-185.242.251.254,recon,docker,Docker daemon recon sweep,[docker],2027-01-01,2027-01-01
+185.242.251.254,recon,docker,Docker daemon recon sweep,[docker|image-enum|swarm],2027-01-01,2027-01-01
 185.243.5.46,recon,voip,"SIP-only, high connect volume",[sip|voip|tftp|friendly-scanner|sipvicious],2026-04-11,2026-09-23
 185.243.5.47,recon,voip,"SIP-only, high connect volume",[sip|voip],2026-07-27,2026-10-29
 185.243.5.92,recon,voip,"SIP-only, high connect volume",[sip|voip|friendly-scanner|recon|sipvicious],2026-08-31,2026-09-30
