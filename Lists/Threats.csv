@@ -804,7 +804,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 104.158.49.147,abuse,proxy-abuse,SSH port-forward abuse (HTTPS proxy tunnel to external host),[abuse|proxy|ssh|ssh-tunnel],2026-09-24,2026-09-24
 104.167.28.59,abuse,proxy-abuse,SSH port-forward abuse (HTTPS proxy tunnel to external host),[abuse|proxy|ssh|ssh-tunnel],2026-11-06,2026-11-06
 104.234.112.190,abuse,ddos-reflector,DNS amplification query (confirmed non-spoofed via prior fingerprint/query),[amplification|ddos|dns|reflector],2026-12-26,2026-12-29
-104.234.112.251,abuse,ddos-reflector,DNS amplification query (confirmed non-spoofed via prior fingerprint/query),[amplification|ddos|dns|reflector],2026-12-18,2026-12-31
+104.234.112.251,abuse,ddos-reflector,DNS amplification query (confirmed non-spoofed via prior fingerprint/query),[amplification|ddos|dns|reflector],2026-12-18,2027-01-02
 104.236.113.77,abuse,proxy-abuse,SSH port-forward abuse (relay pivot to external host),[abuse|pivot|proxy|ssh|ssh-tunnel],2026-11-23,2026-11-23
 104.251.122.87,abuse,proxy-abuse,SSH port-forward abuse (HTTPS proxy tunnel to external host),[abuse|proxy|ssh|ssh-tunnel],2026-10-12,2026-10-12
 105.154.107.72,abuse,proxy-abuse,SSH port-forward abuse (HTTPS proxy tunnel to external host),[abuse|proxy|ssh|ssh-tunnel],2026-09-24,2026-09-24
@@ -2055,6 +2055,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 4.221.186.70,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-07-08,2026-09-27
 4.224.59.75,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-07-05,2026-09-27
 4.230.10.211,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-08-28,2026-11-14
+4.239.240.98,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-06-23,2026-09-25
 4.240.82.91,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-04-07,2026-12-06
 4.240.96.30,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-05-16,2026-10-02
 4.240.100.218,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-25,2026-11-25
@@ -2173,6 +2174,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 14.103.18.123,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-16,2026-11-29
 14.103.25.86,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-05-13,2026-10-09
 14.103.29.165,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-15,2026-10-18
+14.103.48.24,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-06-17,2026-10-03
 14.103.50.32,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-04-13,2026-11-26
 14.103.71.220,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-14,2026-10-13
 14.103.83.66,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-16,2026-10-20
@@ -2196,9 +2198,11 @@ ip,category,detail,note,tags,first_seen,last_seen
 14.103.117.97,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-20,2026-11-29
 14.103.118.25,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-09-30,2026-09-30
 14.103.118.106,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-06,2026-11-30
+14.103.118.107,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-08,2026-09-26
 14.103.118.121,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-28,2026-11-03
 14.103.118.136,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-04-27,2026-11-25
 14.103.118.150,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-12,2026-11-29
+14.103.118.153,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-16,2026-10-03
 14.103.118.167,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-10,2026-11-01
 14.103.118.177,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-07,2026-11-01
 14.103.118.189,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-28,2026-11-05
@@ -2224,6 +2228,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 14.237.201.56,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-11-30,2026-11-30
 15.235.192.186,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-07-23,2026-10-16
 20.2.89.114,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-11-08,2026-11-30
+20.13.164.162,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-05-16,2026-10-08
 20.17.98.5,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-09-25,2026-09-25
 20.24.137.18,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-25,2026-11-04
 20.24.194.29,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-09-27,2026-10-25
@@ -2242,6 +2247,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 20.198.84.171,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-05-13,2026-11-30
 20.207.123.15,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-01,2026-10-05
 20.217.80.108,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-09-24,2026-10-14
+20.219.91.90,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-06-08,2026-10-10
 20.223.99.221,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-09-22,2026-09-26
 20.235.128.111,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-09-30,2026-10-05
 20.240.217.248,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-11-01,2026-11-01
@@ -2460,6 +2466,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 38.178.236.134,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-10-30,2026-10-30
 38.224.37.36,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-11-05,2026-11-05
 38.224.39.195,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-12-04,2026-12-04
+38.224.49.7,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-06-30,2026-09-24
 38.252.64.153,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-10-25,2026-10-25
 38.252.64.183,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-10-21,2026-10-21
 39.44.103.236,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-10-27,2026-10-27
@@ -2479,6 +2486,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 39.174.42.18,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-29,2026-12-11
 39.191.29.31,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-12,2026-10-13
 40.74.68.248,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-28,2026-10-28
+40.82.214.8,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-22,2026-09-24
 41.38.1.131,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2027-01-01,2027-01-01
 41.38.91.188,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-04-06,2026-11-30
 41.59.82.183,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-11-08,2026-11-08
@@ -2488,6 +2496,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 41.83.208.130,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-12-23,2026-12-23
 41.84.196.10,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-11-07,2026-11-07
 41.90.100.147,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-04-07,2026-10-13
+41.93.28.9,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-04-13,2026-10-03
 41.93.28.12,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-05-24,2026-11-12
 41.93.32.116,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-25,2026-10-25
 41.93.82.201,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-07-11,2026-10-27
@@ -2518,6 +2527,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 42.2.27.151,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-10-30,2026-10-30
 42.2.72.218,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-09-27,2026-09-27
 42.4.249.229,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-11-24,2026-11-24
+42.51.33.162,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-04-22,2026-10-02
 42.51.37.22,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-07-20,2026-11-12
 42.51.40.51,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-07,2026-10-17
 42.51.41.137,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-29,2026-10-26
@@ -2536,6 +2546,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 42.193.49.155,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-11-05,2026-11-05
 42.194.137.127,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-05-22,2026-11-29
 42.194.237.235,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-25,2026-10-25
+42.200.66.164,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-04-04,2026-10-09
 42.240.164.208,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-07-03,2026-10-09
 42.248.187.169,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-10-26,2026-10-26
 43.98.162.26,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-27,2026-10-28
@@ -3000,6 +3011,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 52.142.222.187,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-22,2026-11-25
 52.168.141.47,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-05-13,2026-11-16
 52.172.177.191,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-15,2026-11-29
+54.36.99.29,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-13,2026-10-10
 57.128.214.238,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-28,2026-11-06
 57.128.239.181,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-08-07,2026-11-20
 57.129.120.143,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-09-21,2026-10-16
@@ -3085,6 +3097,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 59.103.104.152,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-10-30,2026-10-30
 59.103.119.87,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-09-30,2026-09-30
 59.103.237.123,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-11-02,2026-11-25
+59.126.224.134,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-12,2026-10-03
 59.127.140.237,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-10-25,2026-10-25
 59.144.92.154,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-08-30,2026-11-25
 59.151.192.44,botnet node,gafgyt,Gafgyt/BASHLITE bot identification marker (GAYFGT hex echo),[bashlite|fingerprint|gafgyt|telnet|worm],2026-10-25,2026-10-25
@@ -3129,6 +3142,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 61.29.254.109,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-05,2026-10-05
 61.42.10.77,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-11-24,2026-11-24
 61.42.11.140,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-11-26,2026-11-26
+61.43.121.132,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-06-23,2026-09-26
 61.72.55.130,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-15,2026-10-15
 61.72.67.87,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-09-30,2026-09-30
 61.73.49.174,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-09-26,2026-09-26
@@ -3141,6 +3155,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 61.85.22.19,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-11-24,2026-11-24
 61.106.81.10,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-11-04,2026-11-04
 61.129.41.146,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-15,2026-10-26
+61.151.249.194,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-30,2026-10-05
 61.171.36.43,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-11-24,2026-11-24
 61.171.65.219,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-09-29,2026-11-21
 61.171.100.124,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-08-27,2026-11-26
@@ -3290,6 +3305,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 76.38.16.128,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-12-04,2026-12-04
 76.38.71.53,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-12-03,2026-12-03
 76.79.213.69,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-07,2026-10-12
+76.79.213.70,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-04-02,2026-10-10
 76.81.71.226,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-05-22,2026-10-19
 76.81.88.107,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-12-06,2026-12-06
 76.86.66.188,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-12-28,2026-12-28
@@ -3328,6 +3344,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 78.142.230.31,botnet node,,,[infected],2026-10-22,2026-10-23
 78.142.230.207,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-05-20,2026-11-29
 78.142.231.126,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-12-06,2026-12-12
+78.148.227.47,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2027-01-02,2027-01-02
 78.155.152.231,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-27,2026-10-28
 79.0.5.138,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-10-20,2026-10-20
 79.23.104.252,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-11-29,2026-11-29
@@ -3359,6 +3376,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 80.91.223.114,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-08-12,2026-10-12
 80.94.92.69,botnet node,mirai,Mirai-family shell-verification (SHELL_TEST + busybox),[busybox|handshake|mirai|telnet|worm],2026-12-07,2026-12-07
 80.99.216.230,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-09-28,2026-10-09
+80.102.218.187,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-29,2026-09-28
 80.209.140.96,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-12-08,2026-12-08
 80.241.212.197,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-27,2026-10-27
 80.245.141.40,botnet node,,,[infected],2026-09-13,2026-09-25
@@ -3478,6 +3496,8 @@ ip,category,detail,note,tags,first_seen,last_seen
 87.31.118.107,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-09-24,2026-09-24
 87.100.224.54,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-11-21,2026-11-21
 87.106.25.4,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-27,2026-10-27
+87.106.29.151,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-04-19,2026-10-08
+87.106.47.28,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-06-20,2026-10-08
 87.106.63.76,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-09-10,2026-10-31
 87.106.87.87,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-09-18,2026-11-24
 87.107.129.28,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-12,2026-10-12
@@ -3658,6 +3678,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 96.78.177.249,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-09-21,2026-10-04
 97.74.87.152,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-06-28,2026-11-29
 97.74.236.4,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-07-12,2026-10-26
+97.93.43.157,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-05-05,2026-10-06
 98.33.152.161,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-23,2026-10-29
 98.71.8.129,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-08,2026-11-27
 98.97.21.71,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-11-03,2026-11-03
@@ -3690,6 +3711,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 101.47.14.46,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-07-06,2026-10-01
 101.47.15.26,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-08-25,2026-10-14
 101.47.20.56,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-20,2026-10-27
+101.47.155.9,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-06-14,2026-10-07
 101.47.156.21,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-04-04,2026-10-15
 101.47.158.56,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-04-11,2026-10-26
 101.47.159.50,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-04-05,2026-10-15
@@ -3793,6 +3815,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 103.76.120.114,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-01,2026-10-01
 103.77.210.65,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-11-24,2026-11-29
 103.77.240.239,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-27,2026-11-07
+103.78.0.229,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-05-27,2026-09-30
 103.78.1.160,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-13,2026-10-19
 103.78.167.94,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-10-07,2026-10-07
 103.80.161.187,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-10-24,2026-10-24
@@ -3849,8 +3872,10 @@ ip,category,detail,note,tags,first_seen,last_seen
 103.138.40.42,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-11-26,2026-11-26
 103.142.26.97,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-09-25,2026-10-25
 103.143.10.140,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-06-11,2026-12-01
+103.143.11.150,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-04-02,2026-10-11
 103.143.72.165,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-06,2026-10-05
 103.143.197.58,botnet node,,,[infected],2026-10-01,2026-10-01
+103.143.238.100,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-04-04,2026-09-27
 103.143.239.201,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-09-21,2026-10-13
 103.143.239.254,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-12-01,2026-12-01
 103.144.3.181,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-06,2026-10-26
@@ -3908,6 +3933,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 103.189.89.196,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-09-19,2026-10-26
 103.189.234.27,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-30,2026-12-09
 103.189.234.134,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-22,2026-10-22
+103.191.14.210,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-14,2026-10-09
 103.191.92.206,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-20,2026-10-20
 103.191.118.187,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-11-21,2026-11-21
 103.192.204.30,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-10-31,2026-10-31
@@ -3926,6 +3952,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 103.203.172.81,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-11-12,2026-11-12
 103.208.181.162,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-11-20,2026-11-20
 103.208.219.38,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-06-11,2026-10-11
+103.210.21.178,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-20,2026-10-09
 103.210.239.133,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-21,2026-10-21
 103.211.219.58,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-10,2026-10-28
 103.213.238.91,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-09,2026-10-16
@@ -3952,6 +3979,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 103.218.242.13,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-11-05,2026-11-11
 103.224.85.70,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-06,2026-10-06
 103.226.139.24,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-05-21,2026-09-26
+103.229.125.106,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-04-01,2026-10-10
 103.233.66.145,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-11-01,2026-11-01
 103.237.144.204,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-09,2026-11-01
 103.243.27.155,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-09-27,2026-11-30
@@ -3997,6 +4025,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 106.12.32.235,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-02,2026-10-16
 106.12.38.76,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-11-20,2026-11-20
 106.12.51.76,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-09-24,2026-12-06
+106.12.74.119,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-29,2026-09-25
 106.12.84.220,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-09-27,2026-10-14
 106.12.86.201,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-07-18,2026-10-17
 106.12.106.232,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-02,2026-10-02
@@ -4012,6 +4041,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 106.12.182.44,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-08-01,2026-09-25
 106.12.185.146,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-09-23,2026-10-19
 106.12.220.4,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-08-19,2026-11-24
+106.12.240.38,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-29,2026-10-08
 106.12.241.195,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-16,2026-10-12
 106.13.1.7,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-08,2026-10-24
 106.13.46.38,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-05-22,2026-09-27
@@ -4259,6 +4289,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 112.252.188.158,botnet node,gafgyt,Gafgyt/BASHLITE bot identification marker (GAYFGT hex echo),[bashlite|fingerprint|gafgyt|telnet|worm],2026-10-07,2026-10-07
 112.252.251.186,botnet node,gafgyt,Gafgyt/BASHLITE bot identification marker (GAYFGT hex echo),[bashlite|fingerprint|gafgyt|telnet|worm],2026-11-16,2026-11-16
 113.20.1.201,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-09-28,2026-09-28
+113.44.77.37,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-05-07,2026-10-04
 113.53.211.49,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-10-27,2026-10-27
 113.75.25.30,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-10-19,2026-10-19
 113.88.77.4,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-09-25,2026-09-27
@@ -4354,6 +4385,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 115.190.149.134,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-06-20,2026-11-01
 115.190.156.16,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-31,2026-11-27
 115.190.165.93,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-07-26,2026-10-14
+115.190.172.63,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-17,2026-09-24
 115.190.184.184,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-06,2026-11-20
 115.190.185.243,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-09-30,2026-10-30
 115.190.188.201,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-23,2026-11-28
@@ -4370,6 +4402,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 115.190.243.99,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-05-30,2026-09-28
 115.190.253.92,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-05-31,2026-11-20
 115.191.3.249,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-09-13,2026-10-28
+115.191.23.138,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-05-23,2026-10-06
 115.191.27.139,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-04-19,2026-12-09
 115.191.27.238,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-07-05,2026-10-24
 115.191.30.208,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-09-21,2026-10-27
@@ -4409,6 +4442,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 116.228.141.62,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-09-27,2026-09-27
 116.228.233.93,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-05-31,2026-12-27
 116.254.97.203,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-11-07,2026-11-07
+116.255.159.152,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-04-02,2026-09-26
 116.255.227.108,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-09-26,2026-11-08
 117.2.49.125,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-21,2026-10-26
 117.2.107.64,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-11-07,2026-11-07
@@ -4419,6 +4453,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 117.26.125.218,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-11-02,2026-11-02
 117.33.158.126,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-11-02,2026-11-09
 117.33.238.13,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-09-14,2026-10-31
+117.34.85.168,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-05-25,2026-09-25
 117.39.46.158,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-03,2026-10-03
 117.48.147.99,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-07-11,2026-09-29
 117.48.216.168,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-11-25,2026-11-25
@@ -4427,6 +4462,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 117.50.137.84,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-17,2026-10-25
 117.50.178.180,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-08-13,2026-10-23
 117.50.208.11,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-06-09,2026-12-10
+117.62.203.160,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-22,2026-10-05
 117.63.84.248,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-10-27,2026-10-27
 117.63.141.47,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-10-28,2026-10-28
 117.63.242.223,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-10-29,2026-10-29
@@ -4596,6 +4632,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 120.46.24.167,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-25,2026-10-25
 120.48.6.172,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-09-29,2026-10-01
 120.48.8.170,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-01,2026-11-17
+120.48.15.138,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-08,2026-10-09
 120.48.17.39,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-09-19,2026-10-13
 120.48.28.60,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-09,2026-10-12
 120.48.33.69,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-08-14,2026-11-26
@@ -4621,6 +4658,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 120.48.111.71,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-04-28,2026-12-29
 120.48.112.221,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-07-11,2026-11-27
 120.48.118.142,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-07-28,2026-10-21
+120.48.122.158,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-21,2026-10-06
 120.48.127.169,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-23,2026-10-25
 120.48.132.64,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-12-18,2026-12-18
 120.48.132.230,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-24,2026-10-26
@@ -4798,7 +4836,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 123.122.37.180,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-24,2026-10-24
 123.122.46.140,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-09-04,2026-09-28
 123.128.124.137,botnet node,gafgyt,Gafgyt/BASHLITE bot identification marker (GAYFGT hex echo),[bashlite|fingerprint|gafgyt|telnet|worm],2026-11-25,2026-11-25
-123.129.219.195,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-02,2027-01-01
+123.129.219.195,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-02,2026-10-08
 123.131.116.122,botnet node,gafgyt,Gafgyt/BASHLITE bot identification marker (GAYFGT hex echo),[bashlite|fingerprint|gafgyt|telnet|worm],2026-11-01,2026-11-01
 123.139.198.3,botnet node,mirai,Mirai-family telnet fingerprint + anti-forensic dir wipe,[busybox|fingerprint|mirai|telnet|worm],2026-10-27,2026-10-27
 123.139.198.10,botnet node,mirai,Mirai-family telnet fingerprint + anti-forensic dir wipe,[busybox|fingerprint|mirai|telnet|worm],2026-10-01,2026-10-01
@@ -4876,6 +4914,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 125.122.39.118,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-08-25,2026-10-05
 125.122.102.148,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-08-03,2026-11-06
 125.124.42.183,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-09,2026-09-30
+125.124.149.14,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-09,2026-09-29
 125.129.1.253,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-09-26,2026-09-26
 125.132.27.224,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-12-02,2026-12-02
 125.133.160.10,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-12-02,2026-12-02
@@ -4883,6 +4922,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 125.138.203.136,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-10-28,2026-10-28
 125.140.60.32,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-10-12,2026-10-12
 125.141.68.76,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-09-27,2026-09-27
+125.142.37.91,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-29,2026-10-03
 125.142.253.123,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-10-07,2026-10-07
 125.143.112.166,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-10-20,2026-10-20
 125.160.143.28,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-10-26,2026-10-26
@@ -5337,6 +5377,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 157.18.151.204,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2027-01-01,2027-01-01
 157.18.167.1,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-10-29,2026-10-29
 157.18.211.7,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-10-19,2026-10-19
+157.66.26.151,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-16,2026-09-25
 157.66.81.100,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-27,2026-10-27
 157.107.216.248,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-10-27,2026-10-27
 157.107.221.140,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-10-27,2026-10-27
@@ -5374,8 +5415,11 @@ ip,category,detail,note,tags,first_seen,last_seen
 160.30.113.59,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-05-25,2026-09-30
 160.119.250.55,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-09-26,2026-09-26
 160.187.23.222,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-11-26,2026-11-26
+160.187.174.22,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-06-18,2026-10-08
 160.187.247.119,botnet node,,,[docker|infected],2026-08-25,2026-10-02
 160.191.244.41,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-11-16,2026-11-16
+160.251.101.169,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-14,2026-09-27
+160.251.182.78,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-04-15,2026-10-02
 160.251.202.248,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-07-30,2026-11-12
 160.251.215.51,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-08-15,2026-10-24
 161.18.77.49,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-26,2026-10-27
@@ -5421,6 +5465,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 163.0.53.180,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-12-02,2026-12-02
 163.0.73.73,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-11-15,2026-11-15
 163.5.79.52,botnet node,,,[infected],2026-09-28,2026-09-28
+163.7.3.26,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-12,2026-09-29
 163.7.3.154,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-07-01,2026-10-13
 163.7.3.241,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-08-14,2026-09-26
 163.7.4.109,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-09-23,2026-11-28
@@ -5570,6 +5615,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 170.233.230.23,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-11-10,2026-11-10
 170.238.140.132,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-11-08,2026-11-08
 170.238.140.139,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-10-19,2026-10-19
+170.238.160.191,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-30,2026-09-29
 170.239.72.47,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-10-25,2026-10-25
 170.244.232.102,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-10-27,2026-10-27
 170.245.120.109,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-06-11,2026-11-28
@@ -5580,6 +5626,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 171.5.213.251,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-28,2026-10-28
 171.6.121.65,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-11-05,2026-11-05
 171.25.158.42,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-14,2026-10-23
+171.25.158.47,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-09,2026-10-06
 171.25.158.74,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-08,2026-09-25
 171.25.158.87,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-07-25,2026-12-29
 171.25.158.157,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-14,2026-10-14
@@ -5639,6 +5686,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 172.190.13.234,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-30,2026-10-25
 172.190.24.225,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-06-11,2026-10-31
 172.190.51.254,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-29,2026-10-27
+172.190.89.127,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-29,2026-10-11
 172.190.220.228,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-04-16,2026-11-17
 172.191.132.202,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-31,2026-12-01
 172.191.178.196,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-13,2026-11-01
@@ -5647,6 +5695,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 172.203.149.63,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-30,2026-12-04
 172.213.8.197,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-16,2026-10-16
 172.213.17.173,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-03,2026-10-03
+172.214.209.153,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-07,2026-10-11
 172.218.26.215,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-10-18,2026-10-18
 172.218.162.66,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-12-13,2026-12-13
 172.233.52.35,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-23,2026-10-23
@@ -5995,6 +6044,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 182.69.178.0,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-07,2026-10-07
 182.69.179.41,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-25,2026-10-25
 182.70.254.196,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-26,2026-11-01
+182.70.255.242,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-06-24,2026-10-01
 182.72.224.222,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-12-31,2026-12-31
 182.73.176.186,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-09-04,2026-10-21
 182.76.115.214,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-09-03,2026-10-15
@@ -6283,6 +6333,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 190.1.59.148,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-11-26,2026-11-26
 190.5.200.98,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-05-24,2026-10-26
 190.6.18.67,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-11-29,2026-11-29
+190.6.32.107,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-05-22,2026-09-27
 190.14.152.20,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-11-29,2026-11-29
 190.21.223.106,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-11-01,2026-11-01
 190.55.125.6,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-11-27,2026-11-27
@@ -6460,6 +6511,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 198.44.87.36,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-08,2026-10-08
 198.52.141.10,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-11-25,2026-11-25
 198.52.141.27,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-12-08,2026-12-08
+198.98.62.211,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-29,2026-10-10
 198.105.126.231,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-25,2026-10-26
 198.200.68.131,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-12-04,2026-12-04
 198.251.75.18,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-03,2026-10-03
@@ -6787,6 +6839,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 217.165.62.133,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-11-13,2026-11-13
 217.165.62.169,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-09,2026-10-10
 217.197.97.207,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-09-24,2026-09-24
+218.0.56.78,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-22,2026-10-07
 218.0.63.25,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-06,2026-10-17
 218.23.192.91,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-07-11,2026-11-16
 218.34.191.147,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-12-08,2026-12-08
@@ -6853,12 +6906,13 @@ ip,category,detail,note,tags,first_seen,last_seen
 220.125.218.30,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-09-24,2026-09-24
 220.133.221.179,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-10-31,2026-10-31
 220.154.3.142,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-09-18,2026-12-30
+220.154.131.111,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-04-29,2026-10-11
 220.154.131.135,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-07-23,2026-10-30
 220.177.11.227,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-12-14,2026-12-14
 220.180.119.22,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-09-16,2026-10-18
 220.190.96.11,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-11-17,2026-11-17
 220.243.133.81,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-05-30,2026-12-30
-220.250.52.94,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-05-24,2026-11-30
+220.250.52.94,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-05-24,2027-01-02
 220.250.52.111,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-05-25,2026-10-23
 221.105.255.82,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-11-23,2026-11-23
 221.120.5.198,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-10-27,2026-10-27
@@ -6888,6 +6942,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 221.160.64.182,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-12-07,2026-12-07
 221.162.3.134,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-22,2026-11-26
 221.162.135.179,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-09-26,2026-09-26
+221.163.5.228,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-28,2026-10-08
 221.163.45.10,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-12-18,2026-12-18
 221.164.139.198,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-12-10,2026-12-10
 221.166.164.167,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-09-26,2026-09-26
@@ -6927,6 +6982,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 222.127.170.84,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-10-31,2026-10-31
 222.128.171.66,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-10-24,2026-11-07
 222.142.245.234,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-12-17,2026-12-17
+222.187.100.82,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-04-09,2026-09-28
 222.208.64.40,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-03-14,2026-12-03
 222.220.102.32,botnet node,cryptominer,outlaw/mdrfckr,[worm|crypto|infected|backdoor],2026-08-04,2026-12-13
 222.246.40.42,botnet node,mirai,Mirai-family shell-verification handshake,[handshake|mirai|worm],2026-10-26,2026-10-26
@@ -9008,7 +9064,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 104.251.181.51,intrusion,connect,PPTP tunnel established,[pptp],2026-05-28,2026-09-28
 104.251.181.63,intrusion,connect,PPTP tunnel established,[pptp],2026-05-20,2026-10-19
 106.6.79.192,intrusion,software,Docker daemon takeover,[container|docker|rce|image-enum],2026-10-20,2026-10-20
-106.12.127.112,intrusion,remote,VNC session established,[remote|vnc|worm|crypto|infected|backdoor],2026-06-04,2026-10-12
+106.12.127.112,intrusion,remote,VNC session established,[remote|vnc|worm|crypto|infected|backdoor],2026-06-04,2026-10-08
 106.13.187.115,intrusion,ssh,Interactive SSH session (5+ distinct commands),[worm|crypto|infected|backdoor|human|ssh],2026-12-18,2027-01-01
 106.14.14.65,intrusion,remote,VNC session established,[vnc|remote],2026-05-06,2026-10-21
 106.14.78.228,intrusion,remote,VNC session established,[remote|vnc],2026-11-28,2026-11-28
@@ -9968,7 +10024,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 185.231.33.38,intrusion,ics,Modbus coil write (confirmed ICS write),[ics|modbus|write|fuzz|vnc|remote],2026-11-19,2026-11-19
 185.231.102.30,intrusion,software,container filesystem credential extraction,[docker|credential-harvest|container|rce|image-enum|fortinet|vpn|globalprotect|paloalto|f5|http|cisco],2026-10-12,2026-11-05
 185.242.3.82,intrusion,remote,VNC session established,[vnc|remote],2026-10-17,2026-10-17
-185.242.251.254,intrusion,software,Docker daemon takeover,[docker|image-enum|swarm|container|rce],2027-01-01,2027-01-01
+185.242.251.254,intrusion,software,Docker daemon takeover,[docker|image-enum|swarm|container|rce],2027-01-01,2027-01-02
 185.244.213.44,intrusion,remote,VNC session established,[remote|vnc],2026-12-26,2026-12-26
 185.244.213.68,intrusion,remote,VNC session established,[remote|vnc],2026-12-26,2026-12-26
 185.246.222.172,intrusion,remote,VNC session established,[remote|vnc],2026-12-07,2026-12-07
@@ -10603,6 +10659,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 23.16.19.150,recon,docker,Docker daemon recon sweep,[docker],2026-12-25,2026-12-25
 23.16.142.197,recon,docker,Docker daemon recon sweep,[docker],2026-12-25,2026-12-25
 23.16.196.109,recon,docker,Docker daemon recon sweep,[docker],2026-12-21,2026-12-21
+23.17.197.17,recon,docker,Docker daemon recon sweep,[docker],2027-01-02,2027-01-02
 23.17.200.89,recon,docker,Docker daemon recon sweep,[docker],2026-12-23,2026-12-23
 23.17.236.158,recon,docker,Docker daemon recon sweep,[docker],2026-12-15,2026-12-15
 23.26.230.241,recon,docker,Docker Swarm info probe,[docker|swarm],2026-09-27,2026-09-27
@@ -10610,6 +10667,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 23.29.194.189,recon,docker,Docker daemon recon sweep,[docker],2026-11-27,2026-12-15
 23.29.203.2,recon,docker,Docker daemon recon sweep,[docker],2026-11-25,2026-11-25
 23.91.236.87,recon,docker,Docker Swarm secrets enumeration,[credential-harvest|docker],2026-12-31,2026-12-31
+23.91.255.82,recon,docker,Docker daemon recon sweep,[docker],2027-01-02,2027-01-02
 23.94.27.92,recon,rdp,RDP scanner tool fingerprint (nmap/zgrab/placeholder credential),[nmap|rdp|scanner|zgrab],2026-07-17,2026-11-01
 23.94.174.242,recon,voip,"SIP-only, high connect volume",[sip|voip],2026-11-03,2026-11-03
 23.95.76.20,recon,rdp,RDP scanner tool fingerprint (nmap/zgrab/placeholder credential),[nmap|rdp|scanner|zgrab],2026-10-11,2026-10-28
@@ -10734,6 +10792,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 24.77.105.42,recon,docker,Docker daemon recon sweep,[docker],2027-01-01,2027-01-01
 24.77.121.219,recon,docker,Docker daemon recon sweep,[docker],2026-12-27,2026-12-27
 24.77.123.131,recon,docker,Docker daemon recon sweep,[docker],2026-11-26,2026-11-26
+24.78.28.152,recon,docker,Docker Swarm secrets enumeration,[credential-harvest|docker],2027-01-02,2027-01-02
 24.78.60.217,recon,docker,Docker daemon recon sweep,[docker],2026-12-23,2026-12-23
 24.78.88.12,recon,docker,Docker daemon recon sweep,[docker],2026-12-23,2026-12-23
 24.78.122.106,recon,docker,Docker daemon recon sweep,[docker],2026-11-26,2026-11-26
@@ -10757,7 +10816,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 24.79.173.9,recon,docker,Docker daemon recon sweep,[docker],2026-12-16,2026-12-16
 24.79.175.57,recon,docker,Docker daemon recon sweep,[docker],2026-12-26,2026-12-26
 24.79.218.34,recon,docker,Docker daemon recon sweep,[docker],2026-11-22,2026-11-22
-24.79.218.218,recon,docker,Docker daemon recon sweep,[docker],2026-12-31,2026-12-31
+24.79.218.218,recon,docker,Docker daemon recon sweep,[docker],2026-12-31,2027-01-02
 24.79.232.176,recon,docker,Docker daemon recon sweep,[docker],2026-12-25,2026-12-25
 24.79.248.104,recon,docker,Docker Swarm secrets enumeration,[credential-harvest|docker],2026-11-26,2026-11-26
 24.80.103.239,recon,docker,Docker daemon recon sweep,[docker],2026-12-17,2026-12-17
@@ -10770,6 +10829,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 24.85.21.76,recon,docker,Docker daemon recon sweep,[docker],2026-11-24,2026-11-24
 24.85.46.42,recon,docker,Docker daemon recon sweep,[docker],2026-12-23,2026-12-23
 24.86.154.59,recon,docker,Docker daemon recon sweep,[docker],2026-11-26,2026-11-26
+24.87.17.72,recon,docker,Docker daemon recon sweep,[docker],2027-01-02,2027-01-02
 24.87.49.240,recon,docker,Docker daemon recon sweep,[docker],2026-12-26,2026-12-26
 24.87.114.220,recon,docker,Docker daemon recon sweep,[docker],2026-12-23,2026-12-23
 24.87.153.72,recon,docker,Docker Swarm secrets enumeration,[credential-harvest|docker],2026-12-20,2026-12-20
@@ -10785,7 +10845,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 24.114.61.228,recon,docker,Docker daemon recon sweep,[docker],2026-12-31,2026-12-31
 24.114.63.35,recon,docker,Docker daemon recon sweep,[docker],2026-12-31,2026-12-31
 24.114.63.173,recon,docker,Docker daemon recon sweep,[docker],2026-12-20,2026-12-20
-24.114.64.150,recon,docker,Docker daemon recon sweep,[docker],2027-01-01,2027-01-01
+24.114.64.150,recon,docker,Docker daemon recon sweep,[docker],2027-01-01,2027-01-02
 24.114.84.130,recon,docker,Docker daemon recon sweep,[docker],2026-12-01,2026-12-01
 24.115.29.206,recon,rdp,RDP scanner tool fingerprint (nmap/zgrab/placeholder credential),[nmap|rdp|scanner|zgrab],2026-11-25,2026-11-25
 24.122.40.62,recon,docker,Docker daemon recon sweep,[docker],2026-11-27,2026-11-27
@@ -10808,7 +10868,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 24.141.86.211,recon,docker,Docker daemon recon sweep,[docker],2026-12-26,2026-12-26
 24.141.108.159,recon,docker,Docker Swarm secrets enumeration,[credential-harvest|docker],2026-11-29,2026-11-29
 24.141.111.208,recon,docker,Docker daemon recon sweep,[docker],2027-01-01,2027-01-01
-24.141.142.36,recon,docker,Docker Swarm info probe,[docker|swarm],2026-12-31,2026-12-31
+24.141.142.36,recon,docker,Docker Swarm info probe,[docker|swarm],2026-12-31,2027-01-02
 24.141.187.34,recon,docker,Docker daemon recon sweep,[docker],2026-11-27,2026-11-27
 24.142.41.32,recon,docker,Docker daemon recon sweep,[docker],2026-12-25,2026-12-25
 24.144.94.179,recon,ics,Modbus device identification,[ics|modbus|dnp3|masscan|scanner],2026-12-10,2026-12-10
@@ -11203,6 +11263,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 38.15.91.45,recon,docker,Docker daemon recon sweep,[docker],2026-12-20,2026-12-20
 38.15.96.81,recon,docker,Docker daemon recon sweep,[docker],2026-12-31,2026-12-31
 38.15.102.169,recon,docker,Docker daemon recon sweep,[docker],2026-12-20,2026-12-20
+38.15.103.28,recon,docker,Docker daemon recon sweep,[docker],2027-01-02,2027-01-02
 38.18.117.183,recon,docker,Docker daemon recon sweep,[docker],2026-11-26,2026-11-26
 38.18.121.70,recon,docker,Docker daemon recon sweep,[docker],2026-11-22,2026-11-22
 38.18.122.113,recon,docker,Docker daemon recon sweep,[docker],2026-11-26,2026-11-26
@@ -11221,6 +11282,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 38.44.105.121,recon,docker,Docker daemon recon sweep,[docker],2026-11-16,2026-11-16
 38.45.132.225,recon,docker,Docker daemon recon sweep,[docker],2026-12-12,2026-12-12
 38.51.35.70,recon,docker,Docker daemon recon sweep,[docker],2026-12-25,2026-12-25
+38.52.184.132,recon,docker,Docker daemon recon sweep,[docker],2027-01-02,2027-01-02
 38.54.45.171,recon,rdp,RDP scanner tool fingerprint (nmap/zgrab/placeholder credential),[nmap|rdp|scanner|zgrab],2026-09-24,2026-11-01
 38.55.146.176,recon,software,Redis INFO probe,[info|redis],2026-11-29,2026-11-29
 38.59.180.85,recon,docker,Docker daemon recon sweep,[docker],2026-12-15,2026-12-15
@@ -11414,6 +11476,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 45.44.235.69,recon,docker,Docker daemon recon sweep,[docker],2026-12-22,2026-12-22
 45.44.251.137,recon,docker,Docker daemon recon sweep,[docker],2027-01-01,2027-01-01
 45.45.6.195,recon,docker,Docker daemon recon sweep,[docker],2026-12-14,2026-12-14
+45.45.21.78,recon,docker,Docker daemon recon sweep,[docker],2027-01-02,2027-01-02
 45.45.70.130,recon,docker,Docker daemon recon sweep,[docker],2026-12-26,2026-12-26
 45.45.84.176,recon,docker,Docker daemon recon sweep,[docker],2026-11-24,2026-11-24
 45.45.88.13,recon,docker,Docker daemon recon sweep,[docker],2026-11-22,2026-11-22
@@ -11451,12 +11514,14 @@ ip,category,detail,note,tags,first_seen,last_seen
 45.61.188.90,recon,voip,pplsip SIP bruteforce tool,[bruteforce|pplsip|sip|voip],2026-11-01,2026-12-22
 45.61.188.129,recon,voip,pplsip SIP bruteforce tool,[bruteforce|pplsip|sip|voip],2026-10-23,2026-12-02
 45.61.188.148,recon,voip,"SIP-only, high connect volume",[sip|voip|bruteforce|pplsip],2026-05-26,2026-11-11
-45.62.79.72,recon,docker,Docker daemon recon sweep,[docker],2026-12-20,2026-12-20
+45.62.73.154,recon,docker,Docker daemon recon sweep,[docker],2027-01-02,2027-01-02
+45.62.79.72,recon,docker,Docker daemon recon sweep,[docker],2026-12-20,2027-01-02
 45.62.170.21,recon,rdp,RDP scanner tool fingerprint (nmap/zgrab/placeholder credential),[nmap|rdp|scanner|zgrab],2026-09-25,2026-10-05
 45.63.66.161,recon,sip,SIP VoIP toll-fraud scanner,[friendly-scanner|sip|sipvicious|voip],2026-11-11,2026-11-11
 45.65.8.134,recon,voip,"SIP-only, high connect volume",[sip|voip],2026-12-12,2026-12-12
 45.65.8.176,recon,voip,"SIP-only, high connect volume",[sip|voip],2026-12-30,2026-12-30
 45.65.8.208,recon,voip,"SIP-only, high connect volume",[sip|voip],2026-12-19,2026-12-19
+45.65.8.222,recon,voip,"SIP-only, high connect volume",[sip|voip],2027-01-02,2027-01-02
 45.65.180.246,recon,rdp,RDP scanner tool fingerprint (nmap/zgrab/placeholder credential),[nmap|rdp|scanner|zgrab],2026-12-05,2026-12-20
 45.66.219.73,recon,voip,"SIP-only, high connect volume",[sip|voip],2026-12-31,2026-12-31
 45.66.219.153,recon,voip,"SIP-only, high connect volume",[sip|voip],2026-12-23,2027-01-01
@@ -11467,6 +11532,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 45.70.189.190,recon,docker,Docker daemon recon sweep,[docker],2026-12-25,2026-12-25
 45.71.62.34,recon,docker,Docker daemon recon sweep,[docker],2026-12-25,2026-12-25
 45.73.75.155,recon,docker,Docker daemon recon sweep,[docker],2027-01-01,2027-01-01
+45.74.109.77,recon,docker,Docker daemon recon sweep,[docker],2027-01-02,2027-01-02
 45.76.61.14,recon,docker,Docker image enumeration sweep,[docker|image-enum],2026-12-04,2026-12-04
 45.77.53.43,recon,software,Redis INFO probe,[info|redis],2026-11-08,2026-12-22
 45.79.152.14,recon,rdp,RDP scanner tool fingerprint (nmap/zgrab/placeholder credential),[nmap|rdp|scanner|zgrab|http|nikto|dlink|hnap|iot|router],2026-06-03,2026-11-06
@@ -11801,6 +11867,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 47.54.118.181,recon,docker,Docker daemon recon sweep,[docker],2026-12-16,2026-12-16
 47.54.135.247,recon,docker,Docker image enumeration sweep,[docker|image-enum],2026-12-31,2026-12-31
 47.54.144.10,recon,docker,Docker daemon recon sweep,[docker],2026-12-31,2026-12-31
+47.54.186.146,recon,docker,Docker daemon recon sweep,[docker],2027-01-02,2027-01-02
 47.54.189.8,recon,docker,Docker image enumeration sweep,[docker|image-enum],2026-12-16,2026-12-25
 47.54.213.162,recon,docker,Docker daemon recon sweep,[docker],2026-11-26,2026-12-20
 47.54.239.61,recon,docker,Docker daemon recon sweep,[docker],2026-11-26,2026-11-26
@@ -11810,6 +11877,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 47.55.125.164,recon,docker,Docker image enumeration sweep,[docker|image-enum],2026-11-30,2026-11-30
 47.55.147.87,recon,docker,Docker daemon recon sweep,[docker],2026-12-20,2026-12-20
 47.55.169.109,recon,docker,Docker daemon recon sweep,[docker],2026-11-26,2026-11-26
+47.55.185.83,recon,docker,Docker daemon recon sweep,[docker],2027-01-02,2027-01-02
 47.55.233.205,recon,docker,Docker image enumeration sweep,[docker|image-enum],2026-12-09,2026-12-09
 47.55.249.32,recon,docker,Docker daemon recon sweep,[docker],2026-12-20,2026-12-20
 47.59.63.145,recon,docker,Docker daemon recon sweep,[docker],2026-11-16,2026-11-16
@@ -11902,7 +11970,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 50.7.196.234,recon,docker,Docker daemon recon sweep,[docker],2026-10-26,2026-10-26
 50.21.23.74,recon,docker,Docker daemon recon sweep,[docker],2026-12-02,2026-12-02
 50.64.61.221,recon,docker,Docker daemon recon sweep,[docker],2026-12-24,2026-12-27
-50.66.76.214,recon,docker,Docker daemon recon sweep,[docker],2026-11-27,2026-11-27
+50.66.76.214,recon,docker,Docker daemon recon sweep,[docker],2026-11-27,2027-01-02
 50.66.176.109,recon,docker,Docker daemon recon sweep,[docker],2026-11-27,2026-11-27
 50.66.189.80,recon,docker,Docker daemon recon sweep,[docker],2026-11-26,2026-11-26
 50.67.25.39,recon,docker,Docker daemon recon sweep,[docker],2026-11-22,2026-11-22
@@ -11916,6 +11984,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 50.69.192.49,recon,docker,Docker Swarm secrets enumeration,[credential-harvest|docker],2026-11-22,2026-11-22
 50.70.60.197,recon,docker,Docker daemon recon sweep,[docker],2026-12-26,2026-12-26
 50.70.140.89,recon,docker,Docker daemon recon sweep,[docker],2026-11-26,2026-11-26
+50.70.146.86,recon,docker,Docker daemon recon sweep,[docker],2027-01-02,2027-01-02
 50.70.171.129,recon,docker,Docker Swarm info probe,[docker|swarm],2026-12-26,2026-12-26
 50.70.173.250,recon,docker,Docker daemon recon sweep,[docker],2026-12-02,2026-12-02
 50.70.188.178,recon,docker,Docker daemon recon sweep,[docker],2026-12-20,2026-12-20
@@ -11930,7 +11999,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 50.72.121.173,recon,docker,Docker daemon recon sweep,[docker],2026-11-26,2026-11-26
 50.72.125.50,recon,docker,Docker daemon recon sweep,[docker],2026-11-27,2026-11-27
 50.72.125.160,recon,docker,Docker daemon recon sweep,[docker|image-enum],2026-12-26,2026-12-31
-50.72.133.94,recon,docker,Docker daemon recon sweep,[docker],2027-01-01,2027-01-01
+50.72.133.94,recon,docker,Docker daemon recon sweep,[docker],2027-01-01,2027-01-02
 50.72.135.231,recon,docker,Docker daemon recon sweep,[docker],2026-12-31,2027-01-01
 50.72.136.97,recon,docker,Docker daemon recon sweep,[docker],2026-11-26,2026-11-26
 50.72.141.38,recon,docker,Docker daemon recon sweep,[docker],2026-12-20,2026-12-20
@@ -11976,7 +12045,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 50.100.160.57,recon,docker,Docker image enumeration sweep,[docker|image-enum],2026-12-16,2026-12-16
 50.100.165.31,recon,docker,Docker daemon recon sweep,[docker],2027-01-01,2027-01-01
 50.100.214.127,recon,docker,Docker Swarm secrets enumeration,[credential-harvest|docker],2026-12-01,2026-12-01
-50.100.217.198,recon,docker,Docker daemon recon sweep,[docker],2026-12-15,2026-12-15
+50.100.217.198,recon,docker,Docker daemon recon sweep,[docker|image-enum],2026-12-15,2027-01-02
 50.100.221.192,recon,docker,Docker image enumeration sweep,[docker|image-enum],2026-12-25,2026-12-25
 50.100.243.47,recon,docker,Docker daemon recon sweep,[docker],2027-01-01,2027-01-01
 50.101.16.222,recon,docker,Docker daemon recon sweep,[docker],2026-12-25,2026-12-25
@@ -12073,9 +12142,11 @@ ip,category,detail,note,tags,first_seen,last_seen
 51.222.17.7,recon,voip,"SIP-only, high connect volume",[sip|voip],2026-10-25,2026-12-27
 51.254.175.198,recon,voip,"SIP-only, high connect volume",[sip|voip],2026-07-21,2026-09-29
 51.255.209.196,recon,sip,SIP VoIP toll-fraud scanner,[friendly-scanner|sip|sipvicious|voip],2026-11-13,2026-12-26
+52.124.94.55,recon,docker,Docker daemon recon sweep,[docker],2027-01-02,2027-01-02
 52.124.121.138,recon,docker,Docker daemon recon sweep,[docker],2026-12-24,2026-12-25
 52.124.124.72,recon,docker,Docker daemon recon sweep,[docker],2027-01-01,2027-01-01
 52.124.125.154,recon,docker,Docker daemon recon sweep,[docker],2026-12-13,2026-12-13
+52.124.126.248,recon,docker,Docker daemon recon sweep,[docker],2027-01-02,2027-01-02
 52.128.241.107,recon,docker,Docker daemon recon sweep,[docker],2026-10-21,2026-10-21
 52.146.19.226,recon,ics,Modbus device identification,[ics|modbus|fuzz],2026-10-17,2026-10-17
 52.180.139.148,recon,ics,Modbus device identification,[ics|modbus|fuzz],2026-10-20,2026-10-20
@@ -12187,12 +12258,14 @@ ip,category,detail,note,tags,first_seen,last_seen
 64.29.172.70,recon,docker,Docker daemon recon sweep,[docker],2026-12-26,2026-12-26
 64.34.81.139,recon,voip,"SIP-only, high connect volume",[sip|voip],2026-11-09,2026-12-27
 64.40.156.10,recon,voip,pplsip SIP bruteforce tool,[bruteforce|pplsip|sip|voip],2026-12-29,2026-12-29
-64.42.147.89,recon,docker,Docker daemon recon sweep,[docker],2026-12-25,2026-12-25
+64.42.144.244,recon,docker,Docker daemon recon sweep,[docker],2027-01-02,2027-01-02
+64.42.147.89,recon,docker,Docker daemon recon sweep,[docker],2026-12-25,2027-01-02
 64.46.20.55,recon,docker,Docker image enumeration sweep,[docker|image-enum],2026-12-31,2026-12-31
 64.58.41.233,recon,docker,Docker daemon recon sweep,[docker],2026-12-31,2026-12-31
 64.66.193.6,recon,docker,Docker daemon recon sweep,[docker],2026-12-04,2026-12-04
 64.66.194.53,recon,docker,Docker daemon recon sweep,[docker],2026-12-31,2026-12-31
 64.66.200.228,recon,docker,Docker daemon recon sweep,[docker],2027-01-01,2027-01-01
+64.66.217.68,recon,docker,Docker daemon recon sweep,[docker],2027-01-02,2027-01-02
 64.66.220.76,recon,docker,Docker daemon recon sweep,[docker],2026-11-25,2026-11-25
 64.66.228.3,recon,docker,Docker daemon recon sweep,[docker],2026-11-26,2026-11-26
 64.66.229.40,recon,docker,Docker daemon recon sweep,[docker],2026-12-31,2026-12-31
@@ -12207,6 +12280,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 64.114.78.106,recon,docker,Docker daemon recon sweep,[docker],2026-11-26,2026-11-26
 64.114.106.53,recon,docker,Docker daemon recon sweep,[docker],2026-12-26,2026-12-26
 64.114.217.242,recon,docker,Docker daemon recon sweep,[docker],2026-11-27,2026-11-27
+64.118.248.27,recon,docker,Docker daemon recon sweep,[docker],2027-01-02,2027-01-02
 64.137.146.154,recon,docker,Docker daemon recon sweep,[docker],2026-12-24,2026-12-24
 64.178.128.14,recon,docker,Docker daemon recon sweep,[docker],2026-11-27,2026-11-27
 64.178.129.116,recon,docker,Docker daemon recon sweep,[docker],2026-12-26,2026-12-26
@@ -12267,9 +12341,12 @@ ip,category,detail,note,tags,first_seen,last_seen
 64.231.8.215,recon,docker,Docker daemon recon sweep,[docker],2026-11-26,2026-11-26
 64.231.9.28,recon,docker,Docker image enumeration sweep,[docker|image-enum],2026-12-25,2026-12-25
 64.231.22.130,recon,docker,Docker daemon recon sweep,[docker],2027-01-01,2027-01-01
+64.231.22.244,recon,docker,Docker daemon recon sweep,[docker],2027-01-02,2027-01-02
 64.231.23.64,recon,docker,Docker daemon recon sweep,[docker],2027-01-01,2027-01-01
 64.231.23.187,recon,docker,Docker daemon recon sweep,[docker],2026-12-22,2026-12-22
+64.231.23.251,recon,docker,Docker daemon recon sweep,[docker],2027-01-02,2027-01-02
 64.231.99.4,recon,docker,Docker daemon recon sweep,[docker],2026-12-22,2026-12-22
+64.239.9.51,recon,docker,Docker daemon recon sweep,[docker],2027-01-02,2027-01-02
 65.21.130.116,recon,rdp,RDP scanner tool fingerprint (nmap/zgrab/placeholder credential),[nmap|rdp|scanner|zgrab],2026-12-27,2026-12-27
 65.38.72.142,recon,docker,Docker daemon recon sweep,[docker],2027-01-01,2027-01-01
 65.38.74.19,recon,docker,Docker daemon recon sweep,[docker],2026-12-31,2026-12-31
@@ -12306,7 +12383,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 65.94.127.19,recon,docker,Docker daemon recon sweep,[docker],2026-12-25,2026-12-25
 65.94.154.178,recon,docker,Docker daemon recon sweep,[docker],2026-12-08,2026-12-17
 65.94.169.76,recon,docker,Docker daemon recon sweep,[docker],2026-11-25,2026-11-25
-65.94.170.53,recon,docker,Docker daemon recon sweep,[docker],2027-01-01,2027-01-01
+65.94.170.53,recon,docker,Docker daemon recon sweep,[docker],2027-01-01,2027-01-02
 65.94.180.55,recon,docker,Docker daemon recon sweep,[docker],2026-12-24,2026-12-24
 65.94.181.128,recon,docker,Docker daemon recon sweep,[docker],2026-11-27,2026-11-27
 65.94.215.242,recon,docker,Docker daemon recon sweep,[docker],2026-12-16,2026-12-16
@@ -12318,11 +12395,14 @@ ip,category,detail,note,tags,first_seen,last_seen
 65.95.104.40,recon,docker,Docker daemon recon sweep,[docker],2026-12-22,2026-12-22
 65.95.147.52,recon,docker,Docker daemon recon sweep,[docker],2026-12-24,2026-12-24
 65.95.160.81,recon,docker,Docker daemon recon sweep,[docker],2026-12-25,2026-12-25
+65.95.177.127,recon,docker,Docker daemon recon sweep,[docker],2027-01-02,2027-01-02
 65.95.178.37,recon,docker,Docker daemon recon sweep,[docker],2026-11-25,2026-11-25
 66.7.80.169,recon,docker,Docker daemon recon sweep,[docker],2026-11-26,2026-11-26
 66.7.82.7,recon,docker,Docker daemon recon sweep,[docker],2026-12-27,2026-12-27
 66.7.95.73,recon,docker,Docker Swarm info probe,[docker|swarm],2026-12-15,2026-12-15
 66.11.160.145,recon,docker,Docker image enumeration sweep,[docker|image-enum],2026-11-29,2026-11-29
+66.11.162.165,recon,docker,Docker daemon recon sweep,[docker],2027-01-02,2027-01-02
+66.23.72.238,recon,docker,Docker daemon recon sweep,[docker],2027-01-02,2027-01-02
 66.49.185.19,recon,docker,Docker daemon recon sweep,[docker],2026-12-24,2026-12-24
 66.49.187.12,recon,docker,Docker daemon recon sweep,[docker],2026-11-26,2026-11-26
 66.49.215.192,recon,docker,Docker daemon recon sweep,[docker],2026-12-01,2026-12-01
@@ -12339,6 +12419,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 66.130.141.89,recon,docker,Docker daemon recon sweep,[docker],2026-12-24,2026-12-24
 66.130.193.172,recon,docker,Docker daemon recon sweep,[docker],2027-01-01,2027-01-01
 66.130.216.98,recon,docker,Docker daemon recon sweep,[docker],2026-12-24,2026-12-24
+66.130.231.5,recon,docker,Docker daemon recon sweep,[docker],2027-01-02,2027-01-02
 66.130.236.220,recon,docker,Docker daemon recon sweep,[docker],2026-12-25,2026-12-25
 66.130.253.217,recon,docker,Docker daemon recon sweep,[docker],2026-11-22,2026-11-22
 66.131.4.181,recon,docker,Docker daemon recon sweep,[docker],2026-12-04,2026-12-04
@@ -12390,6 +12471,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 67.68.87.207,recon,docker,Docker daemon recon sweep,[docker],2027-01-01,2027-01-01
 67.68.92.253,recon,docker,Docker Swarm secrets enumeration,[credential-harvest|docker],2026-12-31,2026-12-31
 67.68.94.106,recon,docker,Docker daemon recon sweep,[docker],2026-11-27,2026-11-27
+67.68.101.236,recon,docker,Docker daemon recon sweep,[docker],2027-01-02,2027-01-02
 67.68.144.244,recon,docker,Docker daemon recon sweep,[docker],2026-11-26,2026-11-26
 67.68.149.62,recon,docker,Docker daemon recon sweep,[docker],2026-12-26,2026-12-26
 67.68.177.127,recon,docker,Docker daemon recon sweep,[docker],2026-11-26,2026-11-26
@@ -12397,6 +12479,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 67.68.183.9,recon,docker,Docker daemon recon sweep,[docker],2026-12-31,2026-12-31
 67.68.208.169,recon,docker,Docker daemon recon sweep,[docker],2027-01-01,2027-01-01
 67.68.228.55,recon,docker,Docker daemon recon sweep,[docker],2027-01-01,2027-01-01
+67.69.69.111,recon,docker,Docker daemon recon sweep,[docker],2027-01-02,2027-01-02
 67.69.76.251,recon,docker,Docker daemon recon sweep,[docker],2026-12-22,2026-12-22
 67.70.20.40,recon,docker,Docker daemon recon sweep,[docker],2026-12-26,2026-12-26
 67.70.134.98,recon,docker,Docker daemon recon sweep,[docker],2026-12-26,2026-12-26
@@ -12425,6 +12508,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 67.193.213.247,recon,docker,Docker image enumeration sweep,[docker|image-enum],2026-12-24,2026-12-24
 67.193.240.39,recon,docker,Docker daemon recon sweep,[docker],2026-12-24,2026-12-24
 67.204.208.205,recon,docker,Docker daemon recon sweep,[docker],2026-12-25,2026-12-25
+67.204.212.49,recon,docker,Docker daemon recon sweep,[docker],2027-01-02,2027-01-02
 67.204.219.137,recon,docker,Docker daemon recon sweep,[docker],2026-12-23,2026-12-23
 67.204.247.123,recon,docker,Docker image enumeration sweep,[docker|image-enum],2026-12-21,2026-12-21
 67.204.254.156,recon,docker,Docker daemon recon sweep,[docker],2026-12-23,2026-12-26
@@ -12454,6 +12538,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 68.144.163.27,recon,docker,Docker image enumeration sweep,[docker|image-enum],2026-12-16,2026-12-16
 68.144.206.120,recon,docker,Docker daemon recon sweep,[docker],2026-12-13,2026-12-13
 68.145.28.74,recon,docker,Docker daemon recon sweep,[docker],2026-12-25,2026-12-25
+68.145.227.145,recon,docker,Docker daemon recon sweep,[docker],2027-01-02,2027-01-02
 68.146.33.41,recon,docker,Docker daemon recon sweep,[docker],2026-11-27,2026-11-27
 68.146.141.128,recon,docker,Docker daemon recon sweep,[docker],2026-11-26,2026-11-26
 68.146.197.235,recon,docker,Docker daemon recon sweep,[docker],2027-01-01,2027-01-01
@@ -12466,6 +12551,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 68.149.101.201,recon,docker,Docker image enumeration sweep,[docker|image-enum],2026-12-24,2026-12-24
 68.149.110.149,recon,docker,Docker daemon recon sweep,[docker],2026-12-31,2026-12-31
 68.149.135.118,recon,docker,Docker daemon recon sweep,[docker],2026-12-31,2026-12-31
+68.149.140.34,recon,docker,Docker image enumeration sweep,[docker|image-enum],2027-01-02,2027-01-02
 68.149.152.196,recon,docker,Docker daemon recon sweep,[docker],2026-12-23,2026-12-23
 68.149.155.16,recon,docker,Docker Swarm info probe,[docker|swarm],2026-12-09,2026-12-09
 68.150.27.179,recon,docker,Docker daemon recon sweep,[docker],2026-12-13,2026-12-13
@@ -12699,7 +12785,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 69.42.221.92,recon,rdp,RDP scanner tool fingerprint (nmap/zgrab/placeholder credential),[nmap|rdp|scanner|zgrab],2026-11-21,2026-12-24
 69.42.221.126,recon,rdp,RDP scanner tool fingerprint (nmap/zgrab/placeholder credential),[nmap|rdp|scanner|zgrab],2026-11-20,2027-01-02
 69.42.221.129,recon,rdp,RDP scanner tool fingerprint (nmap/zgrab/placeholder credential),[nmap|rdp|scanner|zgrab],2026-12-09,2026-12-28
-69.42.221.154,recon,rdp,RDP scanner tool fingerprint (nmap/zgrab/placeholder credential),[nmap|rdp|scanner|zgrab],2026-11-20,2027-01-01
+69.42.221.154,recon,rdp,RDP scanner tool fingerprint (nmap/zgrab/placeholder credential),[nmap|rdp|scanner|zgrab],2026-11-20,2027-01-02
 69.42.221.181,recon,rdp,RDP scanner tool fingerprint (nmap/zgrab/placeholder credential),[nmap|rdp|scanner|zgrab],2026-11-21,2027-01-01
 69.42.221.193,recon,rdp,RDP scanner tool fingerprint (nmap/zgrab/placeholder credential),[nmap|rdp|scanner|zgrab],2026-11-21,2027-01-02
 69.49.54.18,recon,docker,Docker daemon recon sweep,[docker],2026-11-24,2026-11-24
@@ -12712,17 +12798,21 @@ ip,category,detail,note,tags,first_seen,last_seen
 69.156.35.130,recon,docker,Docker image enumeration sweep,[docker|image-enum],2026-12-22,2026-12-22
 69.156.37.26,recon,docker,Docker daemon recon sweep,[docker],2026-11-27,2026-11-27
 69.156.90.196,recon,docker,Docker daemon recon sweep,[docker],2026-12-25,2026-12-25
+69.156.108.140,recon,docker,Docker daemon recon sweep,[docker],2027-01-02,2027-01-02
+69.156.139.237,recon,docker,Docker daemon recon sweep,[docker],2027-01-02,2027-01-02
 69.156.163.164,recon,docker,Docker daemon recon sweep,[docker],2026-12-23,2026-12-23
 69.156.210.42,recon,docker,Docker daemon recon sweep,[docker],2026-12-31,2026-12-31
 69.156.215.50,recon,docker,Docker daemon recon sweep,[docker],2026-11-22,2026-11-22
 69.157.21.142,recon,docker,Docker daemon recon sweep,[docker],2026-11-27,2026-11-27
 69.157.102.132,recon,docker,Docker daemon recon sweep,[docker],2026-11-22,2026-11-22
 69.157.181.64,recon,docker,Docker daemon recon sweep,[docker],2026-11-26,2026-11-26
+69.157.244.230,recon,docker,Docker daemon recon sweep,[docker],2027-01-02,2027-01-02
 69.157.246.113,recon,docker,Docker daemon recon sweep,[docker],2026-12-15,2026-12-15
 69.158.6.176,recon,docker,Docker daemon recon sweep,[docker],2026-11-26,2026-11-26
 69.158.60.36,recon,docker,Docker Swarm secrets enumeration,[credential-harvest|docker],2026-12-31,2026-12-31
 69.158.60.68,recon,docker,Docker daemon recon sweep,[docker],2026-12-24,2026-12-24
 69.158.60.253,recon,docker,Docker Swarm secrets enumeration,[credential-harvest|docker],2026-12-27,2026-12-27
+69.158.61.88,recon,docker,Docker daemon recon sweep,[docker],2027-01-02,2027-01-02
 69.158.61.171,recon,docker,Docker daemon recon sweep,[docker],2026-12-25,2027-01-01
 69.158.61.248,recon,docker,Docker Swarm secrets enumeration,[credential-harvest|docker],2026-12-22,2026-12-22
 69.158.62.89,recon,docker,Docker daemon recon sweep,[docker],2026-11-27,2026-11-27
@@ -12740,7 +12830,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 69.158.138.130,recon,docker,Docker daemon recon sweep,[docker],2026-11-26,2026-11-26
 69.158.139.156,recon,docker,Docker daemon recon sweep,[docker],2026-11-26,2026-11-26
 69.158.143.120,recon,docker,Docker daemon recon sweep,[docker],2026-11-26,2026-11-26
-69.158.148.13,recon,docker,Docker daemon recon sweep,[docker],2027-01-01,2027-01-01
+69.158.148.13,recon,docker,Docker daemon recon sweep,[docker|image-enum],2027-01-01,2027-01-02
 69.158.148.184,recon,docker,Docker daemon recon sweep,[docker],2026-12-25,2026-12-25
 69.158.149.85,recon,docker,Docker daemon recon sweep,[docker],2026-12-23,2026-12-23
 69.158.149.197,recon,docker,Docker image enumeration sweep,[docker|image-enum],2026-12-23,2026-12-23
@@ -12790,7 +12880,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 70.29.18.89,recon,docker,Docker Swarm secrets enumeration,[credential-harvest|docker],2026-12-22,2026-12-22
 70.29.114.207,recon,docker,Docker daemon recon sweep,[docker],2026-12-27,2026-12-27
 70.29.173.171,recon,docker,Docker daemon recon sweep,[docker],2026-12-31,2026-12-31
-70.29.203.69,recon,docker,Docker daemon recon sweep,[docker],2026-12-24,2026-12-24
+70.29.203.69,recon,docker,Docker daemon recon sweep,[docker],2026-12-24,2027-01-02
 70.29.211.159,recon,docker,Docker daemon recon sweep,[docker],2027-01-01,2027-01-01
 70.29.216.155,recon,docker,Docker daemon recon sweep,[docker],2026-12-24,2026-12-24
 70.29.229.10,recon,docker,Docker daemon recon sweep,[docker],2026-11-26,2026-11-26
@@ -12799,8 +12889,9 @@ ip,category,detail,note,tags,first_seen,last_seen
 70.29.243.194,recon,docker,Docker daemon recon sweep,[docker],2026-12-27,2026-12-27
 70.30.58.249,recon,docker,Docker daemon recon sweep,[docker],2026-12-25,2026-12-25
 70.30.122.83,recon,docker,Docker daemon recon sweep,[docker],2026-12-09,2026-12-09
+70.30.205.94,recon,docker,Docker daemon recon sweep,[docker],2027-01-02,2027-01-02
 70.30.216.220,recon,docker,Docker daemon recon sweep,[docker],2026-11-27,2026-11-27
-70.30.225.36,recon,docker,Docker daemon recon sweep,[docker|image-enum],2026-12-22,2026-12-25
+70.30.225.36,recon,docker,Docker daemon recon sweep,[docker|image-enum],2026-12-22,2027-01-02
 70.31.31.60,recon,docker,Docker Swarm secrets enumeration,[credential-harvest|docker],2026-12-25,2026-12-25
 70.31.62.194,recon,docker,Docker daemon recon sweep,[docker],2026-12-17,2026-12-17
 70.31.64.217,recon,docker,Docker daemon recon sweep,[docker],2026-11-26,2026-11-26
@@ -12838,6 +12929,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 70.49.212.252,recon,docker,Docker daemon recon sweep,[docker],2026-11-25,2026-11-25
 70.50.22.248,recon,docker,Docker Swarm info probe,[docker|swarm],2026-12-24,2026-12-27
 70.50.69.18,recon,docker,Docker daemon recon sweep,[docker],2026-12-25,2026-12-25
+70.50.95.199,recon,docker,Docker daemon recon sweep,[docker],2027-01-02,2027-01-02
 70.50.131.51,recon,docker,Docker daemon recon sweep,[docker],2026-12-24,2026-12-24
 70.50.223.197,recon,docker,Docker daemon recon sweep,[docker],2026-11-26,2026-11-26
 70.50.253.137,recon,docker,Docker Swarm info probe,[docker|swarm],2026-12-16,2026-12-16
@@ -12853,7 +12945,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 70.51.209.242,recon,docker,Docker daemon recon sweep,[docker],2026-12-21,2026-12-21
 70.51.232.105,recon,docker,Docker image enumeration sweep,[docker|image-enum],2026-12-16,2026-12-16
 70.51.253.58,recon,docker,Docker Swarm secrets enumeration,[credential-harvest|docker],2026-12-21,2026-12-21
-70.52.2.248,recon,docker,Docker daemon recon sweep,[docker],2026-12-20,2026-12-20
+70.52.2.248,recon,docker,Docker daemon recon sweep,[docker],2026-12-20,2027-01-02
 70.52.22.42,recon,docker,Docker daemon recon sweep,[docker],2026-11-27,2026-11-27
 70.52.76.71,recon,docker,Docker daemon recon sweep,[docker],2026-11-27,2026-11-27
 70.52.204.34,recon,docker,Docker daemon recon sweep,[docker],2027-01-01,2027-01-01
@@ -12931,7 +13023,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 70.74.104.185,recon,docker,Docker Swarm secrets enumeration,[credential-harvest|docker],2026-12-31,2026-12-31
 70.74.142.157,recon,docker,Docker daemon recon sweep,[docker],2026-11-24,2026-12-04
 70.74.146.156,recon,docker,Docker daemon recon sweep,[docker],2026-12-24,2026-12-24
-70.75.137.76,recon,docker,Docker image enumeration sweep,[docker|image-enum],2026-12-01,2026-12-01
+70.75.137.76,recon,docker,Docker image enumeration sweep,[docker|image-enum],2026-12-01,2027-01-02
 70.75.145.24,recon,docker,Docker daemon recon sweep,[docker],2026-11-27,2026-11-27
 70.75.156.172,recon,docker,Docker daemon recon sweep,[docker],2026-12-26,2026-12-26
 70.75.198.207,recon,docker,Docker daemon recon sweep,[docker],2026-12-26,2026-12-26
@@ -12962,12 +13054,13 @@ ip,category,detail,note,tags,first_seen,last_seen
 70.80.253.193,recon,docker,Docker Swarm secrets enumeration,[credential-harvest|docker],2026-12-15,2026-12-15
 70.81.26.141,recon,docker,Docker daemon recon sweep,[docker],2026-12-31,2026-12-31
 70.81.46.34,recon,docker,Docker daemon recon sweep,[docker],2026-11-27,2026-11-27
-70.81.48.124,recon,docker,Docker Swarm secrets enumeration,[credential-harvest|docker],2026-12-16,2026-12-16
+70.81.48.124,recon,docker,Docker Swarm secrets enumeration,[credential-harvest|docker],2026-12-16,2027-01-02
 70.81.63.64,recon,docker,Docker daemon recon sweep,[docker],2026-12-20,2026-12-20
 70.81.146.193,recon,docker,Docker daemon recon sweep,[docker],2026-12-16,2026-12-16
 70.81.196.180,recon,docker,Docker daemon recon sweep,[docker],2027-01-01,2027-01-01
 70.81.208.192,recon,docker,Docker daemon recon sweep,[docker],2026-12-23,2026-12-23
 70.81.214.83,recon,docker,Docker image enumeration sweep,[docker|image-enum],2026-11-30,2026-12-25
+70.81.223.176,recon,docker,Docker daemon recon sweep,[docker],2027-01-02,2027-01-02
 70.81.243.150,recon,docker,Docker daemon recon sweep,[docker],2026-11-25,2026-11-25
 70.82.7.65,recon,docker,Docker image enumeration sweep,[docker|image-enum],2026-12-21,2026-12-21
 70.82.46.99,recon,docker,Docker image enumeration sweep,[docker|image-enum],2026-11-29,2026-11-29
@@ -12993,6 +13086,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 71.6.232.23,recon,,6+ Protocols,[multi-port|info|redis],2026-05-21,2026-11-04
 71.6.232.28,recon,,5+ Protocols,[multi-port|info|redis],2026-05-21,2026-11-11
 71.6.232.30,recon,software,Redis INFO probe,[info|redis],2026-06-04,2026-12-30
+71.7.145.200,recon,docker,Docker daemon recon sweep,[docker],2027-01-02,2027-01-02
 71.7.242.143,recon,docker,Docker daemon recon sweep,[docker],2026-12-25,2026-12-25
 71.7.244.106,recon,docker,Docker daemon recon sweep,[docker],2026-12-31,2026-12-31
 71.17.105.187,recon,docker,Docker daemon recon sweep,[docker],2026-11-26,2026-11-26
@@ -13095,6 +13189,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 74.15.130.241,recon,docker,Docker daemon recon sweep,[docker],2026-12-18,2026-12-18
 74.15.134.215,recon,docker,Docker daemon recon sweep,[docker],2026-12-31,2026-12-31
 74.15.156.168,recon,docker,Docker daemon recon sweep,[docker],2026-12-20,2026-12-20
+74.15.196.13,recon,docker,Docker daemon recon sweep,[docker],2027-01-02,2027-01-02
 74.15.224.101,recon,docker,Docker Swarm secrets enumeration,[credential-harvest|docker],2026-12-08,2026-12-08
 74.15.233.211,recon,docker,Docker daemon recon sweep,[docker],2026-11-26,2026-11-26
 74.15.242.249,recon,docker,Docker Swarm secrets enumeration,[credential-harvest|docker],2026-12-23,2026-12-23
@@ -13118,6 +13213,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 74.57.167.117,recon,docker,Docker daemon recon sweep,[docker],2026-11-26,2026-11-26
 74.57.182.23,recon,docker,Docker daemon recon sweep,[docker],2026-12-25,2026-12-25
 74.57.219.113,recon,docker,Docker daemon recon sweep,[docker],2026-12-04,2026-12-04
+74.58.2.26,recon,docker,Docker daemon recon sweep,[docker],2027-01-02,2027-01-02
 74.58.10.161,recon,docker,Docker daemon recon sweep,[docker],2026-12-13,2026-12-13
 74.58.15.24,recon,docker,Docker daemon recon sweep,[docker],2027-01-01,2027-01-01
 74.58.126.212,recon,docker,Docker daemon recon sweep,[docker],2026-11-24,2026-11-24
@@ -13137,15 +13233,18 @@ ip,category,detail,note,tags,first_seen,last_seen
 74.208.123.62,recon,rdp,RDP scanner tool fingerprint (nmap/zgrab/placeholder credential),[nmap|rdp|scanner|zgrab],2026-10-07,2026-12-02
 74.208.194.146,recon,voip,"SIP-only, high connect volume",[sip|voip],2026-09-25,2026-09-25
 74.208.219.170,recon,voip,"SIP-only, high connect volume",[sip|voip],2026-10-16,2026-10-16
+74.210.179.182,recon,docker,Docker daemon recon sweep,[docker],2027-01-02,2027-01-02
 74.210.182.68,recon,docker,Docker image enumeration sweep,[docker|image-enum],2026-12-20,2026-12-20
 74.210.192.70,recon,docker,Docker Swarm secrets enumeration,[credential-harvest|docker],2026-12-22,2026-12-22
 74.210.194.3,recon,docker,Docker Swarm secrets enumeration,[credential-harvest|docker],2026-12-01,2026-12-25
 74.210.230.112,recon,docker,Docker daemon recon sweep,[docker],2027-01-01,2027-01-01
+74.214.128.72,recon,docker,Docker daemon recon sweep,[docker],2027-01-02,2027-01-02
 74.221.25.236,recon,docker,Docker daemon recon sweep,[docker],2027-01-01,2027-01-01
 74.234.195.2,recon,rdp,RDP scanner tool fingerprint (nmap/zgrab/placeholder credential),[nmap|rdp|scanner|zgrab],2026-11-25,2026-11-25
 74.235.188.17,recon,software,Redis INFO probe,[info|redis],2026-12-31,2026-12-31
 74.241.251.207,recon,rdp,RDP scanner tool fingerprint (nmap/zgrab/placeholder credential),[nmap|rdp|scanner|zgrab],2026-08-25,2026-12-21
 74.244.125.57,recon,docker,Docker daemon recon sweep,[docker],2026-11-26,2026-11-26
+74.244.125.66,recon,docker,Docker daemon recon sweep,[docker],2027-01-02,2027-01-02
 74.244.125.100,recon,docker,Docker daemon recon sweep,[docker],2026-11-25,2026-11-25
 74.244.125.115,recon,docker,Docker daemon recon sweep,[docker],2026-12-14,2026-12-14
 74.244.125.245,recon,docker,Docker daemon recon sweep,[docker],2026-12-22,2026-12-22
@@ -13165,6 +13264,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 75.152.34.250,recon,docker,Docker daemon recon sweep,[docker],2026-12-25,2026-12-25
 75.152.119.43,recon,docker,Docker daemon recon sweep,[docker],2026-12-27,2026-12-27
 75.152.121.58,recon,docker,Docker daemon recon sweep,[docker],2026-11-22,2026-11-22
+75.152.206.63,recon,docker,Docker daemon recon sweep,[docker],2026-12-21,2027-01-02
 75.152.251.148,recon,docker,Docker image enumeration sweep,[docker|image-enum],2026-11-30,2026-11-30
 75.154.116.55,recon,docker,Docker daemon recon sweep,[docker],2026-11-26,2026-11-26
 75.155.32.33,recon,docker,Docker daemon recon sweep,[docker],2026-12-26,2026-12-26
@@ -13191,7 +13291,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 75.158.200.251,recon,docker,Docker image enumeration sweep,[docker|image-enum],2026-11-22,2026-11-22
 75.158.224.112,recon,docker,Docker daemon recon sweep,[docker],2026-12-01,2026-12-01
 75.158.229.33,recon,docker,Docker daemon recon sweep,[docker],2026-12-23,2026-12-23
-75.159.10.138,recon,docker,Docker daemon recon sweep,[docker],2026-12-15,2026-12-15
+75.159.10.138,recon,docker,Docker daemon recon sweep,[docker],2026-12-15,2027-01-02
 75.159.11.143,recon,docker,Docker daemon recon sweep,[docker],2027-01-01,2027-01-01
 75.159.18.50,recon,docker,Docker daemon recon sweep,[docker],2026-12-31,2026-12-31
 75.159.18.95,recon,docker,Docker daemon recon sweep,[docker],2027-01-01,2027-01-01
@@ -13224,6 +13324,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 76.65.28.34,recon,docker,Docker daemon recon sweep,[docker],2026-11-26,2026-11-26
 76.65.30.151,recon,docker,Docker daemon recon sweep,[docker],2026-12-25,2026-12-25
 76.65.37.82,recon,docker,Docker daemon recon sweep,[docker],2026-12-23,2026-12-23
+76.65.48.151,recon,docker,Docker daemon recon sweep,[docker],2027-01-02,2027-01-02
 76.65.98.183,recon,docker,Docker daemon recon sweep,[docker],2026-11-25,2026-11-25
 76.65.114.193,recon,docker,Docker daemon recon sweep,[docker],2026-12-23,2026-12-23
 76.65.124.108,recon,docker,Docker daemon recon sweep,[docker],2026-12-27,2026-12-27
@@ -13249,6 +13350,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 76.67.178.78,recon,docker,Docker image enumeration sweep,[docker|image-enum],2026-12-31,2026-12-31
 76.67.203.164,recon,docker,Docker daemon recon sweep,[docker],2026-12-16,2026-12-16
 76.67.215.36,recon,docker,Docker image enumeration sweep,[docker|image-enum],2026-12-27,2026-12-27
+76.68.1.25,recon,docker,Docker daemon recon sweep,[docker],2027-01-02,2027-01-02
 76.68.5.175,recon,docker,Docker daemon recon sweep,[docker],2026-12-21,2026-12-21
 76.68.7.214,recon,docker,Docker image enumeration sweep,[docker|image-enum],2026-12-01,2026-12-01
 76.68.11.98,recon,docker,Docker daemon recon sweep,[docker],2026-12-21,2026-12-21
@@ -13832,6 +13934,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 83.224.160.173,recon,rdp,RDP scanner tool fingerprint (nmap/zgrab/placeholder credential),[nmap|rdp|scanner|zgrab],2026-10-08,2026-10-08
 83.224.166.238,recon,rdp,RDP scanner tool fingerprint (nmap/zgrab/placeholder credential),[nmap|rdp|scanner|zgrab],2026-10-09,2026-10-09
 83.224.171.8,recon,rdp,RDP scanner tool fingerprint (nmap/zgrab/placeholder credential),[nmap|rdp|scanner|zgrab],2026-10-07,2026-10-07
+84.20.16.165,recon,docker,Docker daemon recon sweep,[docker],2027-01-02,2027-01-02
 84.20.16.178,recon,docker,Docker daemon recon sweep,[docker],2026-11-26,2026-12-26
 84.20.16.183,recon,docker,Docker Swarm secrets enumeration,[credential-harvest|docker],2026-12-24,2026-12-24
 84.20.17.180,recon,voip,pplsip SIP bruteforce tool,[bruteforce|pplsip|sip|voip],2026-12-04,2026-12-04
@@ -14695,6 +14798,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 97.107.131.17,recon,router,D-Link HNAP probe,[dlink|hnap|iot|router|http|nikto|scanner|nmap|rdp|zgrab],2026-07-10,2026-12-02
 97.109.3.135,recon,docker,Docker daemon recon sweep,[docker],2026-12-24,2026-12-24
 97.249.210.90,recon,docker,Docker daemon recon sweep,[docker],2026-12-25,2026-12-25
+98.97.53.141,recon,docker,Docker daemon recon sweep,[docker],2027-01-02,2027-01-02
 98.97.53.155,recon,docker,Docker daemon recon sweep,[docker],2026-12-31,2027-01-01
 98.97.134.54,recon,docker,Docker daemon recon sweep,[docker],2026-12-25,2026-12-25
 98.97.153.1,recon,docker,Docker Swarm info probe,[docker|swarm],2026-12-13,2026-12-13
@@ -14731,6 +14835,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 99.217.182.75,recon,docker,Docker daemon recon sweep,[docker],2026-11-27,2026-11-27
 99.217.217.117,recon,docker,Docker daemon recon sweep,[docker],2026-12-25,2027-01-01
 99.217.218.39,recon,docker,Docker daemon recon sweep,[docker],2026-11-27,2026-11-27
+99.217.219.11,recon,docker,Docker daemon recon sweep,[docker],2027-01-02,2027-01-02
 99.217.221.212,recon,docker,Docker daemon recon sweep,[docker],2026-11-26,2026-11-26
 99.217.236.251,recon,docker,Docker daemon recon sweep,[docker],2026-12-13,2026-12-13
 99.217.238.14,recon,docker,Docker daemon recon sweep,[docker],2026-11-26,2026-11-26
@@ -14765,6 +14870,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 99.226.201.154,recon,docker,Docker image enumeration sweep,[docker|image-enum],2026-12-21,2026-12-21
 99.226.205.234,recon,docker,Docker daemon recon sweep,[docker],2026-12-24,2026-12-24
 99.226.211.13,recon,docker,Docker image enumeration sweep,[docker|image-enum],2026-12-15,2026-12-15
+99.226.224.151,recon,docker,Docker daemon recon sweep,[docker],2027-01-02,2027-01-02
 99.226.252.128,recon,docker,Docker daemon recon sweep,[docker],2026-12-25,2026-12-25
 99.227.14.209,recon,docker,Docker daemon recon sweep,[docker],2026-12-26,2026-12-26
 99.227.19.164,recon,docker,Docker daemon recon sweep,[docker],2026-12-13,2026-12-13
@@ -14799,7 +14905,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 99.229.38.2,recon,docker,Docker daemon recon sweep,[docker],2026-11-22,2026-11-22
 99.229.55.216,recon,docker,Docker daemon recon sweep,[docker],2026-12-22,2026-12-22
 99.229.153.243,recon,docker,Docker daemon recon sweep,[docker],2026-12-22,2026-12-22
-99.229.208.114,recon,docker,Docker daemon recon sweep,[docker],2026-12-27,2027-01-01
+99.229.208.114,recon,docker,Docker daemon recon sweep,[docker],2026-12-27,2027-01-02
 99.229.252.191,recon,docker,Docker image enumeration sweep,[docker|image-enum],2026-11-29,2026-12-25
 99.230.22.242,recon,docker,Docker Swarm secrets enumeration,[credential-harvest|docker],2026-12-25,2026-12-25
 99.230.243.243,recon,docker,Docker daemon recon sweep,[docker],2026-11-26,2026-11-26
@@ -14815,6 +14921,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 99.231.182.120,recon,docker,Docker daemon recon sweep,[docker],2026-12-20,2026-12-20
 99.231.191.204,recon,docker,Docker daemon recon sweep,[docker],2026-11-28,2027-01-01
 99.231.233.226,recon,docker,Docker daemon recon sweep,[docker],2026-11-26,2026-11-26
+99.231.252.174,recon,docker,Docker daemon recon sweep,[docker],2027-01-02,2027-01-02
 99.232.7.131,recon,docker,Docker daemon recon sweep,[docker],2027-01-01,2027-01-01
 99.232.10.54,recon,docker,Docker daemon recon sweep,[docker],2026-11-30,2026-11-30
 99.232.17.80,recon,docker,Docker image enumeration sweep,[docker|image-enum],2026-12-02,2026-12-02
@@ -14832,6 +14939,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 99.232.228.42,recon,docker,Docker daemon recon sweep,[docker],2026-12-25,2026-12-25
 99.232.229.40,recon,docker,Docker daemon recon sweep,[docker],2027-01-01,2027-01-01
 99.233.10.188,recon,docker,Docker daemon recon sweep,[docker],2026-12-25,2026-12-25
+99.233.52.41,recon,docker,Docker daemon recon sweep,[docker],2027-01-02,2027-01-02
 99.233.81.27,recon,docker,Docker daemon recon sweep,[docker],2027-01-01,2027-01-01
 99.233.121.216,recon,docker,Docker daemon recon sweep,[docker],2026-12-31,2026-12-31
 99.233.144.245,recon,docker,Docker daemon recon sweep,[docker],2026-11-26,2026-12-24
@@ -14851,11 +14959,13 @@ ip,category,detail,note,tags,first_seen,last_seen
 99.234.241.51,recon,docker,Docker image enumeration sweep,[docker|image-enum],2026-12-20,2026-12-20
 99.235.53.163,recon,docker,Docker daemon recon sweep,[docker],2026-12-31,2026-12-31
 99.235.82.169,recon,docker,Docker daemon recon sweep,[docker],2026-11-26,2026-11-26
-99.235.98.232,recon,docker,Docker daemon recon sweep,[docker],2026-12-23,2026-12-23
+99.235.98.232,recon,docker,Docker daemon recon sweep,[docker],2026-12-23,2027-01-02
 99.235.106.203,recon,docker,Docker daemon recon sweep,[docker],2026-11-26,2026-11-26
 99.235.127.72,recon,docker,Docker daemon recon sweep,[docker],2026-12-23,2026-12-23
 99.235.134.85,recon,docker,Docker daemon recon sweep,[docker],2026-11-22,2026-11-22
 99.235.150.47,recon,docker,Docker image enumeration sweep,[docker|image-enum],2026-12-22,2026-12-22
+99.235.171.50,recon,docker,Docker daemon recon sweep,[docker],2027-01-02,2027-01-02
+99.235.182.16,recon,docker,Docker daemon recon sweep,[docker],2027-01-02,2027-01-02
 99.235.188.169,recon,docker,Docker daemon recon sweep,[docker],2026-12-31,2026-12-31
 99.235.189.167,recon,docker,Docker daemon recon sweep,[docker],2026-12-04,2026-12-04
 99.235.255.64,recon,docker,Docker Swarm secrets enumeration,[credential-harvest|docker],2026-12-31,2026-12-31
@@ -14913,6 +15023,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 99.241.224.191,recon,docker,Docker daemon recon sweep,[docker],2026-12-01,2026-12-01
 99.241.225.229,recon,docker,Docker daemon recon sweep,[docker],2026-12-31,2026-12-31
 99.241.243.218,recon,docker,Docker Swarm info probe,[docker|swarm],2026-12-15,2026-12-15
+99.241.244.99,recon,docker,Docker image enumeration sweep,[docker|image-enum],2027-01-02,2027-01-02
 99.242.0.189,recon,docker,Docker daemon recon sweep,[docker],2026-11-22,2026-11-22
 99.242.9.71,recon,docker,Docker daemon recon sweep,[docker],2026-12-26,2026-12-26
 99.242.25.76,recon,docker,Docker daemon recon sweep,[docker],2026-11-27,2026-11-27
@@ -14926,9 +15037,11 @@ ip,category,detail,note,tags,first_seen,last_seen
 99.242.114.68,recon,docker,Docker daemon recon sweep,[docker],2026-12-27,2026-12-27
 99.242.132.225,recon,docker,Docker daemon recon sweep,[docker],2026-12-20,2026-12-20
 99.242.158.158,recon,docker,Docker image enumeration sweep,[docker|image-enum],2026-12-09,2026-12-09
-99.242.221.204,recon,docker,Docker daemon recon sweep,[docker],2026-12-26,2026-12-26
+99.242.211.84,recon,docker,Docker daemon recon sweep,[docker],2027-01-02,2027-01-02
+99.242.221.204,recon,docker,Docker daemon recon sweep,[docker],2026-12-26,2027-01-02
 99.242.223.238,recon,docker,Docker daemon recon sweep,[docker],2026-12-23,2026-12-23
 99.242.231.177,recon,docker,Docker daemon recon sweep,[docker|credential-harvest],2026-12-01,2026-12-02
+99.242.234.234,recon,docker,Docker daemon recon sweep,[docker],2027-01-02,2027-01-02
 99.242.235.42,recon,docker,Docker daemon recon sweep,[docker],2026-12-25,2026-12-25
 99.242.243.51,recon,docker,Docker daemon recon sweep,[docker],2026-12-22,2026-12-22
 99.242.250.147,recon,docker,Docker image enumeration sweep,[docker|image-enum],2026-11-30,2026-11-30
@@ -14941,6 +15054,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 99.243.139.168,recon,docker,Docker daemon recon sweep,[docker],2026-12-26,2026-12-26
 99.243.164.119,recon,docker,Docker image enumeration sweep,[docker|image-enum],2026-12-24,2026-12-24
 99.243.204.29,recon,docker,Docker daemon recon sweep,[docker],2026-12-20,2026-12-20
+99.243.219.176,recon,docker,Docker daemon recon sweep,[docker],2027-01-02,2027-01-02
 99.243.223.150,recon,docker,Docker daemon recon sweep,[docker],2026-11-26,2026-11-26
 99.243.241.36,recon,docker,Docker daemon recon sweep,[docker],2026-12-13,2026-12-13
 99.244.39.92,recon,docker,Docker daemon recon sweep,[docker],2026-12-20,2027-01-01
@@ -14952,6 +15066,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 99.245.0.206,recon,docker,Docker daemon recon sweep,[docker],2026-11-24,2026-11-24
 99.245.17.93,recon,docker,Docker daemon recon sweep,[docker],2026-11-26,2026-11-26
 99.245.32.42,recon,docker,Docker daemon recon sweep,[docker],2026-12-24,2026-12-24
+99.245.58.144,recon,docker,Docker daemon recon sweep,[docker],2027-01-02,2027-01-02
 99.245.61.49,recon,docker,Docker daemon recon sweep,[docker],2026-12-26,2026-12-26
 99.245.65.147,recon,docker,Docker daemon recon sweep,[docker],2026-12-20,2026-12-20
 99.245.73.23,recon,docker,Docker daemon recon sweep,[docker],2026-12-31,2026-12-31
@@ -14981,6 +15096,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 99.246.233.25,recon,docker,Docker daemon recon sweep,[docker],2026-12-16,2027-01-01
 99.246.244.139,recon,docker,Docker daemon recon sweep,[docker],2026-12-25,2027-01-01
 99.247.8.100,recon,docker,Docker daemon recon sweep,[docker],2026-12-18,2026-12-18
+99.247.74.211,recon,docker,Docker daemon recon sweep,[docker],2027-01-02,2027-01-02
 99.247.76.241,recon,docker,Docker daemon recon sweep,[docker],2027-01-01,2027-01-01
 99.247.112.126,recon,docker,Docker daemon recon sweep,[docker],2027-01-01,2027-01-01
 99.247.123.156,recon,docker,Docker daemon recon sweep,[docker],2026-11-30,2026-11-30
@@ -14995,11 +15111,12 @@ ip,category,detail,note,tags,first_seen,last_seen
 99.248.187.177,recon,docker,Docker daemon recon sweep,[docker],2026-11-27,2026-12-27
 99.248.188.24,recon,docker,Docker daemon recon sweep,[docker],2027-01-01,2027-01-01
 99.248.191.80,recon,docker,Docker daemon recon sweep,[docker],2026-12-31,2026-12-31
-99.248.239.215,recon,docker,Docker daemon recon sweep,[docker],2026-12-20,2026-12-20
+99.248.239.215,recon,docker,Docker daemon recon sweep,[docker],2026-12-20,2027-01-02
 99.248.244.201,recon,docker,Docker daemon recon sweep,[docker],2026-12-26,2027-01-01
 99.248.250.61,recon,docker,Docker daemon recon sweep,[docker],2026-11-26,2026-11-26
 99.249.20.195,recon,docker,Docker daemon recon sweep,[docker],2026-12-25,2026-12-25
 99.249.42.214,recon,docker,Docker daemon recon sweep,[docker],2026-12-25,2026-12-25
+99.249.44.94,recon,docker,Docker daemon recon sweep,[docker],2027-01-02,2027-01-02
 99.249.86.67,recon,docker,Docker daemon recon sweep,[docker],2027-01-01,2027-01-01
 99.249.100.123,recon,docker,Docker daemon recon sweep,[docker],2026-12-27,2026-12-27
 99.249.108.6,recon,docker,Docker daemon recon sweep,[docker],2026-11-22,2026-11-22
@@ -15098,7 +15215,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 99.255.153.24,recon,docker,Docker daemon recon sweep,[docker],2026-12-04,2026-12-04
 99.255.194.80,recon,docker,Docker image enumeration sweep,[docker|image-enum],2026-12-26,2026-12-26
 99.255.215.139,recon,docker,Docker daemon recon sweep,[docker],2026-12-21,2026-12-21
-99.255.217.148,recon,docker,Docker daemon recon sweep,[docker],2026-12-24,2026-12-24
+99.255.217.148,recon,docker,Docker daemon recon sweep,[docker],2026-12-24,2027-01-02
 99.255.240.14,recon,docker,Docker image enumeration sweep,[docker|image-enum],2026-11-27,2026-11-27
 99.255.248.125,recon,docker,Docker daemon recon sweep,[docker],2026-12-20,2026-12-20
 100.2.14.186,recon,docker,Docker daemon recon sweep,[docker],2026-12-14,2026-12-14
@@ -17295,7 +17412,9 @@ ip,category,detail,note,tags,first_seen,last_seen
 107.173.230.54,recon,voip,"SIP-only, high connect volume",[sip|voip],2026-11-30,2026-11-30
 107.174.30.93,recon,docker,Docker daemon recon sweep,[docker],2026-10-18,2026-10-18
 107.175.76.20,recon,voip,"SIP-only, high connect volume",[sip|voip],2026-11-21,2026-11-21
+107.179.160.62,recon,docker,Docker daemon recon sweep,[docker],2027-01-02,2027-01-02
 107.179.186.236,recon,docker,Docker daemon recon sweep,[docker],2026-12-25,2026-12-25
+107.179.193.136,recon,docker,Docker daemon recon sweep,[docker],2027-01-02,2027-01-02
 107.179.220.233,recon,docker,Docker image enumeration sweep,[docker|image-enum],2026-12-09,2026-12-09
 107.179.229.51,recon,docker,Docker daemon recon sweep,[docker|credential-harvest],2026-11-25,2026-11-27
 107.182.124.109,recon,docker,Docker daemon recon sweep,[docker],2026-12-31,2026-12-31
@@ -17344,7 +17463,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 108.180.119.3,recon,docker,Docker daemon recon sweep,[docker],2026-12-20,2026-12-22
 108.180.139.10,recon,docker,Docker daemon recon sweep,[docker],2026-11-25,2026-11-25
 108.180.139.13,recon,docker,Docker daemon recon sweep,[docker],2026-11-27,2026-11-27
-108.180.176.11,recon,docker,Docker daemon recon sweep,[docker],2026-12-20,2026-12-31
+108.180.176.11,recon,docker,Docker daemon recon sweep,[docker],2026-12-20,2027-01-02
 108.180.185.153,recon,docker,Docker daemon recon sweep,[docker],2026-12-25,2026-12-26
 108.181.9.166,recon,voip,"SIP-only, high connect volume",[sip|voip],2026-11-18,2026-12-22
 108.181.122.78,recon,voip,"SIP-only, high connect volume",[sip|voip],2026-12-27,2026-12-30
@@ -17384,7 +17503,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 109.181.246.38,recon,docker,Docker daemon recon sweep,[docker],2026-11-17,2026-11-17
 109.197.82.110,recon,docker,Docker daemon recon sweep,[docker],2026-11-11,2026-11-11
 109.199.103.17,recon,rdp,RDP scanner tool fingerprint (nmap/zgrab/placeholder credential),[nmap|rdp|scanner|zgrab],2026-07-20,2026-09-25
-109.199.106.34,recon,rdp,RDP scanner tool fingerprint (nmap/zgrab/placeholder credential),[nmap|rdp|scanner|zgrab],2026-06-15,2027-01-01
+109.199.106.34,recon,rdp,RDP scanner tool fingerprint (nmap/zgrab/placeholder credential),[nmap|rdp|scanner|zgrab],2026-06-15,2027-01-02
 109.205.183.50,recon,voip,"SIP-only, high connect volume",[sip|voip],2026-12-04,2026-12-12
 109.231.68.63,recon,docker,Docker daemon recon sweep,[docker],2026-11-27,2026-11-27
 109.231.76.153,recon,docker,Docker image enumeration sweep,[docker|image-enum],2026-12-09,2026-12-09
@@ -17605,6 +17724,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 129.222.196.180,recon,docker,Docker daemon recon sweep,[docker],2026-12-25,2026-12-25
 129.222.196.250,recon,docker,Docker daemon recon sweep,[docker],2026-12-18,2026-12-18
 129.222.247.16,recon,docker,Docker image enumeration sweep,[docker|image-enum],2026-12-15,2026-12-15
+129.222.247.45,recon,docker,Docker daemon recon sweep,[docker],2027-01-02,2027-01-02
 129.222.247.183,recon,docker,Docker daemon recon sweep,[docker],2026-12-24,2026-12-24
 129.227.46.136,recon,voip,"SIP-only, high connect volume",[sip|voip],2026-12-17,2026-12-17
 130.12.182.192,recon,vpn,Fortinet SSL-VPN login page recon,[fortinet|vpn],2026-12-20,2026-12-20
@@ -17666,10 +17786,12 @@ ip,category,detail,note,tags,first_seen,last_seen
 135.19.131.111,recon,docker,Docker daemon recon sweep,[docker],2026-11-27,2026-11-27
 135.19.137.200,recon,docker,Docker daemon recon sweep,[docker],2026-12-23,2026-12-23
 135.19.159.130,recon,docker,Docker daemon recon sweep,[docker],2026-12-26,2026-12-26
+135.19.163.122,recon,docker,Docker daemon recon sweep,[docker],2027-01-02,2027-01-02
 135.19.168.11,recon,docker,Docker daemon recon sweep,[docker],2026-11-26,2026-11-26
 135.19.197.210,recon,docker,Docker image enumeration sweep,[docker|image-enum],2026-12-01,2026-12-02
 135.19.240.47,recon,docker,Docker daemon recon sweep,[docker],2026-12-15,2026-12-15
 135.19.245.15,recon,docker,Docker daemon recon sweep,[docker],2026-11-26,2026-11-26
+135.23.91.169,recon,docker,Docker daemon recon sweep,[docker],2027-01-02,2027-01-02
 135.23.113.59,recon,docker,Docker image enumeration sweep,[docker|image-enum],2026-12-16,2026-12-16
 135.23.132.15,recon,docker,Docker daemon recon sweep,[docker],2026-11-25,2026-11-25
 135.23.144.5,recon,docker,Docker daemon recon sweep,[docker],2026-11-25,2026-12-24
@@ -17796,6 +17918,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 142.68.209.85,recon,docker,Docker daemon recon sweep,[docker],2026-12-27,2026-12-27
 142.90.37.119,recon,docker,Docker image enumeration sweep,[docker|image-enum],2026-11-26,2026-11-26
 142.90.195.240,recon,docker,Docker daemon recon sweep,[docker],2026-11-24,2026-11-24
+142.90.221.88,recon,docker,Docker daemon recon sweep,[docker],2027-01-02,2027-01-02
 142.90.247.11,recon,docker,Docker Swarm info probe,[docker|swarm],2026-12-26,2026-12-26
 142.91.103.173,recon,rdp,RDP scanner tool fingerprint (nmap/zgrab/placeholder credential),[nmap|rdp|scanner|zgrab],2026-12-03,2026-12-12
 142.93.0.237,recon,software,Redis INFO probe,[info|redis],2026-12-21,2026-12-21
@@ -17812,6 +17935,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 142.112.166.203,recon,docker,Docker daemon recon sweep,[docker],2026-12-18,2026-12-18
 142.112.179.131,recon,docker,Docker image enumeration sweep,[docker|image-enum],2026-11-26,2026-11-26
 142.112.204.34,recon,docker,Docker daemon recon sweep,[docker],2026-12-24,2026-12-24
+142.112.224.248,recon,docker,Docker daemon recon sweep,[docker],2027-01-02,2027-01-02
 142.112.230.59,recon,docker,Docker daemon recon sweep,[docker],2026-12-14,2026-12-14
 142.113.36.4,recon,docker,Docker daemon recon sweep,[docker],2026-12-02,2026-12-02
 142.113.42.76,recon,docker,Docker daemon recon sweep,[docker],2026-12-01,2026-12-01
@@ -17820,12 +17944,14 @@ ip,category,detail,note,tags,first_seen,last_seen
 142.113.105.47,recon,docker,Docker daemon recon sweep,[docker],2026-12-26,2026-12-26
 142.113.105.208,recon,docker,Docker daemon recon sweep,[docker],2026-11-24,2026-11-24
 142.113.187.55,recon,docker,Docker daemon recon sweep,[docker],2026-11-25,2026-11-25
+142.113.198.60,recon,docker,Docker daemon recon sweep,[docker],2027-01-02,2027-01-02
 142.113.200.199,recon,docker,Docker daemon recon sweep,[docker],2026-12-24,2026-12-24
 142.113.211.93,recon,docker,Docker image enumeration sweep,[docker|image-enum],2026-12-02,2026-12-02
 142.113.217.215,recon,docker,Docker daemon recon sweep,[docker],2026-12-01,2026-12-01
 142.113.236.4,recon,docker,Docker daemon recon sweep,[docker],2026-11-26,2026-11-26
 142.113.240.197,recon,docker,Docker daemon recon sweep,[docker],2026-12-31,2026-12-31
 142.114.43.90,recon,docker,Docker image enumeration sweep,[docker|image-enum],2026-12-08,2026-12-08
+142.114.61.47,recon,docker,Docker daemon recon sweep,[docker],2027-01-02,2027-01-02
 142.114.68.181,recon,docker,Docker daemon recon sweep,[docker],2026-12-14,2027-01-01
 142.114.69.99,recon,docker,Docker image enumeration sweep,[docker|image-enum],2026-12-15,2026-12-15
 142.114.86.73,recon,docker,Docker daemon recon sweep,[docker],2026-11-26,2026-11-26
@@ -17834,6 +17960,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 142.114.135.73,recon,docker,Docker daemon recon sweep,[docker],2027-01-01,2027-01-01
 142.114.225.29,recon,docker,Docker daemon recon sweep,[docker],2026-12-25,2026-12-25
 142.115.47.85,recon,docker,Docker image enumeration sweep,[docker|image-enum],2026-11-22,2026-11-22
+142.115.80.84,recon,docker,Docker daemon recon sweep,[docker],2027-01-02,2027-01-02
 142.115.87.187,recon,docker,Docker daemon recon sweep,[docker],2026-12-22,2026-12-22
 142.115.121.139,recon,docker,Docker daemon recon sweep,[docker],2026-12-31,2026-12-31
 142.115.184.154,recon,docker,Docker daemon recon sweep,[docker],2026-12-23,2026-12-23
@@ -17864,12 +17991,14 @@ ip,category,detail,note,tags,first_seen,last_seen
 142.117.212.168,recon,docker,Docker daemon recon sweep,[docker],2026-11-22,2026-11-22
 142.118.110.136,recon,docker,Docker daemon recon sweep,[docker],2026-12-31,2026-12-31
 142.118.110.241,recon,docker,Docker daemon recon sweep,[docker],2026-12-24,2026-12-25
+142.118.111.10,recon,docker,Docker image enumeration sweep,[docker|image-enum],2027-01-02,2027-01-02
 142.118.111.165,recon,docker,Docker image enumeration sweep,[docker|image-enum],2026-12-18,2026-12-18
 142.118.113.138,recon,docker,Docker daemon recon sweep,[docker],2026-12-23,2026-12-23
 142.118.115.47,recon,docker,Docker daemon recon sweep,[docker],2026-11-26,2026-11-26
 142.118.115.64,recon,docker,Docker Swarm secrets enumeration,[credential-harvest|docker],2026-11-30,2026-11-30
 142.118.115.207,recon,docker,Docker daemon recon sweep,[docker],2026-12-25,2026-12-25
 142.118.116.179,recon,docker,Docker daemon recon sweep,[docker],2026-12-25,2026-12-25
+142.118.117.181,recon,docker,Docker daemon recon sweep,[docker],2027-01-02,2027-01-02
 142.118.119.37,recon,docker,Docker daemon recon sweep,[docker],2026-11-27,2026-11-27
 142.118.119.168,recon,docker,Docker image enumeration sweep,[docker|image-enum],2026-11-30,2026-11-30
 142.118.123.31,recon,docker,Docker daemon recon sweep,[docker],2026-12-23,2026-12-23
@@ -17932,6 +18061,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 142.126.96.178,recon,docker,Docker daemon recon sweep,[docker],2026-12-24,2026-12-24
 142.126.147.90,recon,docker,Docker daemon recon sweep,[docker],2026-12-02,2026-12-02
 142.126.172.142,recon,docker,Docker daemon recon sweep,[docker],2026-12-24,2026-12-24
+142.126.185.182,recon,docker,Docker daemon recon sweep,[docker],2027-01-02,2027-01-02
 142.126.213.82,recon,docker,Docker daemon recon sweep,[docker],2026-11-26,2026-11-26
 142.126.227.78,recon,docker,Docker daemon recon sweep,[docker],2026-12-20,2026-12-20
 142.126.228.73,recon,docker,Docker daemon recon sweep,[docker],2026-11-25,2026-11-25
@@ -18000,9 +18130,11 @@ ip,category,detail,note,tags,first_seen,last_seen
 142.170.78.23,recon,docker,Docker daemon recon sweep,[docker],2026-12-13,2026-12-26
 142.170.78.193,recon,docker,Docker Swarm secrets enumeration,[credential-harvest|docker],2026-12-27,2026-12-27
 142.170.79.106,recon,docker,Docker daemon recon sweep,[docker],2026-12-25,2026-12-25
+142.170.86.206,recon,docker,Docker daemon recon sweep,[docker],2027-01-02,2027-01-02
 142.170.152.210,recon,docker,Docker daemon recon sweep,[docker],2026-12-27,2026-12-27
 142.170.155.73,recon,docker,Docker daemon recon sweep,[docker],2026-12-27,2026-12-27
 142.170.168.25,recon,docker,Docker daemon recon sweep,[docker],2026-12-26,2026-12-26
+142.172.4.62,recon,docker,Docker daemon recon sweep,[docker],2027-01-02,2027-01-02
 142.172.5.225,recon,docker,Docker daemon recon sweep,[docker],2026-12-12,2026-12-12
 142.172.64.119,recon,docker,Docker Swarm secrets enumeration,[credential-harvest|docker],2026-12-27,2026-12-27
 142.172.123.167,recon,docker,Docker daemon recon sweep,[docker],2026-11-26,2026-11-26
@@ -18028,6 +18160,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 142.181.83.207,recon,docker,Docker daemon recon sweep,[docker],2026-12-31,2026-12-31
 142.181.87.74,recon,docker,Docker daemon recon sweep,[docker],2026-11-26,2026-11-26
 142.181.114.91,recon,docker,Docker daemon recon sweep,[docker],2026-11-27,2026-11-27
+142.181.128.77,recon,docker,Docker daemon recon sweep,[docker],2027-01-02,2027-01-02
 142.181.170.24,recon,docker,Docker daemon recon sweep,[docker],2027-01-01,2027-01-01
 142.181.184.164,recon,docker,Docker daemon recon sweep,[docker],2026-11-27,2026-11-27
 142.181.209.246,recon,docker,Docker daemon recon sweep,[docker],2026-12-25,2026-12-25
@@ -18040,6 +18173,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 142.182.173.6,recon,docker,Docker daemon recon sweep,[docker],2026-12-26,2026-12-26
 142.182.173.14,recon,docker,Docker daemon recon sweep,[docker],2026-12-22,2026-12-22
 142.182.197.242,recon,docker,Docker daemon recon sweep,[docker],2026-12-18,2026-12-18
+142.183.235.84,recon,docker,Docker daemon recon sweep,[docker],2027-01-02,2027-01-02
 142.183.237.66,recon,docker,Docker daemon recon sweep,[docker],2026-11-25,2026-11-25
 142.183.237.79,recon,docker,Docker daemon recon sweep,[docker],2026-11-30,2026-11-30
 142.183.237.91,recon,docker,Docker daemon recon sweep,[docker],2027-01-01,2027-01-01
@@ -18066,7 +18200,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 142.188.117.66,recon,docker,Docker daemon recon sweep,[docker],2026-11-26,2026-11-26
 142.188.117.145,recon,docker,Docker daemon recon sweep,[docker],2026-11-26,2027-01-01
 142.188.127.88,recon,docker,Docker daemon recon sweep,[docker],2026-12-24,2026-12-24
-142.188.138.121,recon,docker,Docker daemon recon sweep,[docker],2026-12-20,2026-12-20
+142.188.138.121,recon,docker,Docker daemon recon sweep,[docker],2026-12-20,2027-01-02
 142.188.194.104,recon,docker,Docker image enumeration sweep,[docker|image-enum],2026-12-24,2026-12-27
 142.188.196.151,recon,docker,Docker Swarm info probe,[docker|swarm],2026-11-29,2026-11-29
 142.188.200.205,recon,docker,Docker daemon recon sweep,[docker],2026-12-25,2026-12-25
@@ -18106,6 +18240,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 143.105.11.217,recon,docker,Docker daemon recon sweep,[docker],2026-12-24,2026-12-24
 143.105.19.102,recon,docker,Docker daemon recon sweep,[docker],2026-12-25,2026-12-25
 143.105.28.104,recon,rdp,RDP scanner tool fingerprint (nmap/zgrab/placeholder credential),[nmap|rdp|scanner|zgrab],2026-08-25,2026-12-21
+143.105.39.20,recon,docker,Docker daemon recon sweep,[docker],2027-01-02,2027-01-02
 143.105.39.58,recon,docker,Docker daemon recon sweep,[docker],2026-12-16,2026-12-16
 143.105.39.75,recon,docker,Docker daemon recon sweep,[docker],2026-12-24,2026-12-24
 143.105.39.131,recon,docker,Docker daemon recon sweep,[docker],2026-12-22,2026-12-22
@@ -18130,6 +18265,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 143.105.101.246,recon,docker,Docker Swarm secrets enumeration,[credential-harvest|docker],2026-12-24,2026-12-26
 143.105.198.109,recon,docker,Docker daemon recon sweep,[docker],2026-12-25,2026-12-25
 143.105.199.28,recon,docker,Docker daemon recon sweep,[docker],2026-12-26,2026-12-26
+143.105.199.66,recon,docker,Docker daemon recon sweep,[docker],2027-01-02,2027-01-02
 143.105.199.112,recon,docker,Docker image enumeration sweep,[docker|image-enum],2026-12-08,2026-12-08
 143.105.201.49,recon,docker,Docker daemon recon sweep,[docker],2026-12-26,2026-12-26
 143.105.201.60,recon,docker,Docker daemon recon sweep,[docker],2026-12-23,2026-12-23
@@ -18217,6 +18353,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 146.70.246.164,recon,docker,Docker Swarm secrets enumeration,[credential-harvest|docker],2026-11-10,2026-11-10
 146.70.246.169,recon,docker,Docker Swarm secrets enumeration,[credential-harvest|docker],2026-11-07,2026-11-07
 146.70.246.170,recon,docker,Docker daemon recon sweep,[docker],2026-11-11,2026-11-11
+146.71.8.120,recon,docker,Docker daemon recon sweep,[docker],2027-01-02,2027-01-02
 146.71.14.252,recon,docker,Docker daemon recon sweep,[docker],2026-11-26,2026-11-26
 146.71.15.53,recon,docker,Docker Swarm secrets enumeration,[credential-harvest|docker],2026-12-15,2026-12-15
 146.148.8.94,recon,software,Redis INFO probe,[info|redis],2026-10-28,2026-10-28
@@ -18258,6 +18395,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 147.194.94.70,recon,docker,Docker daemon recon sweep,[docker],2027-01-01,2027-01-01
 147.194.94.76,recon,docker,Docker daemon recon sweep,[docker],2026-12-27,2026-12-27
 147.194.126.105,recon,docker,Docker daemon recon sweep,[docker],2026-11-24,2026-11-24
+147.194.215.88,recon,docker,Docker daemon recon sweep,[docker],2027-01-02,2027-01-02
 147.194.236.7,recon,docker,Docker daemon recon sweep,[docker],2026-12-31,2026-12-31
 147.203.255.20,recon,dns,DNS server version fingerprint (CHAOS TXT query),[dns|fingerprint],2026-06-10,2026-12-30
 147.253.35.3,recon,docker,Docker daemon recon sweep,[docker],2026-11-26,2026-11-26
@@ -18424,6 +18562,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 153.67.53.85,recon,docker,Docker daemon recon sweep,[docker],2026-11-26,2026-11-26
 153.67.53.121,recon,docker,Docker daemon recon sweep,[docker],2026-12-24,2026-12-24
 153.67.53.152,recon,docker,Docker daemon recon sweep,[docker],2026-11-26,2026-11-26
+153.67.53.159,recon,docker,Docker daemon recon sweep,[docker],2027-01-02,2027-01-02
 153.67.53.216,recon,docker,Docker daemon recon sweep,[docker],2026-12-26,2026-12-26
 153.67.53.218,recon,docker,Docker daemon recon sweep,[docker],2026-11-27,2026-11-27
 153.67.53.229,recon,docker,Docker daemon recon sweep,[docker],2026-11-25,2026-11-25
@@ -18476,6 +18615,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 154.82.84.231,recon,voip,"SIP-only, high connect volume",[sip|voip],2026-12-02,2026-12-05
 154.88.64.62,recon,docker,Docker daemon recon sweep,[docker],2026-11-01,2026-11-01
 154.126.55.199,recon,software,.git/config exposure sweep,[credential-theft|git],2026-12-03,2026-12-03
+154.127.164.253,recon,telnet,Nmap telnet scan,[nmap|scanner],2027-01-02,2027-01-02
 154.194.168.194,recon,voip,"SIP-only, high connect volume",[sip|voip],2026-12-30,2027-01-02
 154.194.169.159,recon,voip,"SIP-only, high connect volume",[sip|voip],2026-12-30,2027-01-02
 154.197.69.31,recon,rdp,RDP scanner tool fingerprint (nmap/zgrab/placeholder credential),[nmap|rdp|scanner|zgrab],2026-06-05,2026-10-17
@@ -18488,6 +18628,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 155.117.5.231,recon,software,Redis INFO probe,[info|redis],2026-11-06,2026-11-06
 155.254.105.14,recon,docker,Docker daemon recon sweep,[docker],2026-12-28,2026-12-28
 155.254.196.178,recon,docker,Docker daemon recon sweep,[docker],2026-11-26,2026-11-26
+155.254.240.53,recon,docker,Docker daemon recon sweep,[docker],2027-01-02,2027-01-02
 156.34.80.236,recon,docker,Docker daemon recon sweep,[docker],2026-11-26,2026-11-26
 156.34.208.88,recon,docker,Docker daemon recon sweep,[docker],2026-12-21,2026-12-21
 156.45.132.4,recon,docker,Docker daemon recon sweep,[docker],2026-11-24,2026-11-24
@@ -18824,7 +18965,8 @@ ip,category,detail,note,tags,first_seen,last_seen
 167.99.228.247,recon,software,Redis INFO probe,[info|redis],2026-12-04,2026-12-04
 167.99.237.53,recon,http,HTTP-only sweep (27 requests),[http],2026-12-15,2026-12-15
 167.100.76.246,recon,docker,Docker daemon recon sweep,[docker],2026-12-04,2026-12-25
-167.100.78.67,recon,docker,Docker daemon recon sweep,[docker],2026-12-25,2026-12-25
+167.100.78.67,recon,docker,Docker daemon recon sweep,[docker],2026-12-25,2027-01-02
+167.100.81.130,recon,docker,Docker daemon recon sweep,[docker],2027-01-02,2027-01-02
 167.100.85.34,recon,docker,Docker daemon recon sweep,[docker],2026-12-24,2026-12-24
 167.160.13.49,recon,voip,pplsip SIP bruteforce tool,[bruteforce|pplsip|sip|voip],2026-10-28,2026-10-28
 167.172.41.236,recon,pptp,Nmap PPTP scan,[nmap|pptp|scanner],2026-11-14,2026-11-14
@@ -18907,7 +19049,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 170.168.243.37,recon,docker,Docker daemon recon sweep,[docker],2026-12-11,2026-12-11
 170.199.53.71,recon,docker,Docker Swarm secrets enumeration,[credential-harvest|docker],2026-11-27,2026-11-27
 170.199.93.31,recon,docker,Docker daemon recon sweep,[docker],2027-01-01,2027-01-01
-170.199.104.192,recon,docker,Docker daemon recon sweep,[docker],2027-01-01,2027-01-01
+170.199.104.192,recon,docker,Docker daemon recon sweep,[docker],2027-01-01,2027-01-02
 170.199.107.154,recon,docker,Docker daemon recon sweep,[docker],2026-12-23,2026-12-23
 170.199.135.34,recon,docker,Docker daemon recon sweep,[docker],2026-12-24,2026-12-24
 170.199.140.19,recon,docker,Docker daemon recon sweep,[docker],2026-12-26,2026-12-26
@@ -18923,6 +19065,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 170.203.209.244,recon,docker,Docker daemon recon sweep,[docker],2026-12-22,2026-12-22
 170.203.218.28,recon,docker,Docker daemon recon sweep,[docker],2026-11-26,2026-11-26
 170.203.218.67,recon,docker,Docker daemon recon sweep,[docker],2026-11-24,2026-11-24
+170.203.218.80,recon,docker,Docker daemon recon sweep,[docker],2027-01-02,2027-01-02
 170.203.218.109,recon,docker,Docker image enumeration sweep,[docker|image-enum],2026-12-13,2026-12-13
 170.203.218.182,recon,docker,Docker daemon recon sweep,[docker],2026-12-24,2026-12-24
 170.203.218.216,recon,docker,Docker daemon recon sweep,[docker],2026-12-02,2026-12-02
@@ -18966,6 +19109,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 172.97.136.116,recon,docker,Docker daemon recon sweep,[docker],2026-12-26,2026-12-26
 172.97.136.129,recon,docker,Docker image enumeration sweep,[docker|image-enum],2026-12-15,2026-12-15
 172.97.140.32,recon,docker,Docker daemon recon sweep,[docker],2026-11-27,2026-11-27
+172.97.141.157,recon,docker,Docker daemon recon sweep,[docker],2027-01-02,2027-01-02
 172.97.152.124,recon,docker,Docker Swarm secrets enumeration,[credential-harvest|docker],2026-11-29,2026-11-29
 172.97.165.25,recon,docker,Docker daemon recon sweep,[docker],2026-12-31,2026-12-31
 172.97.166.162,recon,docker,Docker daemon recon sweep,[docker],2026-11-26,2026-11-26
@@ -18982,6 +19126,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 172.103.192.153,recon,docker,Docker daemon recon sweep,[docker],2027-01-01,2027-01-01
 172.103.218.47,recon,docker,Docker daemon recon sweep,[docker],2026-12-13,2026-12-13
 172.103.231.30,recon,docker,Docker daemon recon sweep,[docker],2026-12-23,2026-12-23
+172.103.238.206,recon,docker,Docker daemon recon sweep,[docker],2027-01-02,2027-01-02
 172.104.30.66,recon,rdp,RDP scanner tool fingerprint (nmap/zgrab/placeholder credential),[nmap|rdp|scanner|zgrab|http|nikto|dlink|hnap|iot|router],2026-04-03,2026-11-10
 172.104.210.105,recon,,6+ Protocols,[multi-port|nmap|recon|scanner|masscan|fuzz|ics|modbus],2026-05-21,2026-10-13
 172.110.223.9,recon,sip,SIP VoIP toll-fraud scanner,[friendly-scanner|sip|sipvicious|voip],2026-11-08,2026-12-31
@@ -19030,12 +19175,14 @@ ip,category,detail,note,tags,first_seen,last_seen
 172.218.98.239,recon,docker,Docker daemon recon sweep,[docker],2027-01-01,2027-01-01
 172.218.132.66,recon,docker,Docker daemon recon sweep,[docker],2027-01-01,2027-01-01
 172.218.209.171,recon,docker,Docker daemon recon sweep,[docker],2026-12-20,2026-12-20
+172.218.244.85,recon,docker,Docker daemon recon sweep,[docker],2027-01-02,2027-01-02
 172.219.10.12,recon,docker,Docker daemon recon sweep,[docker],2026-12-23,2026-12-23
 172.219.18.200,recon,docker,Docker Swarm secrets enumeration,[credential-harvest|docker],2026-11-28,2026-11-28
 172.219.50.119,recon,docker,Docker daemon recon sweep,[docker],2026-12-15,2026-12-25
 172.219.60.233,recon,docker,Docker daemon recon sweep,[docker],2026-12-14,2026-12-14
 172.219.76.164,recon,docker,Docker Swarm secrets enumeration,[credential-harvest|docker],2026-11-24,2026-11-24
 172.219.85.63,recon,docker,Docker daemon recon sweep,[docker],2026-12-26,2026-12-26
+172.219.106.125,recon,docker,Docker image enumeration sweep,[docker|image-enum],2027-01-02,2027-01-02
 172.219.126.8,recon,docker,Docker daemon recon sweep,[docker],2026-12-21,2026-12-21
 172.219.166.148,recon,docker,Docker daemon recon sweep,[docker|image-enum],2026-11-26,2026-12-27
 172.219.166.242,recon,docker,Docker daemon recon sweep,[docker],2026-12-16,2026-12-16
@@ -19084,7 +19231,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 173.176.82.96,recon,docker,Docker daemon recon sweep,[docker],2027-01-01,2027-01-01
 173.176.100.142,recon,docker,Docker daemon recon sweep,[docker],2026-12-27,2026-12-31
 173.176.107.94,recon,docker,Docker daemon recon sweep,[docker],2026-12-12,2026-12-12
-173.176.138.105,recon,docker,Docker image enumeration sweep,[docker|image-enum],2026-11-26,2026-11-26
+173.176.138.105,recon,docker,Docker image enumeration sweep,[docker|image-enum],2026-11-26,2027-01-02
 173.176.186.120,recon,docker,Docker daemon recon sweep,[docker],2026-12-27,2026-12-27
 173.177.12.125,recon,docker,Docker daemon recon sweep,[docker],2026-11-30,2026-11-30
 173.177.120.227,recon,docker,Docker Swarm secrets enumeration,[credential-harvest|docker],2026-12-15,2027-01-01
@@ -19106,6 +19253,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 173.178.229.253,recon,docker,Docker daemon recon sweep,[docker],2026-11-26,2026-11-26
 173.178.251.166,recon,docker,Docker image enumeration sweep,[docker|image-enum],2026-12-15,2026-12-15
 173.179.20.126,recon,docker,Docker daemon recon sweep,[docker],2026-11-26,2026-11-26
+173.179.43.53,recon,docker,Docker daemon recon sweep,[docker],2027-01-02,2027-01-02
 173.179.67.237,recon,docker,Docker daemon recon sweep,[docker],2026-12-22,2026-12-22
 173.179.96.10,recon,docker,Docker daemon recon sweep,[docker],2026-12-25,2026-12-25
 173.179.170.213,recon,docker,Docker daemon recon sweep,[docker],2026-12-24,2026-12-25
@@ -19123,6 +19271,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 173.181.34.37,recon,docker,Docker daemon recon sweep,[docker],2026-12-27,2026-12-27
 173.181.54.131,recon,docker,Docker daemon recon sweep,[docker],2026-12-23,2026-12-23
 173.181.117.25,recon,docker,Docker Swarm secrets enumeration,[credential-harvest|docker],2027-01-01,2027-01-01
+173.182.152.46,recon,docker,Docker daemon recon sweep,[docker],2027-01-02,2027-01-02
 173.183.40.17,recon,docker,Docker daemon recon sweep,[docker],2026-12-26,2026-12-26
 173.195.100.167,recon,rdp,RDP scanner tool fingerprint (nmap/zgrab/placeholder credential),[nmap|rdp|scanner|zgrab],2026-10-08,2026-10-08
 173.206.8.196,recon,docker,Docker daemon recon sweep,[docker],2026-12-24,2026-12-24
@@ -19138,6 +19287,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 173.206.160.67,recon,docker,Docker daemon recon sweep,[docker],2026-12-26,2026-12-26
 173.206.170.152,recon,docker,Docker daemon recon sweep,[docker],2026-11-27,2026-11-27
 173.206.173.103,recon,docker,Docker daemon recon sweep,[docker],2026-12-02,2026-12-02
+173.206.238.154,recon,docker,Docker daemon recon sweep,[docker],2027-01-02,2027-01-02
 173.210.202.1,recon,docker,Docker Swarm secrets enumeration,[credential-harvest|docker],2026-12-09,2027-01-01
 173.210.202.40,recon,docker,Docker daemon recon sweep,[docker],2026-12-23,2026-12-23
 173.210.202.100,recon,docker,Docker daemon recon sweep,[docker],2026-12-24,2026-12-24
@@ -19163,6 +19313,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 173.238.26.46,recon,docker,Docker daemon recon sweep,[docker],2026-11-26,2026-11-26
 173.238.44.24,recon,docker,Docker daemon recon sweep,[docker],2026-12-25,2026-12-25
 173.238.58.185,recon,docker,Docker daemon recon sweep,[docker],2026-11-25,2026-11-25
+173.238.127.216,recon,docker,Docker daemon recon sweep,[docker],2027-01-02,2027-01-02
 173.238.134.72,recon,docker,Docker daemon recon sweep,[docker],2026-12-24,2026-12-24
 173.238.140.221,recon,docker,Docker daemon recon sweep,[docker],2026-11-27,2026-11-27
 173.238.142.249,recon,docker,Docker image enumeration sweep,[docker|image-enum],2026-11-26,2026-11-26
@@ -19180,6 +19331,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 173.239.217.249,recon,telnet,Nmap telnet scan,[nmap|scanner],2026-11-04,2026-11-04
 173.239.236.211,recon,docker,Docker image enumeration sweep,[docker|image-enum],2026-11-04,2026-11-04
 173.239.240.139,recon,voip,"SIP-only, high connect volume",[sip|voip],2026-11-07,2026-11-07
+173.241.108.38,recon,docker,Docker daemon recon sweep,[docker],2027-01-02,2027-01-02
 173.246.3.146,recon,docker,Docker daemon recon sweep,[docker],2026-12-26,2026-12-26
 173.246.17.4,recon,docker,Docker daemon recon sweep,[docker],2026-12-21,2026-12-21
 173.246.24.119,recon,docker,Docker image enumeration sweep,[docker|image-enum],2026-11-27,2026-12-26
@@ -19216,6 +19368,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 174.88.109.244,recon,docker,Docker daemon recon sweep,[docker],2026-12-01,2026-12-01
 174.88.177.169,recon,docker,Docker daemon recon sweep,[docker],2026-12-13,2026-12-13
 174.89.3.220,recon,docker,Docker daemon recon sweep,[docker],2026-11-26,2026-11-26
+174.89.6.37,recon,docker,Docker daemon recon sweep,[docker],2027-01-02,2027-01-02
 174.89.24.196,recon,docker,Docker daemon recon sweep,[docker],2026-12-26,2026-12-26
 174.89.26.61,recon,docker,Docker daemon recon sweep,[docker],2026-11-25,2026-11-25
 174.89.37.183,recon,docker,Docker daemon recon sweep,[docker],2026-12-25,2026-12-25
@@ -19257,6 +19410,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 174.92.8.166,recon,docker,Docker daemon recon sweep,[docker],2026-12-31,2026-12-31
 174.92.14.122,recon,docker,Docker daemon recon sweep,[docker],2026-12-25,2026-12-25
 174.92.22.146,recon,docker,Docker image enumeration sweep,[docker|image-enum],2026-12-02,2026-12-02
+174.92.60.146,recon,docker,Docker daemon recon sweep,[docker],2027-01-02,2027-01-02
 174.92.69.85,recon,docker,Docker Swarm secrets enumeration,[credential-harvest|docker],2026-12-13,2026-12-13
 174.92.73.137,recon,docker,Docker daemon recon sweep,[docker],2026-12-25,2026-12-25
 174.92.73.212,recon,docker,Docker daemon recon sweep,[docker],2026-12-31,2026-12-31
@@ -19325,6 +19479,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 174.113.17.165,recon,docker,Docker daemon recon sweep,[docker],2026-12-20,2026-12-20
 174.113.36.69,recon,docker,Docker daemon recon sweep,[docker],2026-12-20,2026-12-20
 174.113.128.221,recon,docker,Docker daemon recon sweep,[docker],2026-11-22,2026-11-22
+174.113.129.45,recon,docker,Docker daemon recon sweep,[docker],2027-01-02,2027-01-02
 174.113.131.116,recon,docker,Docker daemon recon sweep,[docker],2027-01-01,2027-01-01
 174.113.131.233,recon,docker,Docker daemon recon sweep,[docker],2026-12-31,2026-12-31
 174.113.137.14,recon,docker,Docker daemon recon sweep,[docker],2026-11-22,2026-11-22
@@ -19534,6 +19689,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 179.194.89.69,recon,docker,Docker daemon recon sweep,[docker],2026-12-26,2026-12-26
 179.194.101.104,recon,docker,Docker daemon recon sweep,[docker],2026-12-25,2026-12-25
 179.194.143.225,recon,docker,Docker daemon recon sweep,[docker],2026-11-26,2026-11-26
+179.194.156.228,recon,docker,Docker daemon recon sweep,[docker],2027-01-02,2027-01-02
 179.195.129.4,recon,docker,Docker daemon recon sweep,[docker],2026-11-26,2026-11-30
 179.195.129.211,recon,docker,Docker Swarm secrets enumeration,[credential-harvest|docker],2026-12-25,2026-12-25
 179.195.142.177,recon,docker,Docker daemon recon sweep,[docker],2026-12-27,2026-12-27
@@ -19664,6 +19820,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 184.146.190.8,recon,docker,Docker daemon recon sweep,[docker],2026-12-23,2026-12-23
 184.146.195.13,recon,docker,Docker daemon recon sweep,[docker],2026-12-27,2026-12-27
 184.146.224.40,recon,docker,Docker daemon recon sweep,[docker],2026-12-25,2026-12-25
+184.147.13.11,recon,docker,Docker Swarm secrets enumeration,[credential-harvest|docker],2027-01-02,2027-01-02
 184.147.34.2,recon,docker,Docker image enumeration sweep,[docker|image-enum],2026-11-27,2026-11-27
 184.147.158.5,recon,docker,Docker Swarm info probe,[docker|swarm],2026-12-20,2026-12-20
 184.147.193.43,recon,docker,Docker daemon recon sweep,[docker],2026-12-25,2026-12-25
@@ -19699,6 +19856,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 184.162.43.118,recon,docker,Docker daemon recon sweep,[docker],2026-12-31,2026-12-31
 184.162.55.86,recon,docker,Docker Swarm secrets enumeration,[credential-harvest|docker],2026-12-09,2026-12-09
 184.162.57.139,recon,docker,Docker daemon recon sweep,[docker],2026-12-02,2026-12-02
+184.162.72.130,recon,docker,Docker daemon recon sweep,[docker],2027-01-02,2027-01-02
 184.162.161.13,recon,docker,Docker image enumeration sweep,[docker|image-enum],2026-12-20,2026-12-21
 184.162.191.182,recon,docker,Docker daemon recon sweep,[docker],2026-11-26,2026-11-26
 184.162.209.79,recon,docker,Docker daemon recon sweep,[docker],2026-12-24,2026-12-24
@@ -19906,6 +20064,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 186.247.131.97,recon,docker,Docker daemon recon sweep,[docker],2026-12-26,2026-12-26
 186.247.171.149,recon,voip,"SIP-only, high connect volume",[sip|voip],2026-10-24,2026-10-24
 187.13.136.177,recon,docker,Docker daemon recon sweep,[docker],2026-11-02,2026-11-02
+187.13.240.161,recon,docker,Docker daemon recon sweep,[docker],2027-01-02,2027-01-02
 187.13.240.196,recon,docker,Docker daemon recon sweep,[docker],2026-11-26,2026-11-26
 187.13.243.72,recon,docker,Docker daemon recon sweep,[docker],2026-12-26,2026-12-26
 187.13.243.155,recon,docker,Docker daemon recon sweep,[docker],2026-11-25,2026-11-25
@@ -20047,6 +20206,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 192.30.234.21,recon,docker,Docker daemon recon sweep,[docker],2026-12-23,2026-12-23
 192.30.234.131,recon,docker,Docker daemon recon sweep,[docker],2026-12-16,2026-12-16
 192.30.235.6,recon,docker,Docker daemon recon sweep,[docker],2026-11-22,2026-11-22
+192.30.236.116,recon,docker,Docker daemon recon sweep,[docker],2027-01-02,2027-01-02
 192.30.238.251,recon,docker,Docker daemon recon sweep,[docker],2027-01-01,2027-01-01
 192.34.60.117,recon,ics,Modbus device identification,[ics|modbus],2026-11-11,2026-11-11
 192.69.238.213,recon,docker,Docker daemon recon sweep,[docker],2026-12-25,2026-12-25
@@ -20193,7 +20353,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 195.206.181.88,recon,docker,Docker daemon recon sweep,[docker],2026-11-17,2026-11-17
 195.218.192.0,recon,voip,"SIP-only, high connect volume",[sip|voip],2026-10-22,2026-10-23
 195.240.186.40,recon,rdp,RDP scanner tool fingerprint (nmap/zgrab/placeholder credential),[nmap|rdp|scanner|zgrab],2026-11-13,2026-11-25
-195.242.214.5,recon,docker,Docker daemon recon sweep,[docker],2026-12-25,2026-12-25
+195.242.214.5,recon,docker,Docker daemon recon sweep,[docker],2026-12-25,2027-01-02
 195.242.214.21,recon,docker,Docker image enumeration sweep,[docker|image-enum],2026-12-27,2026-12-27
 195.242.214.66,recon,docker,Docker daemon recon sweep,[docker],2026-12-27,2026-12-27
 195.242.214.83,recon,docker,Docker daemon recon sweep,[docker],2027-01-01,2027-01-01
@@ -20305,12 +20465,14 @@ ip,category,detail,note,tags,first_seen,last_seen
 198.255.5.154,recon,software,Redis INFO probe,[info|redis],2026-11-17,2026-11-17
 199.34.75.189,recon,docker,Docker daemon recon sweep,[docker],2026-12-25,2026-12-25
 199.68.120.107,recon,docker,Docker image enumeration sweep,[docker|image-enum],2026-12-27,2026-12-27
+199.83.162.80,recon,docker,Docker daemon recon sweep,[docker],2027-01-02,2027-01-02
 199.83.162.176,recon,docker,Docker daemon recon sweep,[docker],2027-01-01,2027-01-01
 199.83.163.83,recon,docker,Docker daemon recon sweep,[docker],2026-12-18,2026-12-18
 199.83.164.162,recon,docker,Docker daemon recon sweep,[docker],2027-01-01,2027-01-01
 199.83.205.12,recon,docker,Docker daemon recon sweep,[docker],2027-01-01,2027-01-01
 199.83.227.132,recon,voip,"SIP-only, high connect volume",[sip|voip],2026-07-31,2026-10-31
 199.85.209.2,recon,ics,Modbus function code fuzzing,[fuzz|ics|modbus|masscan|scanner],2026-12-29,2026-12-30
+199.119.235.218,recon,docker,Docker daemon recon sweep,[docker],2027-01-02,2027-01-02
 199.126.11.51,recon,docker,Docker daemon recon sweep,[docker],2026-12-14,2026-12-14
 199.126.94.134,recon,docker,Docker daemon recon sweep,[docker],2026-11-22,2026-11-22
 199.126.155.149,recon,docker,Docker daemon recon sweep,[docker],2026-12-22,2026-12-22
@@ -20481,7 +20643,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 204.14.109.166,recon,docker,Docker daemon recon sweep,[docker],2026-04-17,2026-10-18
 204.48.18.251,recon,software,Redis INFO probe,[info|redis],2026-11-16,2026-11-16
 204.48.24.18,recon,ics,Modbus device identification,[ics|modbus|dnp3],2026-12-11,2026-12-11
-204.69.221.52,recon,docker,Docker daemon recon sweep,[docker],2027-01-01,2027-01-01
+204.69.221.52,recon,docker,Docker daemon recon sweep,[docker],2027-01-01,2027-01-02
 204.69.221.117,recon,docker,Docker daemon recon sweep,[docker],2026-12-15,2026-12-15
 204.76.203.230,recon,ddos,,[amplification|ddos|dns],2026-10-23,2026-10-24
 204.83.65.158,recon,docker,Docker daemon recon sweep,[docker],2026-12-12,2026-12-12
@@ -20517,9 +20679,10 @@ ip,category,detail,note,tags,first_seen,last_seen
 205.206.8.246,recon,docker,Docker daemon recon sweep,[docker],2026-12-26,2026-12-26
 205.206.16.188,recon,docker,Docker daemon recon sweep,[docker],2026-11-27,2026-11-27
 205.206.52.110,recon,docker,Docker daemon recon sweep,[docker],2026-12-26,2026-12-26
+205.206.218.247,recon,docker,Docker daemon recon sweep,[docker],2027-01-02,2027-01-02
 205.210.52.41,recon,docker,Docker daemon recon sweep,[docker],2027-01-01,2027-01-01
 205.237.49.227,recon,docker,Docker Swarm secrets enumeration,[credential-harvest|docker],2026-12-01,2026-12-01
-205.250.239.196,recon,docker,Docker daemon recon sweep,[docker],2026-11-25,2026-11-25
+205.250.239.196,recon,docker,Docker daemon recon sweep,[docker|credential-harvest],2026-11-25,2027-01-02
 206.0.16.197,recon,docker,Docker daemon recon sweep,[docker],2026-12-25,2026-12-25
 206.45.33.47,recon,docker,Docker daemon recon sweep,[docker],2026-12-31,2026-12-31
 206.45.50.242,recon,docker,Docker daemon recon sweep,[docker],2026-12-24,2026-12-24
@@ -20533,6 +20696,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 206.130.213.71,recon,docker,Docker daemon recon sweep,[docker],2026-12-23,2026-12-23
 206.131.225.222,recon,docker,Docker daemon recon sweep,[docker],2026-12-15,2026-12-15
 206.131.243.98,recon,docker,Docker daemon recon sweep,[docker],2026-12-04,2026-12-04
+206.163.236.180,recon,docker,Docker daemon recon sweep,[docker],2027-01-02,2027-01-02
 206.168.173.188,recon,software,Redis INFO probe,[info|redis],2026-12-13,2026-12-13
 206.172.86.108,recon,docker,Docker image enumeration sweep,[docker|image-enum],2026-12-18,2026-12-24
 206.172.130.163,recon,docker,Docker Swarm secrets enumeration,[credential-harvest|docker],2026-12-09,2026-12-09
@@ -20676,12 +20840,14 @@ ip,category,detail,note,tags,first_seen,last_seen
 207.96.189.161,recon,docker,Docker daemon recon sweep,[docker],2026-12-23,2026-12-23
 207.102.105.207,recon,docker,Docker daemon recon sweep,[docker],2026-12-02,2026-12-09
 207.102.189.108,recon,docker,Docker daemon recon sweep,[docker],2026-12-04,2026-12-04
+207.102.228.14,recon,docker,Docker daemon recon sweep,[docker],2027-01-02,2027-01-02
 207.126.167.92,recon,voip,"SIP-only, high connect volume",[sip|voip],2026-09-25,2026-09-25
 207.134.20.229,recon,docker,Docker daemon recon sweep,[docker],2027-01-01,2027-01-01
 207.134.56.212,recon,docker,Docker image enumeration sweep,[docker|image-enum],2026-12-31,2026-12-31
 207.134.61.136,recon,docker,Docker daemon recon sweep,[docker],2026-12-22,2026-12-23
 207.134.141.194,recon,docker,Docker daemon recon sweep,[docker],2026-12-26,2026-12-26
 207.134.205.11,recon,docker,Docker daemon recon sweep,[docker],2026-11-24,2026-11-24
+207.134.244.241,recon,docker,Docker daemon recon sweep,[docker],2027-01-02,2027-01-02
 207.136.102.141,recon,docker,Docker daemon recon sweep,[docker],2026-12-24,2026-12-27
 207.148.34.244,recon,voip,"SIP-only, high connect volume",[sip|voip],2026-12-06,2026-12-11
 207.148.34.245,recon,voip,"SIP-only, high connect volume",[sip|voip],2026-12-12,2026-12-13
@@ -20691,7 +20857,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 207.161.6.151,recon,docker,Docker daemon recon sweep,[docker],2026-11-26,2026-11-26
 207.161.36.183,recon,docker,Docker daemon recon sweep,[docker],2026-12-25,2026-12-25
 207.161.39.89,recon,docker,Docker daemon recon sweep,[docker],2026-12-23,2026-12-23
-207.161.50.244,recon,docker,Docker daemon recon sweep,[docker],2026-12-26,2026-12-26
+207.161.50.244,recon,docker,Docker daemon recon sweep,[docker|swarm],2026-12-26,2027-01-02
 207.161.79.152,recon,docker,Docker Swarm secrets enumeration,[credential-harvest|docker],2026-12-09,2026-12-26
 207.161.92.76,recon,docker,Docker daemon recon sweep,[docker],2026-12-16,2026-12-20
 207.161.110.176,recon,docker,Docker daemon recon sweep,[docker],2026-12-24,2026-12-24
@@ -20701,6 +20867,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 207.161.158.152,recon,docker,Docker daemon recon sweep,[docker],2026-12-25,2026-12-25
 207.161.180.44,recon,docker,Docker Swarm secrets enumeration,[credential-harvest|docker],2026-12-09,2026-12-09
 207.161.180.165,recon,docker,Docker daemon recon sweep,[docker],2026-12-25,2026-12-25
+207.161.182.145,recon,docker,Docker image enumeration sweep,[docker|image-enum],2027-01-02,2027-01-02
 207.161.187.200,recon,docker,Docker daemon recon sweep,[docker],2026-12-26,2026-12-26
 207.161.203.117,recon,docker,Docker daemon recon sweep,[docker],2026-12-27,2026-12-27
 207.161.210.104,recon,docker,Docker daemon recon sweep,[docker],2026-12-31,2026-12-31
@@ -20745,7 +20912,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 207.248.10.82,recon,sip,SIP VoIP toll-fraud scanner,[friendly-scanner|sip|sipvicious|voip],2026-11-30,2026-11-30
 207.253.7.186,recon,docker,Docker image enumeration sweep,[docker|image-enum],2026-12-09,2026-12-09
 208.52.144.135,recon,docker,Docker image enumeration sweep,[docker|image-enum],2026-12-09,2026-12-09
-208.64.59.100,recon,docker,Docker daemon recon sweep,[docker],2026-12-26,2026-12-26
+208.64.59.100,recon,docker,Docker daemon recon sweep,[docker],2026-12-26,2027-01-02
 208.64.60.1,recon,docker,Docker daemon recon sweep,[docker],2026-12-27,2026-12-27
 208.69.79.25,recon,software,.git/config exposure sweep,[credential-theft|git],2026-09-25,2026-09-25
 208.78.123.174,recon,docker,Docker daemon recon sweep,[docker],2026-12-31,2026-12-31
@@ -20792,13 +20959,14 @@ ip,category,detail,note,tags,first_seen,last_seen
 209.92.184.45,recon,voip,pplsip SIP bruteforce tool,[bruteforce|pplsip|sip|voip],2026-12-27,2026-12-27
 209.97.169.199,recon,rdp,RDP scanner tool fingerprint (nmap/zgrab/placeholder credential),[nmap|rdp|scanner|zgrab],2026-11-25,2026-11-26
 209.99.185.8,recon,docker,Docker image enumeration sweep,[docker|image-enum],2026-11-07,2026-11-07
-209.103.6.196,recon,docker,Docker daemon recon sweep,[docker],2026-12-25,2026-12-31
+209.103.6.196,recon,docker,Docker daemon recon sweep,[docker],2026-12-25,2027-01-02
 209.107.107.113,recon,docker,Docker daemon recon sweep,[docker],2026-11-30,2026-11-30
 209.121.14.212,recon,docker,Docker daemon recon sweep,[docker],2026-12-26,2026-12-26
 209.121.43.128,recon,docker,Docker daemon recon sweep,[docker],2026-12-22,2026-12-22
 209.121.80.99,recon,docker,Docker Swarm secrets enumeration,[credential-harvest|docker],2026-11-28,2026-11-28
 209.126.81.181,recon,rdp,RDP scanner tool fingerprint (nmap/zgrab/placeholder credential),[nmap|rdp|scanner|zgrab],2026-12-21,2027-01-02
 209.141.46.172,recon,rdp,RDP scanner tool fingerprint (nmap/zgrab/placeholder credential),[nmap|rdp|scanner|zgrab],2026-06-18,2027-01-01
+209.142.25.77,recon,docker,Docker daemon recon sweep,[docker],2027-01-02,2027-01-02
 209.142.52.201,recon,docker,Docker daemon recon sweep,[docker],2026-11-26,2026-12-25
 209.145.53.60,recon,voip,VoIP provisioning scan,[sip|tftp|voip],2026-11-30,2026-12-16
 209.145.55.157,recon,rdp,RDP scanner tool fingerprint (nmap/zgrab/placeholder credential),[nmap|rdp|scanner|zgrab],2026-12-03,2026-12-25
@@ -20819,8 +20987,9 @@ ip,category,detail,note,tags,first_seen,last_seen
 209.204.218.247,recon,docker,Docker daemon recon sweep,[docker],2026-11-22,2026-11-22
 209.204.220.175,recon,docker,Docker Swarm secrets enumeration,[credential-harvest|docker],2026-12-25,2026-12-25
 209.205.79.176,recon,docker,Docker daemon recon sweep,[docker],2026-11-30,2026-11-30
+209.213.229.81,recon,docker,Docker daemon recon sweep,[docker],2027-01-02,2027-01-02
 209.213.241.106,recon,docker,Docker daemon recon sweep,[docker],2026-12-24,2026-12-24
-209.213.244.115,recon,docker,Docker Swarm secrets enumeration,[credential-harvest|docker],2026-12-16,2026-12-16
+209.213.244.115,recon,docker,Docker Swarm secrets enumeration,[credential-harvest|docker],2026-12-16,2027-01-02
 209.216.102.234,recon,docker,Docker daemon recon sweep,[docker],2026-11-26,2026-11-26
 209.216.116.217,recon,docker,Docker daemon recon sweep,[docker],2026-12-15,2026-12-15
 209.216.119.10,recon,docker,Docker daemon recon sweep,[docker],2026-12-21,2027-01-01
@@ -20921,7 +21090,7 @@ ip,category,detail,note,tags,first_seen,last_seen
 216.121.182.125,recon,docker,Docker daemon recon sweep,[docker],2026-11-25,2026-11-25
 216.121.197.183,recon,docker,Docker daemon recon sweep,[docker],2026-12-31,2026-12-31
 216.121.206.109,recon,docker,Docker daemon recon sweep,[docker],2026-12-25,2026-12-25
-216.121.214.187,recon,docker,Docker daemon recon sweep,[docker],2026-12-27,2026-12-27
+216.121.214.187,recon,docker,Docker daemon recon sweep,[docker],2026-12-27,2027-01-02
 216.121.241.242,recon,docker,Docker Swarm info probe,[docker|swarm],2027-01-01,2027-01-01
 216.121.252.180,recon,docker,Docker daemon recon sweep,[docker],2026-12-21,2026-12-21
 216.122.142.118,recon,docker,Docker daemon recon sweep,[docker],2026-11-22,2026-11-22
